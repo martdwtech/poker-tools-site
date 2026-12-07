@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sprawdź pozycje i kolejność decyzji przed flopem oraz po flopie na stole 6-max.">
+  <title>FirstFlop | Pozycje</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="positions.js"></script>
+  <script defer src="position-table.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="index.html"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</a>
+      <nav class="language-nav" aria-label="Język">
+        <a href="en.html" hreflang="en" lang="en">English</a>
+        <a href="pozycje.html" hreflang="pl" lang="pl" aria-current="page">Polski</a>
+        <a href="cs.html" hreflang="cs" lang="cs">Čeština</a>
+      </nav>
+      <nav class="section-nav" aria-label="Nawigacja główna">
+        <a href="index.html">Start</a>
+        <a href="nauka.html">Nauka</a>
+        <a href="cwiczenia.html">Ćwiczenia</a>
+        <a href="pozycje.html" aria-current="page">Pozycje</a>
+        <a href="kalkulatory.html">Kalkulatory</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <section class="page-section" aria-labelledby="positions-title">
+      <div class="section-intro">
+        <h1 id="positions-title">Pozycje przy stole</h1>
+        <p>Przy stole 6-max jest sześć miejsc. Wybierz etap rozdania, a potem kliknij dowolne miejsce, żeby sprawdzić, kiedy ten gracz podejmuje decyzję.</p>
+      </div>
+      <noscript><p>Włącz JavaScript, aby użyć schematu. Przed flopem kolejność to UTG, HJ/MP, CO, BTN, SB, BB. Po flopie zaczyna pierwsza aktywna osoba na lewo od BTN.</p></noscript>
+      <div id="position-tool" class="lesson-panel" hidden>
+        <div class="phase-switch" role="group" aria-label="Etap rozdania">
+          <button class="button button-secondary" type="button" data-phase="before" aria-pressed="true">Przed flopem</button>
+          <button class="button button-secondary" type="button" data-phase="after" aria-pressed="false">Po flopie</button>
+        </div>
+        <div class="position-layout">
+          <div class="position-diagram" role="group" aria-label="Miejsca przy stole 6-max">
+            <span class="table-felt" aria-hidden="true">6-max</span>
+            <button type="button" data-seat="UTG" class="seat"><span class="seat-order" aria-hidden="true"></span> UTG</button>
+            <button type="button" data-seat="HJ/MP" class="seat"><span class="seat-order" aria-hidden="true"></span> HJ/MP</button>
+            <button type="button" data-seat="CO" class="seat"><span class="seat-order" aria-hidden="true"></span> CO</button>
+            <button type="button" data-seat="BTN" class="seat"><span class="seat-order" aria-hidden="true"></span> BTN</button>
+            <button type="button" data-seat="SB" class="seat"><span class="seat-order" aria-hidden="true"></span> SB</button>
+            <button type="button" data-seat="BB" class="seat"><span class="seat-order" aria-hidden="true"></span> BB</button>
+          </div>
+          <div class="position-detail">
+            <div role="status" aria-atomic="true">
+              <h2 id="seat-name"></h2>
+              <p id="seat-description"></p>
+            </div>
+            <h3>Kolejność pierwszych decyzji</h3>
+            <ol id="position-order"></ol>
+          </div>
+        </div>
+        <p id="position-note"></p>
+      </div>
+      <div class="section-guide">
+        <h2>Duża ciemna w praktyce</h2>
+        <p>Przed flopem widzisz decyzje graczy przed sobą, ale po flopie możesz mówić pierwszy.</p>
+        <details class="count-note">
+          <summary>Kto zaczyna po flopie, jeśli SB spasował, a BB i BTN nadal grają?</summary>
+          <p>BB. To pierwsza aktywna osoba na lewo od BTN.</p>
+        </details>
+        <p>Przy dwóch graczach obowiązuje inna zasada. BTN wpłaca małą ciemną i zaczyna przed flopem. Po flopie zaczyna BB.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span class="wordmark"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</span>
+      <span>Ćwiczenia edukacyjne na przykładowych rozdaniach.</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Przećwicz wybieranie najlepszych pięciu kart i porównywanie układów w quizie Texas Hold’em.">
+  <title>FirstFlop | Ćwiczenia</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="equity.js"></script>
+  <script defer src="exercises-data.js"></script>
+  <script defer src="exercises.js"></script>
+  <script defer src="exercise-form.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="index.html"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</a>
+      <nav class="language-nav" aria-label="Język">
+        <a href="en.html" hreflang="en" lang="en">English</a>
+        <a href="cwiczenia.html" hreflang="pl" lang="pl" aria-current="page">Polski</a>
+        <a href="cs.html" hreflang="cs" lang="cs">Čeština</a>
+      </nav>
+      <nav class="section-nav" aria-label="Nawigacja główna">
+        <a href="index.html">Start</a>
+        <a href="nauka.html">Nauka</a>
+        <a href="cwiczenia.html" aria-current="page">Ćwiczenia</a>
+        <a href="pozycje.html">Pozycje</a>
+        <a href="kalkulatory.html">Kalkulatory</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <section class="page-section" aria-labelledby="exercise-title">
+      <div class="section-intro">
+        <h1 id="exercise-title">Naucz się układów w 5 minut</h1>
+        <p>Rozwiąż 10 zadań od najprostszych do trudniejszych. Po każdej odpowiedzi zobaczysz, które karty się liczą.</p>
+      </div>
+      <noscript><p>Włącz JavaScript, aby rozwiązać quiz.</p></noscript>
+      <div id="quiz" class="lesson-panel" hidden>
+        <p id="quiz-progress" class="eyebrow"></p>
+        <h2 id="quiz-question" tabindex="-1"></h2>
+        <div id="quiz-cards"></div>
+        <fieldset id="quiz-options">
+          <legend id="quiz-instruction"></legend>
+          <p id="quiz-selection-count" role="status" hidden></p>
+          <div id="quiz-choices"></div>
+        </fieldset>
+        <div class="quiz-feedback" id="quiz-feedback" tabindex="-1" hidden>
+          <h3 id="quiz-verdict"></h3>
+          <p id="quiz-explanation"></p>
+          <div id="quiz-best"></div>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="button button-primary" id="quiz-check">Sprawdź odpowiedź</button>
+          <button type="button" class="button button-primary" id="quiz-next" hidden>Dalej</button>
+        </div>
+      </div>
+      <section id="quiz-summary" class="lesson-panel" aria-labelledby="quiz-summary-title" hidden>
+        <h2 id="quiz-summary-title" tabindex="-1">Podsumowanie</h2>
+        <p id="quiz-score"></p>
+        <div class="quiz-actions">
+          <button type="button" class="button button-primary" id="quiz-restart">Powtórz quiz</button>
+          <button type="button" class="button button-secondary" id="quiz-extra">Zrób trzy dodatkowe zadania</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span class="wordmark"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</span>
+      <span>Ćwiczenia edukacyjne na przykładowych rozdaniach.</span>
+    </div>
+  </footer>
+</body>
+</html>

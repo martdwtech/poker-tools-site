@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Oblicz szansę trafienia outa i porównaj equity rąk w modelowym rozdaniu Texas Hold’em.">
+  <title>FirstFlop | Kalkulatory</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="probability.js"></script>
+  <script defer src="calculator.js"></script>
+  <script defer src="equity.js"></script>
+  <script defer src="equity-form.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="index.html"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</a>
+      <nav class="language-nav" aria-label="Język">
+        <a href="en.html" hreflang="en" lang="en">English</a>
+        <a href="kalkulatory.html" hreflang="pl" lang="pl" aria-current="page">Polski</a>
+        <a href="cs.html" hreflang="cs" lang="cs">Čeština</a>
+      </nav>
+      <nav class="section-nav" aria-label="Nawigacja główna">
+        <a href="index.html">Start</a>
+        <a href="nauka.html">Nauka</a>
+        <a href="cwiczenia.html">Ćwiczenia</a>
+        <a href="pozycje.html">Pozycje</a>
+        <a href="kalkulatory.html" aria-current="page">Kalkulatory</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <div class="page-section section-intro"><h1>Kalkulatory</h1><p><a href="#probability-calculator">Prawdopodobieństwo</a> · <a href="#equity-calculator">Equity</a></p></div>
+    <script type="application/json" id="calculator-messages">{"wholeNumber":"Wpisz liczbę całkowitą od 0 do 52.","tooManyOuts":"Liczba outów nie może przekraczać liczby pozostałych kart.","tooManyDraws":"Liczba dobieranych kart nie może przekraczać liczby pozostałych kart.","correctInputs":"Popraw zaznaczone pola, aby obliczyć szansę.","recalculate":"Oblicz ponownie, aby zobaczyć wynik dla nowych danych.","noDraw":"Bez dobierania kart.","nextCard":"Wynik dotyczy tylko następnej karty.","twoCards":"Trafienie w jednej z dwóch następnych kart. Jeśli liczysz od flopa, wynik dotyczy trafienia do rivera.","severalCards":"Trafienie wśród następnych {count} kart."}</script>
+
+    <section class="content-section calculator-section" id="probability-calculator" aria-labelledby="calculator-title">
+      <div class="section-intro">
+        <p class="eyebrow">Przykładowe dobieranie kart</p>
+        <h2 id="calculator-title">Kalkulator prawdopodobieństwa</h2>
+        <p>Sprawdź szansę dobrania co najmniej jednego outa, czyli karty, która pomaga skompletować oczekiwany układ.</p>
+      </div>
+      <div class="calculator-panel">
+        <form id="outs-form" novalidate>
+          <noscript><p class="form-error">Włącz JavaScript, aby skorzystać z kalkulatora. Ranking układów jest dostępny bez JavaScriptu.</p></noscript>
+          <div class="input-grid">
+            <div class="field">
+              <label for="outs">Liczba outów</label>
+              <input id="outs" name="outs" type="number" inputmode="numeric" min="0" max="52" step="1" value="9" required aria-describedby="outs-error">
+              <p class="form-error" id="outs-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="remaining">Pozostałe karty</label>
+              <input id="remaining" name="remaining" type="number" inputmode="numeric" min="0" max="52" step="1" value="47" required aria-describedby="remaining-error">
+              <p class="form-error" id="remaining-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="draws">Dobierane karty</label>
+              <input id="draws" name="draws" type="number" inputmode="numeric" min="0" max="52" step="1" value="2" required aria-describedby="draws-error">
+              <p class="form-error" id="draws-error" hidden></p>
+            </div>
+          </div>
+          <button class="button button-primary" type="submit" disabled>Oblicz szansę <span aria-hidden="true">→</span></button>
+        </form>
+
+        <output id="result" form="outs-form" for="outs remaining draws" class="result" aria-live="polite" aria-atomic="true">
+          <span class="result-label">Szansa na co najmniej jeden out</span>
+          <strong id="result-value">—</strong>
+          <span id="result-detail">Przykład z 9 outami, 47 pozostałymi kartami i dobieraniem 2 kart.</span>
+        </output>
+      </div>
+      <div class="section-guide">
+        <h3>Jak korzystać z kalkulatora?</h3>
+        <h4>Co wpisać?</h4>
+        <dl class="guide-definitions">
+            <div><dt>Liczba outów</dt><dd>Policz niewidziane karty, które pomagają skompletować Twój układ. Jeśli do koloru brakuje Ci jednego kiera, a widzisz już cztery kiery, masz dziewięć takich kart.</dd></div>
+            <div><dt>Pozostałe karty</dt><dd>Wpisz liczbę kart, których jeszcze nie widzisz. Po flopie, jeśli znasz tylko dwie własne i trzy wspólne karty, wpisz 47 (52 − 5).</dd></div>
+            <div><dt>Dobierane karty</dt><dd>Wpisz 1, aby sprawdzić tylko następną kartę, albo 2 po flopie, aby uwzględnić turn i river.</dd></div>
+        </dl>
+        <h4>Jak czytać wynik?</h4>
+        <p>Kliknij „Oblicz szansę”. Procent mówi, jak często trafisz co najmniej jednego outa w podanej liczbie dobieranych kart.</p>
+        <p>Każda niewidziana karta ma taką samą szansę wylosowania. Kart nie zwracamy do talii, a zestaw outów jest stały.</p>
+        <p class="reference-note">Przykład. Po flopie masz cztery kiery. Wpisz 9 outów, 47 pozostałych kart i 2 dobierane karty. Wynik 34,97% to szansa na co najmniej jednego kiera do rivera. Przy 1 dobieranej karcie wynik 19,15% dotyczy tylko turna.</p>
+      </div>
+    </section>
+
+    <script type="application/json" id="equity-messages">{"chooseCard":"Wybierz kartę","missingHands":"Wybierz po dwie karty dla siebie i każdego przeciwnika.","missingBoard":"Uzupełnij wszystkie karty wspólne dla wybranego etapu rozdania.","duplicateCard":"Ta karta jest już wybrana. Wybierz inną.","invalidCard":"Wybierz kartę z listy.","estimated":"Wynik szacunkowy z {count} losowych prób.","exact":"Wynik dokładny. Liczba sprawdzonych zestawów kart wspólnych to {count}.","ranks":{"A":"as","K":"król","Q":"dama","J":"walet","T":"dziesiątka"},"suits":{"s":"pik","h":"kier","d":"karo","c":"trefl"},"cardLabel":"{rank} {suit}"}</script>
+
+    <section id="equity-calculator" class="content-section" aria-labelledby="equity-title">
+      <div class="section-intro">
+        <h2 id="equity-title">Kalkulator equity</h2>
+        <p>Porównaj swoją rękę z rękami przeciwników w przykładowym rozdaniu.</p>
+      </div>
+      <form id="equity-form" class="equity-panel" novalidate>
+        <noscript><p class="form-error">Włącz JavaScript, aby skorzystać z kalkulatora. Ranking układów jest dostępny bez JavaScriptu.</p></noscript>
+        <div class="equity-settings">
+          <div class="field">
+            <label for="opponent-count">Liczba przeciwników</label>
+            <select id="opponent-count" disabled>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="board-stage">Etap rozdania</label>
+            <select id="board-stage" disabled>
+              <option value="0">Przed flopem (0 kart)</option>
+              <option value="3">Po flopie (3 karty)</option>
+              <option value="4">Po turnie (4 karty)</option>
+              <option value="5">Po riverze (5 kart)</option>
+            </select>
+          </div>
+        </div>
+        <div class="equity-hands">
+          <fieldset class="equity-card-group" data-hand="0" disabled>
+            <legend>Twoja ręka</legend>
+            <div class="card-fields">
+              <div class="field"><label for="hand-0-card-1">Karta 1</label><select id="hand-0-card-1" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="hand-0-card-2">Karta 2</label><select id="hand-0-card-2" data-card required aria-describedby="equity-error"></select></div>
+            </div>
+          </fieldset>
+          <fieldset class="equity-card-group" data-hand="1" disabled>
+            <legend>Przeciwnik 1</legend>
+            <div class="card-fields">
+              <div class="field"><label for="hand-1-card-1">Karta 1</label><select id="hand-1-card-1" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="hand-1-card-2">Karta 2</label><select id="hand-1-card-2" data-card required aria-describedby="equity-error"></select></div>
+            </div>
+          </fieldset>
+          <fieldset class="equity-card-group" data-hand="2" hidden disabled>
+            <legend>Przeciwnik 2</legend>
+            <div class="card-fields">
+              <div class="field"><label for="hand-2-card-1">Karta 1</label><select id="hand-2-card-1" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="hand-2-card-2">Karta 2</label><select id="hand-2-card-2" data-card required aria-describedby="equity-error"></select></div>
+            </div>
+          </fieldset>
+          <fieldset class="equity-card-group" data-hand="3" hidden disabled>
+            <legend>Przeciwnik 3</legend>
+            <div class="card-fields">
+              <div class="field"><label for="hand-3-card-1">Karta 1</label><select id="hand-3-card-1" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="hand-3-card-2">Karta 2</label><select id="hand-3-card-2" data-card required aria-describedby="equity-error"></select></div>
+            </div>
+          </fieldset>
+        </div>
+        <fieldset id="equity-board" class="equity-card-group" hidden disabled>
+          <legend>Karty wspólne</legend>
+          <div class="card-fields">
+              <div class="field"><label for="board-card-1">Karta 1</label><select id="board-card-1" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="board-card-2">Karta 2</label><select id="board-card-2" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="board-card-3">Karta 3</label><select id="board-card-3" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="board-card-4">Karta 4</label><select id="board-card-4" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="board-card-5">Karta 5</label><select id="board-card-5" data-card required aria-describedby="equity-error"></select></div>
+          </div>
+        </fieldset>
+        <p id="equity-error" class="form-error" role="alert"></p>
+        <button class="button button-primary" type="submit" disabled>Oblicz equity <span aria-hidden="true">→</span></button>
+      </form>
+
+      <div id="equity-results" class="equity-results" hidden>
+        <h3 id="equity-results-title" tabindex="-1">Wyniki equity</h3>
+        <p id="equity-method"></p>
+        <div class="table-panel">
+          <table aria-labelledby="equity-results-title" aria-describedby="equity-method">
+            <thead>
+              <tr><th scope="col">Ręka</th><th scope="col">Wygrana</th><th scope="col">Remis</th><th scope="col">Equity</th></tr>
+            </thead>
+            <tbody id="equity-rows"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="section-guide">
+        <h3>Jak korzystać z kalkulatora equity?</h3>
+        <h4>Co wpisać?</h4>
+        <p>Wybierz liczbę przeciwników i po dwie karty dla każdej ręki. Przed flopem pomiń karty wspólne. Po flopie wybierz trzy, po turnie cztery, a po riverze pięć. Kliknij „Oblicz equity”.</p>
+        <h4>Jak czytać wynik?</h4>
+        <p>Wygrana to szansa, że tylko Twoja ręka wygra. Remis to szansa, że podzielisz pulę z innymi zwycięzcami. Equity to średni udział w puli. Samodzielna wygrana daje Ci całą pulę, a remis dwóch graczy daje Ci połowę.</p>
+        <p class="reference-note">Przykład. Jeśli samodzielnie wygrywasz w 40% rozdań i remisujesz z jednym graczem w 20%, Twoje equity wynosi 50%. Dostajesz 40% za wygrane i 10% za połowę puli w remisach.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span class="wordmark"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</span>
+      <span>Ćwiczenia edukacyjne na przykładowych rozdaniach.</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Poznejte pokerové kombinace v Texas Hold’em, zjistěte jejich přesnou četnost při rozdání pěti karet a spočítejte šanci na dobrání potřebné karty.">
+  <title>FirstFlop | Pokerové kombinace a pravděpodobnost v Texas Hold’em</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="probability.js"></script>
+  <script defer src="calculator.js"></script>
+  <script defer src="equity.js"></script>
+  <script defer src="equity-form.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Přeskočit na obsah</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="#main"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</a>
+      <nav class="language-nav" aria-label="Jazyk">
+        <a href="en.html" hreflang="en" lang="en">English</a>
+        <a href="index.html" hreflang="pl" lang="pl">Polski</a>
+        <a href="cs.html" hreflang="cs" lang="cs" aria-current="page">Čeština</a>
+      </nav>
+      <nav class="section-nav" aria-label="Hlavní navigace">
+        <a href="#hand-rankings">Pokerové kombinace</a>
+        <a href="#probability-calculator">Kalkulačka pravděpodobnosti</a>
+        <a href="#equity-calculator">Kalkulačka equity</a>
+        <a href="#learn">Výuka</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <h1 id="page-title">Poznejte kombinace.<br><em>Pochopte své šance.</em></h1>
+        <p>Zjistěte, která kombinace vyhrává, jak často se objevují jednotlivé pětikaretní kombinace a s jakou pravděpodobností doberete potřebnou kartu v modelové situaci.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#hand-rankings">Prohlédnout kombinace <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="#probability-calculator">Vyzkoušet kalkulačku</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="card-fan">
+          <div class="hero-card hero-card-left"><span class="card-corner">K<br>♠</span><span class="card-suit">♠</span><span class="card-corner opposite">K<br>♠</span></div>
+          <div class="hero-card hero-card-right"><span class="card-corner">Q<br>♠</span><span class="card-suit">♠</span><span class="card-corner opposite">Q<br>♠</span></div>
+          <div class="hero-card hero-card-front"><span class="card-corner">A<br>♠</span><span class="card-suit">♠</span><span class="card-corner opposite">A<br>♠</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="hand-rankings" aria-labelledby="rankings-title">
+      <div class="section-intro rankings-intro">
+        <div>
+          <p class="eyebrow">Pětikaretní kombinace</p>
+          <h2 id="rankings-title">Pokerové kombinace</h2>
+          <p>Přehled od nejsilnější kombinace po nejslabší. V Hold’emu vybíráte nejlepší pětikaretní kombinaci ze svých dvou karet a dostupných společných karet.</p>
+        </div>
+        <aside class="reference-note" id="frequency-note">
+          <strong>Co ukazuje tabulka?</strong>
+          <p>Každý z 2 598 960 různých výběrů pěti karet ze standardního balíčku 52 karet je stejně pravděpodobný. Tabulka platí pro náhodný výběr pěti karet. Při sedmi kartách v Hold’emu jsou pravděpodobnosti jiné.</p>
+        </aside>
+      </div>
+
+      <div class="table-panel rankings-table">
+        <table aria-describedby="frequency-note">
+          <caption class="sr-only">Pořadí pětikaretních kombinací, příklady, přesné počty a pravděpodobnosti</caption>
+          <thead>
+            <tr><th scope="col">Kombinace</th><th scope="col">Příklad</th><th scope="col">Přesný počet</th><th scope="col">Šance</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><span class="ordering">1</span><span>Královská postupka<small>Postupka v barvě s esem jako nejvyšší kartou</small></span></th>
+              <td><span class="example" role="img" aria-label="eso – piky, král – piky, dáma – piky, kluk – piky, desítka – piky"><span class="card-strip" aria-hidden="true"><span class="mini-card">A♠</span><span class="mini-card">K♠</span><span class="mini-card">Q♠</span><span class="mini-card">J♠</span><span class="mini-card">10♠</span></span></span></td>
+              <td class="hand-count">4</td><td class="hand-chance">0,000154 %</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="ordering">2</span><span>Postupka v barvě<small>Pět karet po sobě ve stejné barvě</small></span></th>
+              <td><span class="example" role="img" aria-label="9 – srdce, 8 – srdce, 7 – srdce, 6 – srdce, 5 – srdce"><span class="card-strip" aria-hidden="true"><span class="mini-card red">9♥</span><span class="mini-card red">8♥</span><span class="mini-card red">7♥</span><span class="mini-card red">6♥</span><span class="mini-card red">5♥</span></span></span></td>
+              <td class="hand-count">36</td><td class="hand-chance">0,001385 %</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="ordering">3</span><span>Čtveřice<small>Čtyři karty stejné hodnoty</small></span></th>
+              <td><span class="example" role="img" aria-label="dáma – kříže, dáma – káry, dáma – srdce, dáma – piky, 3 – káry"><span class="card-strip" aria-hidden="true"><span class="mini-card">Q♣</span><span class="mini-card red">Q♦</span><span class="mini-card red">Q♥</span><span class="mini-card">Q♠</span><span class="mini-card red">3♦</span></span></span></td>
+              <td class="hand-count">624</td><td class="hand-chance">0,024010 %</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="ordering">4</span><span>Full house<small>Trojice a pár</small></span></th>
+              <td><span class="example" role="img" aria-label="král – srdce, král – káry, král – piky, 8 – kříže, 8 – srdce"><span class="card-strip" aria-hidden="true"><span class="mini-card red">K♥</span><span class="mini-card red">K♦</span><span class="mini-card">K♠</span><span class="mini-card">8♣</span><span class="mini-card red">8♥</span></span></span></td>
+              <td class="hand-count">3 744</td><td class="hand-chance">0,144058 %</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="ordering">5</span><span>Barva<small>Pět karet stejné barvy</small></span></th>
+              <td><span class="example" role="img" aria-label="eso – kříže, kluk – kříže, 8 – kříže, 5 – kříže, 2 – kříže"><span class="card-strip" aria-hidden="true"><span class="mini-card">A♣</span><span class="mini-card">J♣</span><span class="mini-card">8♣</span><span class="mini-card">5♣</span><span class="mini-card">2♣</span></span></span></td>
+              <td class="hand-count">5 108</td><td class="hand-chance">0,196540 %</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="ordering">6</span><span>Postupka<small>Pět po sobě jdoucích hodnot</small></span></th>
+              <td><span class="example" role="img" aria-label="9 – piky, 8 – srdce, 7 – kříže, 6 – káry, 5 – piky"><span class="card-strip" aria-hidden="true"><span class="mini-card">9♠</span><span class="mini-card red">8♥</span><span class="mini-card">7♣</span><span class="mini-card red">6♦</span><span class="mini-card">5♠</span></span></span></td>
+              <td class="hand-count">10 200</td><td class="hand-chance">0,392465 %</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="ordering">7</span><span>Trojice<small>Tři karty stejné hodnoty</small></span></th>
+              <td><span class="example" role="img" aria-label="7 – piky, 7 – káry, 7 – kříže, dáma – srdce, 2 – piky"><span class="card-strip" aria-hidden="true"><span class="mini-card">7♠</span><span class="mini-card red">7♦</span><span class="mini-card">7♣</span><span class="mini-card red">Q♥</span><span class="mini-card">2♠</span></span></span></td>
+              <td class="hand-count">54 912</td><td class="hand-chance">2,112845 %</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="ordering">8</span><span>Dva páry<small>Dva páry různých hodnot</small></span></th>
+              <td><span class="example" role="img" aria-label="kluk – piky, kluk – káry, 4 – kříže, 4 – srdce, 9 – piky"><span class="card-strip" aria-hidden="true"><span class="mini-card">J♠</span><span class="mini-card red">J♦</span><span class="mini-card">4♣</span><span class="mini-card red">4♥</span><span class="mini-card">9♠</span></span></span></td>
+              <td class="hand-count">123 552</td><td class="hand-chance">4,753902 %</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="ordering">9</span><span>Jeden pár<small>Dvě karty stejné hodnoty</small></span></th>
+              <td><span class="example" role="img" aria-label="eso – srdce, eso – káry, desítka – kříže, 7 – piky, 3 – srdce"><span class="card-strip" aria-hidden="true"><span class="mini-card red">A♥</span><span class="mini-card red">A♦</span><span class="mini-card">10♣</span><span class="mini-card">7♠</span><span class="mini-card red">3♥</span></span></span></td>
+              <td class="hand-count">1 098 240</td><td class="hand-chance">42,256903 %</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="ordering">10</span><span>Vysoká karta<small>Žádná z uvedených kombinací</small></span></th>
+              <td><span class="example" role="img" aria-label="eso – piky, kluk – káry, 8 – srdce, 5 – kříže, 2 – piky"><span class="card-strip" aria-hidden="true"><span class="mini-card">A♠</span><span class="mini-card red">J♦</span><span class="mini-card red">8♥</span><span class="mini-card">5♣</span><span class="mini-card">2♠</span></span></span></td>
+              <td class="hand-count">1 302 540</td><td class="hand-chance">50,117739 %</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <details class="count-note">
+        <summary>Jak počítáme četnost kombinací?</summary>
+        <p>Počet výběrů pěti karet bez ohledu na pořadí je C(52, 5). Počet výběrů v dané kategorii vydělíme tímto číslem a vynásobíme stem. Procenta zaokrouhlujeme na šest desetinných míst.</p>
+        <p>Každý výběr náleží právě do jedné kategorie. Existují čtyři královské postupky, jedna v každé barvě, a 36 dalších postupek v barvě. Počet kombinací v kategorii barva je 4 × C(13, 5) − 40. Odečítáme všechny kombinace, které zároveň tvoří postupku. Eso může být nejvyšší i nejnižší kartou v postupce.</p>
+      </details>
+    </section>
+
+    <script type="application/json" id="calculator-messages">{"wholeNumber":"Zadejte celé číslo od 0 do 52.","tooManyOuts":"Počet outů nesmí překročit počet zbývajících karet.","tooManyDraws":"Počet dobíraných karet nesmí překročit počet zbývajících karet.","correctInputs":"Opravte označená pole a výpočet zopakujte.","recalculate":"Spusťte výpočet znovu a zobrazí se výsledek pro nové hodnoty.","noDraw":"Bez dobrání karet.","nextCard":"Výsledek platí pouze pro nejbližší kartu.","twoCards":"Šance na zásah v následujících dvou kartách. Pokud počítáte od flopu, zahrnuje i river.","severalCards":"Šance na zásah během následujících {count} karet."}</script>
+
+    <section class="content-section calculator-section" id="probability-calculator" aria-labelledby="calculator-title">
+      <div class="section-intro">
+        <p class="eyebrow">Modelové dobírání karet</p>
+        <h2 id="calculator-title">Kalkulačka pravděpodobnosti</h2>
+        <p>Zjistěte šanci, že doberete alespoň jeden out. Out je karta, která vám pomůže sestavit požadovanou kombinaci.</p>
+      </div>
+      <div class="calculator-panel">
+        <form id="outs-form" novalidate>
+          <noscript><p class="form-error">Pro použití kalkulačky zapněte JavaScript. Přehled kombinací funguje i bez něj.</p></noscript>
+          <div class="input-grid">
+            <div class="field">
+              <label for="outs">Počet outů</label>
+              <input id="outs" name="outs" type="number" inputmode="numeric" min="0" max="52" step="1" value="9" required aria-describedby="outs-error">
+              <p class="form-error" id="outs-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="remaining">Zbývající karty</label>
+              <input id="remaining" name="remaining" type="number" inputmode="numeric" min="0" max="52" step="1" value="47" required aria-describedby="remaining-error">
+              <p class="form-error" id="remaining-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="draws">Dobírané karty</label>
+              <input id="draws" name="draws" type="number" inputmode="numeric" min="0" max="52" step="1" value="2" required aria-describedby="draws-error">
+              <p class="form-error" id="draws-error" hidden></p>
+            </div>
+          </div>
+          <button class="button button-primary" type="submit" disabled>Spočítat pravděpodobnost <span aria-hidden="true">→</span></button>
+        </form>
+
+        <output id="result" form="outs-form" for="outs remaining draws" class="result" aria-live="polite" aria-atomic="true">
+          <span class="result-label">Šance na alespoň jeden out</span>
+          <strong id="result-value">—</strong>
+          <span id="result-detail">Příklad s 9 outy, 47 zbývajícími kartami a dobráním 2 karet.</span>
+        </output>
+      </div>
+      <div class="section-guide">
+        <h3>Jak používat kalkulačku?</h3>
+        <h4>Co zadat?</h4>
+        <dl class="guide-definitions">
+            <div><dt>Počet outů</dt><dd>Spočítejte neznámé karty, které vám pomohou doplnit kombinaci. Pokud vidíte čtyři srdce a chcete barvu, zbývá devět srdcí.</dd></div>
+            <div><dt>Zbývající karty</dt><dd>Zadejte počet karet, které ještě nevidíte. Po flopu zadejte 47, pokud znáte jen své dvě karty a tři společné karty.</dd></div>
+            <div><dt>Dobírané karty</dt><dd>Zadejte 1 pro nejbližší kartu nebo 2 po flopu, pokud chcete zahrnout turn i river.</dd></div>
+        </dl>
+        <h4>Jak číst výsledek?</h4>
+        <p>Zvolte „Spočítat pravděpodobnost“. Procento vyjadřuje šanci na dobrání alespoň jednoho outu během zadaného počtu karet.</p>
+        <p>Každá neznámá karta má stejnou šanci na dobrání. Karty se do balíčku nevracejí a množina outů se nemění.</p>
+        <p class="reference-note">Příklad. Po flopu vidíte čtyři srdce. Zadejte 9 outů, 47 zbývajících karet a 2 dobírané karty. Výsledek 34,97 % je šance dobrat srdce do riveru. Při dobrání 1 karty výsledek 19,15 % platí jen pro turn.</p>
+      </div>
+    </section>
+
+    <script type="application/json" id="equity-messages">{"chooseCard":"Vyberte kartu","missingHands":"Vyberte dvě karty pro sebe i pro každého soupeře.","missingBoard":"Doplňte všechny společné karty pro vybranou fázi rozdání.","duplicateCard":"Tato karta už je vybraná. Zvolte jinou.","invalidCard":"Vyberte kartu ze seznamu.","estimated":"Odhad z {count} náhodných pokusů.","exact":"Přesný výsledek. Počet prověřených sad společných karet je {count}.","ranks":{"A":"eso","K":"král","Q":"dáma","J":"kluk","T":"desítka"},"suits":{"s":"piky","h":"srdce","d":"káry","c":"kříže"},"cardLabel":"{rank} – {suit}"}</script>
+
+    <section id="equity-calculator" class="content-section" aria-labelledby="equity-title">
+      <div class="section-intro">
+        <h2 id="equity-title">Kalkulačka equity</h2>
+        <p>Porovnejte své karty s kartami soupeřů v modelovém rozdání.</p>
+      </div>
+      <form id="equity-form" class="equity-panel" novalidate>
+        <noscript><p class="form-error">Pro použití kalkulačky zapněte JavaScript. Přehled kombinací funguje i bez něj.</p></noscript>
+        <div class="equity-settings">
+          <div class="field">
+            <label for="opponent-count">Počet soupeřů</label>
+            <select id="opponent-count" disabled>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="board-stage">Fáze rozdání</label>
+            <select id="board-stage" disabled>
+              <option value="0">Před flopem (0 karet)</option>
+              <option value="3">Po flopu (3 karty)</option>
+              <option value="4">Po turnu (4 karty)</option>
+              <option value="5">Po riveru (5 karet)</option>
+            </select>
+          </div>
+        </div>
+        <div class="equity-hands">
+          <fieldset class="equity-card-group" data-hand="0" disabled>
+            <legend>Vaše karty</legend>
+            <div class="card-fields">
+              <div class="field"><label for="hand-0-card-1">Karta 1</label><select id="hand-0-card-1" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="hand-0-card-2">Karta 2</label><select id="hand-0-card-2" data-card required aria-describedby="equity-error"></select></div>
+            </div>
+          </fieldset>
+          <fieldset class="equity-card-group" data-hand="1" disabled>
+            <legend>Soupeř 1</legend>
+            <div class="card-fields">
+              <div class="field"><label for="hand-1-card-1">Karta 1</label><select id="hand-1-card-1" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="hand-1-card-2">Karta 2</label><select id="hand-1-card-2" data-card required aria-describedby="equity-error"></select></div>
+            </div>
+          </fieldset>
+          <fieldset class="equity-card-group" data-hand="2" hidden disabled>
+            <legend>Soupeř 2</legend>
+            <div class="card-fields">
+              <div class="field"><label for="hand-2-card-1">Karta 1</label><select id="hand-2-card-1" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="hand-2-card-2">Karta 2</label><select id="hand-2-card-2" data-card required aria-describedby="equity-error"></select></div>
+            </div>
+          </fieldset>
+          <fieldset class="equity-card-group" data-hand="3" hidden disabled>
+            <legend>Soupeř 3</legend>
+            <div class="card-fields">
+              <div class="field"><label for="hand-3-card-1">Karta 1</label><select id="hand-3-card-1" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="hand-3-card-2">Karta 2</label><select id="hand-3-card-2" data-card required aria-describedby="equity-error"></select></div>
+            </div>
+          </fieldset>
+        </div>
+        <fieldset id="equity-board" class="equity-card-group" hidden disabled>
+          <legend>Společné karty</legend>
+          <div class="card-fields">
+              <div class="field"><label for="board-card-1">Karta 1</label><select id="board-card-1" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="board-card-2">Karta 2</label><select id="board-card-2" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="board-card-3">Karta 3</label><select id="board-card-3" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="board-card-4">Karta 4</label><select id="board-card-4" data-card required aria-describedby="equity-error"></select></div>
+              <div class="field"><label for="board-card-5">Karta 5</label><select id="board-card-5" data-card required aria-describedby="equity-error"></select></div>
+          </div>
+        </fieldset>
+        <p id="equity-error" class="form-error" role="alert"></p>
+        <button class="button button-primary" type="submit" disabled>Spočítat equity <span aria-hidden="true">→</span></button>
+      </form>
+
+      <div id="equity-results" class="equity-results" hidden>
+        <h3 id="equity-results-title" tabindex="-1">Výsledky equity</h3>
+        <p id="equity-method"></p>
+        <div class="table-panel">
+          <table aria-labelledby="equity-results-title" aria-describedby="equity-method">
+            <thead>
+              <tr><th scope="col">Hráč</th><th scope="col">Výhra</th><th scope="col">Remíza</th><th scope="col">Equity</th></tr>
+            </thead>
+            <tbody id="equity-rows"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="section-guide">
+        <h3>Jak používat kalkulačku equity?</h3>
+        <h4>Co zadat?</h4>
+        <p>Zvolte počet soupeřů. Vyberte dvě karty pro každého hráče. Před flopem společné karty nevybírejte. Po flopu vyberte tři, po turnu čtyři a po riveru pět. Zvolte „Spočítat equity“.</p>
+        <h4>Jak číst výsledek?</h4>
+        <p>Výhra je šance získat bank bez dělení. Remíza je šance rozdělit si bank s dalšími vítězi. Equity je průměrný podíl na banku. Za samostatnou výhru získáte celý bank, při remíze dvou hráčů polovinu.</p>
+        <p class="reference-note">Příklad. Pokud samostatně vyhrajete ve 40 % rozdání a remizujete s jedním soupeřem ve 20 %, vaše equity je 50 %. Výhry přidají 40 % a polovina dělených banků dalších 10 %.</p>
+      </div>
+    </section>
+
+    <section id="learn" class="content-section" aria-labelledby="learn-title">
+      <div class="section-intro">
+        <h2 id="learn-title">Výuka</h2>
+        <p><a href="#basic-rules">Základní pravidla hry</a></p>
+      </div>
+      <article id="basic-rules" class="lesson-panel" aria-labelledby="rules-title">
+        <h3 id="rules-title">Základní pravidla hry</h3>
+        <p>Cílem je vyhrát bank, tedy žetony vsazené v průběhu rozdání. Vyhrajete, pokud ostatní hráči zahodí karty nebo pokud při odkrytí karet máte nejlepší kombinaci. Hráči se stejnou nejlepší kombinací si bank rozdělí.</p>
+        <h4>Malý a velký blind</h4>
+        <p>Blindy jsou povinné sázky před rozdáním karet. U stolu se třemi a více hráči vloží malý blind hráč nalevo od žetonu rozdávajícího a velký blind hráč na dalším místě. Velký blind bývá dvojnásobný. Hrají-li jen dva hráči, malý blind vkládá hráč se žetonem rozdávajícího. Žeton se po každém rozdání posune.</p>
+        <h4>Průběh rozdání</h4>
+        <dl class="guide-definitions">
+            <div><dt>Preflop</dt><dd>Každý hráč dostane dvě vlastní zakryté karty. Následuje první kolo sázek.</dd></div>
+            <div><dt>Flop</dt><dd>Na stůl přijdou tři odkryté společné karty. Následuje další kolo sázek.</dd></div>
+            <div><dt>Turn</dt><dd>Přibude čtvrtá společná karta a další kolo sázek.</dd></div>
+            <div><dt>River</dt><dd>Přibude pátá a poslední společná karta. Následuje poslední kolo sázek.</dd></div>
+            <div><dt>Odkrytí karet</dt><dd>Pokud po posledním kole sázek zůstanou alespoň dva hráči, porovnají své nejlepší pětikaretní kombinace.</dd></div>
+        </dl>
+        <h4>Co můžete udělat, když jste na řadě?</h4>
+        <dl class="guide-definitions">
+            <div><dt>Zahodit (fold)</dt><dd>Položíte karty a vzdáte se možnosti vyhrát tento bank.</dd></div>
+            <div><dt>Počkat (check)</dt><dd>Předáte tah bez přidání žetonů. Jde to, pokud nemusíte dorovnat sázku.</dd></div>
+            <div><dt>Dorovnat (call)</dt><dd>Přidáte tolik žetonů, abyste dorovnali současnou sázku.</dd></div>
+            <div><dt>Vsadit (bet)</dt><dd>Vložíte první sázku v daném kole. Před flopem se jako první sázka počítá velký blind.</dd></div>
+            <div><dt>Navýšit (raise)</dt><dd>Zvýšíte současnou sázku.</dd></div>
+        </dl>
+        <h4>Jak sestavit nejlepších pět karet?</h4>
+        <p>Na riveru vyberete nejsilnějších pět karet ze sedmi dostupných. Můžete použít obě své karty, jednu nebo jen karty společné. Kombinace jsou níže seřazeny od nejsilnější po nejslabší.</p>
+        <ol class="lesson-ranks">
+              <li>Královská postupka</li>
+              <li>Postupka v barvě</li>
+              <li>Čtveřice</li>
+              <li>Full house</li>
+              <li>Barva</li>
+              <li>Postupka</li>
+              <li>Trojice</li>
+              <li>Dva páry</li>
+              <li>Jeden pár</li>
+              <li>Vysoká karta</li>
+        </ol>
+        <p><a href="#hand-rankings">Prohlédnout kombinace</a></p>
+        <div class="reference-note">
+          <strong>Příklad rozdání</strong>
+          <p>Máte A♠ a K♦. Soupeř drží A♦ a Q♣. Na flopu jsou A♥, 7♣ a 2♦, na turnu přijde K♠ a na riveru 4♣. Při odkrytí karet získáte s A♠ A♥ K♦ K♠ 7♣ dva páry. Soupeř má jen pár es, takže vyhráváte.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span class="wordmark"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</span>
+      <span>Výuková cvičení s modelovými rozdáními.</span>
+    </div>
+  </footer>
+</body>
+</html>
