@@ -38,15 +38,22 @@
         <p>Rozwiąż 10 zadań od najprostszych do trudniejszych. Po każdej odpowiedzi zobaczysz, które karty się liczą.</p>
       </div>
       <noscript><p>Włącz JavaScript, aby rozwiązać quiz.</p></noscript>
-      <div id="quiz" class="lesson-panel" hidden>
-        <p id="quiz-progress" class="eyebrow"></p>
-        <h2 id="quiz-question" tabindex="-1"></h2>
-        <div id="quiz-cards"></div>
-        <fieldset id="quiz-options">
-          <legend id="quiz-instruction"></legend>
-          <p id="quiz-selection-count" role="status" hidden></p>
-          <div id="quiz-choices"></div>
-        </fieldset>
+      <div id="quiz" class="quiz-panel" hidden>
+        <header class="quiz-header">
+          <div class="quiz-progress">
+            <p id="quiz-progress"></p>
+            <progress id="quiz-meter" aria-labelledby="quiz-progress"></progress>
+          </div>
+          <h2 id="quiz-question" tabindex="-1"></h2>
+        </header>
+        <div class="quiz-workspace">
+          <div id="quiz-cards"></div>
+          <fieldset id="quiz-options">
+            <legend id="quiz-instruction"></legend>
+            <p id="quiz-selection-count" role="status" hidden></p>
+            <div id="quiz-choices"></div>
+          </fieldset>
+        </div>
         <div class="quiz-feedback" id="quiz-feedback" tabindex="-1" hidden>
           <h3 id="quiz-verdict"></h3>
           <p id="quiz-explanation"></p>
@@ -57,7 +64,7 @@
           <button type="button" class="button button-primary" id="quiz-next" hidden>Dalej</button>
         </div>
       </div>
-      <section id="quiz-summary" class="lesson-panel" aria-labelledby="quiz-summary-title" hidden>
+      <section id="quiz-summary" class="quiz-summary" aria-labelledby="quiz-summary-title" hidden>
         <h2 id="quiz-summary-title" tabindex="-1">Podsumowanie</h2>
         <p id="quiz-score"></p>
         <div class="quiz-actions">

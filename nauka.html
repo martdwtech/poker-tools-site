@@ -32,32 +32,39 @@
     <section id="learn" class="content-section" aria-labelledby="learn-title">
       <div class="section-intro">
         <h1 id="learn-title">Nauka</h1>
-        <p><a href="#basic-rules">Podstawowe zasady gry</a></p>
       </div>
-      <article id="basic-rules" class="lesson-panel" aria-labelledby="rules-title">
-        <h3 id="rules-title">Podstawowe zasady gry</h3>
-        <p>Celem gry jest zdobycie puli, czyli wszystkich żetonów zebranych w rozdaniu. Wygrywasz, gdy pozostali gracze spasują albo gdy masz najlepszy układ przy odkryciu kart. Jeśli najlepszy układ ma kilka osób, dzielą pulę.</p>
-        <h4>Mała i duża ciemna</h4>
-        <p>Ciemne to obowiązkowe wpłaty przed rozdaniem kart. Przy stole z co najmniej trzema graczami małą ciemną wpłaca osoba po lewej od znacznika rozdającego, a dużą kolejna osoba. Duża ciemna jest zwykle dwa razy większa. Gdy grają tylko dwie osoby, małą ciemną wpłaca osoba ze znacznikiem. Znacznik przesuwa się co rozdanie.</p>
-        <h4>Przebieg rozdania</h4>
-        <dl class="guide-definitions">
+      <div class="lesson-layout">
+        <nav class="lesson-index" aria-label="Nauka">
+          <a href="#basic-rules">Podstawowe zasady gry</a>
+          <a href="#rules-stages">Przebieg rozdania</a>
+          <a href="#rules-actions">Co możesz zrobić w swojej kolejce?</a>
+          <a href="#rules-best-hand">Jak ułożyć najlepsze pięć kart?</a>
+          <a href="#hand-rankings">Układy pokerowe</a>
+        </nav>
+        <article id="basic-rules" class="lesson-panel" aria-labelledby="rules-title">
+          <h3 id="rules-title">Podstawowe zasady gry</h3>
+          <p>Celem gry jest zdobycie puli, czyli wszystkich żetonów zebranych w rozdaniu. Wygrywasz, gdy pozostali gracze spasują albo gdy masz najlepszy układ przy odkryciu kart. Jeśli najlepszy układ ma kilka osób, dzielą pulę.</p>
+          <h4>Mała i duża ciemna</h4>
+          <p>Ciemne to obowiązkowe wpłaty przed rozdaniem kart. Przy stole z co najmniej trzema graczami małą ciemną wpłaca osoba po lewej od znacznika rozdającego, a dużą kolejna osoba. Duża ciemna jest zwykle dwa razy większa. Gdy grają tylko dwie osoby, małą ciemną wpłaca osoba ze znacznikiem. Znacznik przesuwa się co rozdanie.</p>
+          <h4 id="rules-stages">Przebieg rozdania</h4>
+          <dl class="guide-definitions deal-timeline">
             <div><dt>Preflop</dt><dd>Każdy dostaje dwie zakryte karty własne. Odbywa się pierwsza runda licytacji.</dd></div>
             <div><dt>Flop</dt><dd>Na stole pojawiają się trzy odkryte karty wspólne. Odbywa się kolejna runda licytacji.</dd></div>
             <div><dt>Turn</dt><dd>Pojawia się czwarta karta wspólna. Gracze znów mogą licytować.</dd></div>
             <div><dt>River</dt><dd>Pojawia się piąta i ostatnia karta wspólna. To ostatnia runda licytacji.</dd></div>
             <div><dt>Odkrycie kart</dt><dd>Jeśli po ostatniej licytacji w rozdaniu zostały co najmniej dwie osoby, porównują swoje najlepsze układy pięciokartowe.</dd></div>
-        </dl>
-        <h4>Co możesz zrobić w swojej kolejce?</h4>
-        <dl class="guide-definitions">
+          </dl>
+          <h4 id="rules-actions">Co możesz zrobić w swojej kolejce?</h4>
+          <dl class="guide-definitions action-list">
             <div><dt>Pas</dt><dd>Odkładasz karty i rezygnujesz z walki o pulę w tym rozdaniu.</dd></div>
             <div><dt>Czekanie</dt><dd>Oddajesz kolejkę bez dokładania żetonów. Możesz to zrobić, gdy nie masz zakładu do wyrównania.</dd></div>
             <div><dt>Sprawdzenie</dt><dd>Dokładasz tyle żetonów, ile brakuje Ci do wyrównania bieżącego zakładu.</dd></div>
             <div><dt>Postawienie zakładu</dt><dd>Jako pierwszy w danej rundzie stawiasz żetony. Przed flopem duża ciemna jest już pierwszym zakładem.</dd></div>
             <div><dt>Podbicie</dt><dd>Zwiększasz kwotę bieżącego zakładu.</dd></div>
-        </dl>
-        <h4>Jak ułożyć najlepsze pięć kart?</h4>
-        <p>Na riverze wybierasz pięć najlepszych kart z siedmiu dostępnych. Możesz użyć obu własnych kart, jednej własnej albo samych kart wspólnych. Poniżej kolejność układów od najsilniejszego do najsłabszego.</p>
-        <ol class="lesson-ranks">
+          </dl>
+          <h4 id="rules-best-hand">Jak ułożyć najlepsze pięć kart?</h4>
+          <p>Na riverze wybierasz pięć najlepszych kart z siedmiu dostępnych. Możesz użyć obu własnych kart, jednej własnej albo samych kart wspólnych. Poniżej kolejność układów od najsilniejszego do najsłabszego.</p>
+          <ol class="lesson-ranks">
               <li>Poker królewski</li>
               <li>Poker</li>
               <li>Kareta</li>
@@ -68,13 +75,14 @@
               <li>Dwie pary</li>
               <li>Para</li>
               <li>Wysoka karta</li>
-        </ol>
-        <p><a href="#hand-rankings">Zobacz ranking układów</a></p>
-        <div class="reference-note">
-          <strong>Przykład rozdania</strong>
-          <p>Masz A♠ i K♦. Przeciwnik ma A♦ i Q♣. Na stole pojawiają się A♥, 7♣ i 2♦ (flop), potem K♠ (turn) i 4♣ (river). Przy odkryciu kart Twój najlepszy układ to A♠ A♥ K♦ K♠ 7♣, czyli dwie pary. Przeciwnik ma jedną parę asów, więc wygrywasz.</p>
-        </div>
-      </article>
+          </ol>
+          <p><a href="#hand-rankings">Zobacz ranking układów</a></p>
+          <div class="reference-note">
+            <strong>Przykład rozdania</strong>
+            <p>Masz A♠ i K♦. Przeciwnik ma A♦ i Q♣. Na stole pojawiają się A♥, 7♣ i 2♦ (flop), potem K♠ (turn) i 4♣ (river). Przy odkryciu kart Twój najlepszy układ to A♠ A♥ K♦ K♠ 7♣, czyli dwie pary. Przeciwnik ma jedną parę asów, więc wygrywasz.</p>
+          </div>
+        </article>
+      </div>
     </section>
     <section class="content-section" id="hand-rankings" aria-labelledby="rankings-title">
       <div class="section-intro rankings-intro">

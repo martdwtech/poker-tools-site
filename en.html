@@ -33,20 +33,27 @@
   <main id="main" class="shell" tabindex="-1">
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-copy">
+        <p class="eyebrow">Texas Hold’em</p>
         <h1 id="page-title">Learn the hands.<br><em>Understand the odds.</em></h1>
-        <p>See what beats what, explore how often five-card hands appear, and practice drawing to an out with a hypothetical deck.</p>
+        <p class="hero-lead">See what beats what, explore how often five-card hands appear, and practice drawing to an out with a hypothetical deck.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#hand-rankings">Explore hand rankings <span aria-hidden="true">→</span></a>
           <a class="button button-secondary" href="#probability-calculator">Try the calculator</a>
         </div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="card-fan">
-          <div class="hero-card hero-card-left"><span class="card-corner">K<br>♠</span><span class="card-suit">♠</span><span class="card-corner opposite">K<br>♠</span></div>
-          <div class="hero-card hero-card-right"><span class="card-corner">Q<br>♠</span><span class="card-suit">♠</span><span class="card-corner opposite">Q<br>♠</span></div>
-          <div class="hero-card hero-card-front"><span class="card-corner">A<br>♠</span><span class="card-suit">♠</span><span class="card-corner opposite">A<br>♠</span></div>
+      <figure class="hero-tableau">
+        <figcaption class="tableau-caption">
+          <span>Example</span>
+          <strong>Royal flush</strong>
+        </figcaption>
+        <div class="tableau-cards" role="img" aria-label="ace of spades, king of spades, queen of spades, jack of spades, ten of spades">
+          <span class="tableau-card" aria-hidden="true"><span>A</span><span>♠</span></span>
+          <span class="tableau-card" aria-hidden="true"><span>K</span><span>♠</span></span>
+          <span class="tableau-card" aria-hidden="true"><span>Q</span><span>♠</span></span>
+          <span class="tableau-card" aria-hidden="true"><span>J</span><span>♠</span></span>
+          <span class="tableau-card" aria-hidden="true"><span>10</span><span>♠</span></span>
         </div>
-      </div>
+      </figure>
     </section>
 
     <section class="content-section" id="hand-rankings" aria-labelledby="rankings-title">
@@ -137,47 +144,53 @@
         <h2 id="calculator-title">Probability Calculator</h2>
         <p>Find the chance of drawing at least one out. An out is a card that helps you complete the hand you want.</p>
       </div>
-      <div class="calculator-panel">
-        <form id="outs-form" novalidate>
-          <noscript><p class="form-error">Enable JavaScript to use the calculator. The hand rankings work without it.</p></noscript>
-          <div class="input-grid">
-            <div class="field">
-              <label for="outs">Outs</label>
-              <input id="outs" name="outs" type="number" inputmode="numeric" min="0" max="52" step="1" value="9" required aria-describedby="outs-error">
-              <p class="form-error" id="outs-error" hidden></p>
-            </div>
-            <div class="field">
-              <label for="remaining">Cards remaining</label>
-              <input id="remaining" name="remaining" type="number" inputmode="numeric" min="0" max="52" step="1" value="47" required aria-describedby="remaining-error">
-              <p class="form-error" id="remaining-error" hidden></p>
-            </div>
-            <div class="field">
-              <label for="draws">Cards drawn</label>
-              <input id="draws" name="draws" type="number" inputmode="numeric" min="0" max="52" step="1" value="2" required aria-describedby="draws-error">
-              <p class="form-error" id="draws-error" hidden></p>
-            </div>
-          </div>
-          <button class="button button-primary" type="submit" disabled>Calculate probability <span aria-hidden="true">→</span></button>
-        </form>
+      <div class="tool-layout probability-layout">
+        <div class="tool-workbench">
+          <div class="calculator-panel">
+            <form id="outs-form" novalidate>
+              <noscript><p class="form-error">Enable JavaScript to use the calculator. The hand rankings work without it.</p></noscript>
+              <div class="input-grid">
+                <div class="field">
+                  <label for="outs">Outs</label>
+                  <input id="outs" name="outs" type="number" inputmode="numeric" min="0" max="52" step="1" value="9" required aria-describedby="outs-error">
+                  <p class="form-error" id="outs-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="remaining">Cards remaining</label>
+                  <input id="remaining" name="remaining" type="number" inputmode="numeric" min="0" max="52" step="1" value="47" required aria-describedby="remaining-error">
+                  <p class="form-error" id="remaining-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="draws">Cards drawn</label>
+                  <input id="draws" name="draws" type="number" inputmode="numeric" min="0" max="52" step="1" value="2" required aria-describedby="draws-error">
+                  <p class="form-error" id="draws-error" hidden></p>
+                </div>
+              </div>
+              <button class="button button-primary" type="submit" disabled>Calculate probability <span aria-hidden="true">→</span></button>
+            </form>
 
-        <output id="result" form="outs-form" for="outs remaining draws" class="result" aria-live="polite" aria-atomic="true">
-          <span class="result-label">Chance of at least one out</span>
-          <strong id="result-value">—</strong>
-          <span id="result-detail">Example with 9 outs, 47 cards remaining, and 2 draws.</span>
-        </output>
-      </div>
-      <div class="section-guide">
-        <h3>How to use the calculator</h3>
-        <h4>What to enter</h4>
-        <dl class="guide-definitions">
+            <output id="result" form="outs-form" for="outs remaining draws" class="result" aria-live="polite" aria-atomic="true">
+              <span class="result-label">Chance of at least one out</span>
+              <strong id="result-value">—</strong>
+              <span id="result-detail">Example with 9 outs, 47 cards remaining, and 2 draws.</span>
+            </output>
+          </div>
+        </div>
+        <div class="section-guide tool-guide">
+          <h3>How to use the calculator</h3>
+          <h4>What to enter</h4>
+          <dl class="guide-definitions">
             <div><dt>Outs</dt><dd>Count unseen cards that help you complete your hand. If you have four hearts and need one more for a flush, there are nine hearts left.</dd></div>
             <div><dt>Cards remaining</dt><dd>Enter the number of cards you have not seen. After the flop, enter 47 if you know only your two cards and the three community cards.</dd></div>
             <div><dt>Cards drawn</dt><dd>Enter 1 to count only the next card, or 2 after the flop to count the turn and river.</dd></div>
-        </dl>
-        <h4>How to read the result</h4>
-        <p>Select Calculate probability. The percentage tells you how often you would hit at least one out in the number of cards drawn.</p>
-        <p>Each unseen card is equally likely. Cards are drawn without replacement and the set of outs stays fixed.</p>
-        <p class="reference-note">Example. You see four hearts after the flop. Enter 9 outs, 47 cards remaining, and 2 draws. The 34.97% result is your chance of hitting a heart by the river. With 1 draw, 19.15% is your chance of hitting on the turn alone.</p>
+          </dl>
+        </div>
+        <div class="section-guide result-guide">
+          <h3>How to read the result</h3>
+          <p>Select Calculate probability. The percentage tells you how often you would hit at least one out in the number of cards drawn.</p>
+          <p>Each unseen card is equally likely. Cards are drawn without replacement and the set of outs stays fixed.</p>
+          <p class="reference-note">Example. You see four hearts after the flop. Enter 9 outs, 47 cards remaining, and 2 draws. The 34.97% result is your chance of hitting a heart by the river. With 1 draw, 19.15% is your chance of hitting on the turn alone.</p>
+        </div>
       </div>
     </section>
 
@@ -188,28 +201,30 @@
         <h2 id="equity-title">Equity Calculator</h2>
         <p>Compare your hand with opponents’ hands in a hypothetical deal.</p>
       </div>
-      <form id="equity-form" class="equity-panel" novalidate>
-        <noscript><p class="form-error">Enable JavaScript to use the calculator. The hand rankings work without it.</p></noscript>
-        <div class="equity-settings">
-          <div class="field">
-            <label for="opponent-count">Number of opponents</label>
-            <select id="opponent-count" disabled>
-              <option value="1">1</option>
-              <option value="2">2</option>
-              <option value="3">3</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="board-stage">Stage of the hand</label>
-            <select id="board-stage" disabled>
-              <option value="0">Preflop (0 cards)</option>
-              <option value="3">After the flop (3 cards)</option>
-              <option value="4">After the turn (4 cards)</option>
-              <option value="5">After the river (5 cards)</option>
-            </select>
-          </div>
-        </div>
-        <div class="equity-hands">
+      <div class="tool-layout">
+        <div class="tool-workbench">
+          <form id="equity-form" class="equity-panel" novalidate>
+            <noscript><p class="form-error">Enable JavaScript to use the calculator. The hand rankings work without it.</p></noscript>
+            <div class="equity-settings">
+              <div class="field">
+                <label for="opponent-count">Number of opponents</label>
+                <select id="opponent-count" disabled>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="board-stage">Stage of the hand</label>
+                <select id="board-stage" disabled>
+                  <option value="0">Preflop (0 cards)</option>
+                  <option value="3">After the flop (3 cards)</option>
+                  <option value="4">After the turn (4 cards)</option>
+                  <option value="5">After the river (5 cards)</option>
+                </select>
+              </div>
+            </div>
+            <div class="equity-hands">
           <fieldset class="equity-card-group" data-hand="0" disabled>
             <legend>Your hand</legend>
             <div class="card-fields">
@@ -238,72 +253,81 @@
               <div class="field"><label for="hand-3-card-2">Card 2</label><select id="hand-3-card-2" data-card required aria-describedby="equity-error"></select></div>
             </div>
           </fieldset>
-        </div>
-        <fieldset id="equity-board" class="equity-card-group" hidden disabled>
-          <legend>Community cards</legend>
-          <div class="card-fields">
+            </div>
+            <fieldset id="equity-board" class="equity-card-group" hidden disabled>
+              <legend>Community cards</legend>
+              <div class="card-fields">
               <div class="field"><label for="board-card-1">Card 1</label><select id="board-card-1" data-card required aria-describedby="equity-error"></select></div>
               <div class="field"><label for="board-card-2">Card 2</label><select id="board-card-2" data-card required aria-describedby="equity-error"></select></div>
               <div class="field"><label for="board-card-3">Card 3</label><select id="board-card-3" data-card required aria-describedby="equity-error"></select></div>
               <div class="field"><label for="board-card-4">Card 4</label><select id="board-card-4" data-card required aria-describedby="equity-error"></select></div>
               <div class="field"><label for="board-card-5">Card 5</label><select id="board-card-5" data-card required aria-describedby="equity-error"></select></div>
-          </div>
-        </fieldset>
-        <p id="equity-error" class="form-error" role="alert"></p>
-        <button class="button button-primary" type="submit" disabled>Calculate equity <span aria-hidden="true">→</span></button>
-      </form>
+              </div>
+            </fieldset>
+            <p id="equity-error" class="form-error" role="alert"></p>
+            <button class="button button-primary" type="submit" disabled>Calculate equity <span aria-hidden="true">→</span></button>
+          </form>
 
-      <div id="equity-results" class="equity-results" hidden>
-        <h3 id="equity-results-title" tabindex="-1">Equity results</h3>
-        <p id="equity-method"></p>
-        <div class="table-panel">
-          <table aria-labelledby="equity-results-title" aria-describedby="equity-method">
-            <thead>
-              <tr><th scope="col">Hand</th><th scope="col">Win</th><th scope="col">Tie</th><th scope="col">Equity</th></tr>
-            </thead>
-            <tbody id="equity-rows"></tbody>
-          </table>
+          <div id="equity-results" class="equity-results" hidden>
+            <h3 id="equity-results-title" tabindex="-1">Equity results</h3>
+            <p id="equity-method"></p>
+            <div class="table-panel">
+              <table aria-labelledby="equity-results-title" aria-describedby="equity-method">
+                <thead>
+                  <tr><th scope="col">Hand</th><th scope="col">Win</th><th scope="col">Tie</th><th scope="col">Equity</th></tr>
+                </thead>
+                <tbody id="equity-rows"></tbody>
+              </table>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="section-guide">
-        <h3>How to use the equity calculator</h3>
-        <h4>What to enter</h4>
-        <p>Choose the number of opponents and select two cards for each hand. Leave the community cards empty before the flop. Choose three cards after the flop, four after the turn, or five after the river. Select Calculate equity.</p>
-        <h4>How to read the result</h4>
-        <p>Win is the chance you take the pot on your own. Tie is the chance you share it with other winners. Equity is your average share of the pot. An outright win gives you the whole pot, and a two-player tie gives you half.</p>
-        <p class="reference-note">Example. If you win outright 40% of the time and tie with one other player 20% of the time, your equity is 50%. That adds 40% from wins and 10% from your half of the tied pots.</p>
+        <div class="section-guide tool-guide">
+          <h3>How to use the equity calculator</h3>
+          <h4>What to enter</h4>
+          <p>Choose the number of opponents and select two cards for each hand. Leave the community cards empty before the flop. Choose three cards after the flop, four after the turn, or five after the river. Select Calculate equity.</p>
+          <h4>How to read the result</h4>
+          <p>Win is the chance you take the pot on your own. Tie is the chance you share it with other winners. Equity is your average share of the pot. An outright win gives you the whole pot, and a two-player tie gives you half.</p>
+          <p class="reference-note">Example. If you win outright 40% of the time and tie with one other player 20% of the time, your equity is 50%. That adds 40% from wins and 10% from your half of the tied pots.</p>
+        </div>
       </div>
     </section>
 
     <section id="learn" class="content-section" aria-labelledby="learn-title">
       <div class="section-intro">
         <h2 id="learn-title">Learn</h2>
-        <p><a href="#basic-rules">Basic rules</a></p>
       </div>
-      <article id="basic-rules" class="lesson-panel" aria-labelledby="rules-title">
-        <h3 id="rules-title">Basic rules</h3>
-        <p>The goal is to win the pot, the chips collected during the hand. You win when everyone else folds or when you have the best hand at showdown. Players with the same best hand split the pot.</p>
-        <h4>Small and big blinds</h4>
-        <p>Blinds are required bets made before cards are dealt. With at least three players, the seat to the left of the dealer button posts the small blind and the next seat posts the big blind. The big blind is usually twice as large. With two players, the player on the button posts the small blind. The button moves after each hand.</p>
-        <h4>How a hand plays out</h4>
-        <dl class="guide-definitions">
+      <div class="lesson-layout">
+        <nav class="lesson-index" aria-label="Learn">
+          <a href="#basic-rules">Basic rules</a>
+          <a href="#rules-stages">How a hand plays out</a>
+          <a href="#rules-actions">What you can do on your turn</a>
+          <a href="#rules-best-hand">Making your best five-card hand</a>
+          <a href="#hand-rankings">Hand Rankings</a>
+        </nav>
+        <article id="basic-rules" class="lesson-panel" aria-labelledby="rules-title">
+          <h3 id="rules-title">Basic rules</h3>
+          <p>The goal is to win the pot, the chips collected during the hand. You win when everyone else folds or when you have the best hand at showdown. Players with the same best hand split the pot.</p>
+          <h4>Small and big blinds</h4>
+          <p>Blinds are required bets made before cards are dealt. With at least three players, the seat to the left of the dealer button posts the small blind and the next seat posts the big blind. The big blind is usually twice as large. With two players, the player on the button posts the small blind. The button moves after each hand.</p>
+          <h4 id="rules-stages">How a hand plays out</h4>
+          <dl class="guide-definitions deal-timeline">
             <div><dt>Preflop</dt><dd>Each player gets two private cards, followed by the first betting round.</dd></div>
             <div><dt>Flop</dt><dd>Three face-up community cards are dealt, followed by another betting round.</dd></div>
             <div><dt>Turn</dt><dd>A fourth community card is dealt, followed by another betting round.</dd></div>
             <div><dt>River</dt><dd>A fifth and final community card is dealt, followed by the last betting round.</dd></div>
             <div><dt>Showdown</dt><dd>If at least two players remain after the final betting round, they compare their best five-card hands.</dd></div>
-        </dl>
-        <h4>What you can do on your turn</h4>
-        <dl class="guide-definitions">
+          </dl>
+          <h4 id="rules-actions">What you can do on your turn</h4>
+          <dl class="guide-definitions action-list">
             <div><dt>Fold</dt><dd>Give up your cards and your chance to win this pot.</dd></div>
             <div><dt>Check</dt><dd>Pass the action without adding chips. You can check when there is no bet for you to match.</dd></div>
             <div><dt>Call</dt><dd>Add enough chips to match the current bet.</dd></div>
             <div><dt>Bet</dt><dd>Put in the first bet of the round. Before the flop, the big blind counts as the first bet.</dd></div>
             <div><dt>Raise</dt><dd>Increase the current bet.</dd></div>
-        </dl>
-        <h4>Making your best five-card hand</h4>
-        <p>On the river, choose the strongest five cards from the seven available. You can use both, one, or neither of your private cards. The hands below are ordered from strongest to weakest.</p>
-        <ol class="lesson-ranks">
+          </dl>
+          <h4 id="rules-best-hand">Making your best five-card hand</h4>
+          <p>On the river, choose the strongest five cards from the seven available. You can use both, one, or neither of your private cards. The hands below are ordered from strongest to weakest.</p>
+          <ol class="lesson-ranks">
               <li>Royal flush</li>
               <li>Straight flush</li>
               <li>Four of a kind</li>
@@ -314,13 +338,14 @@
               <li>Two pair</li>
               <li>One pair</li>
               <li>High card</li>
-        </ol>
-        <p><a href="#hand-rankings">Explore hand rankings</a></p>
-        <div class="reference-note">
-          <strong>Example hand</strong>
-          <p>You hold A♠ and K♦. Your opponent holds A♦ and Q♣. The flop is A♥, 7♣, 2♦, the turn is K♠, and the river is 4♣. At showdown, your best hand is A♠ A♥ K♦ K♠ 7♣, two pair. Your opponent has a pair of aces, so you win.</p>
-        </div>
-      </article>
+          </ol>
+          <p><a href="#hand-rankings">Explore hand rankings</a></p>
+          <div class="reference-note">
+            <strong>Example hand</strong>
+            <p>You hold A♠ and K♦. Your opponent holds A♦ and Q♣. The flop is A♥, 7♣, 2♦, the turn is K♠, and the river is 4♣. At showdown, your best hand is A♠ A♥ K♦ K♠ 7♣, two pair. Your opponent has a pair of aces, so you win.</p>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
 

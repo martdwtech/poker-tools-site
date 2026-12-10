@@ -3,6 +3,7 @@
 const quiz = document.querySelector('#quiz');
 const quizSummary = document.querySelector('#quiz-summary');
 const questionHeading = document.querySelector('#quiz-question');
+const quizMeter = document.querySelector('#quiz-meter');
 const quizChoices = document.querySelector('#quiz-choices');
 const quizSelectionCount = document.querySelector('#quiz-selection-count');
 const quizFeedback = document.querySelector('#quiz-feedback');
@@ -76,6 +77,8 @@ function renderExercise(focus = true) {
   const question = exerciseSet[questionIndex];
   const board = quizCards(question.board);
   document.querySelector('#quiz-progress').textContent = `Zadanie ${questionIndex + 1} z ${exerciseSet.length}`;
+  quizMeter.max = exerciseSet.length;
+  quizMeter.value = questionIndex + 1;
   questionHeading.textContent = question.title;
   const cardArea = document.querySelector('#quiz-cards');
   cardArea.replaceChildren();
