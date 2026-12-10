@@ -43,10 +43,18 @@ function cardBlock(title, cards, { selectable = false, best, unwanted = [] } = {
   for (const card of cards) {
     const piece = document.createElement(selectable ? 'label' : 'span');
     const suit = suitIndex(card);
-    piece.className = `mini-card quiz-card${suit === 1 || suit === 2 ? ' red' : ''}`;
-    const face = document.createElement('span');
-    face.textContent = cardSymbol(card);
-    face.setAttribute('aria-hidden', 'true');
+    piece.className = `playing-card quiz-card${suit === 1 || suit === 2 ? ' red' : ''}`;
+    const corner = document.createElement('span');
+    const rank = document.createElement('span');
+    const suitMark = document.createElement('span');
+    const pip = document.createElement('span');
+    corner.className = 'card-corner';
+    corner.setAttribute('aria-hidden', 'true');
+    rank.textContent = displayRank(card) === 'T' ? '10' : displayRank(card);
+    suitMark.textContent = pip.textContent = quizSuitSymbols[suit];
+    corner.append(rank, suitMark);
+    pip.className = 'card-pip';
+    pip.setAttribute('aria-hidden', 'true');
     const label = document.createElement('span');
     label.className = 'sr-only';
     label.textContent = cardName(card);
@@ -66,7 +74,7 @@ function cardBlock(title, cards, { selectable = false, best, unwanted = [] } = {
       piece.classList.add('unwanted-card');
       label.textContent += ', zaznaczona niepotrzebnie';
     }
-    piece.append(face, label);
+    piece.append(corner, pip, label);
     strip.append(piece);
   }
   group.append(strip);

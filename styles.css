@@ -156,26 +156,13 @@ h4 { font-size: .93rem; }
   gap: clamp(.3rem, 1vw, .65rem);
   margin-top: clamp(.75rem, 2vw, 1.35rem);
 }
-.tableau-card {
-  position: relative;
-  display: grid;
-  place-items: center;
-  min-width: 0;
-  aspect-ratio: 5 / 7;
-  border: 1px solid #c4d2be;
-  border-radius: var(--radius);
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--serif);
+.tableau-cards .tableau-card {
+  --card-width: 100%;
+  --card-corner-size: clamp(.82rem, 1.55vw, 1.12rem);
+  --card-pip-size: clamp(1.2rem, 3.2vw, 2.5rem);
 }
 .tableau-card:first-child { border-color: var(--green); background: var(--green); }
-.tableau-card span:first-child {
-  position: absolute;
-  inset: .28rem auto auto .38rem;
-  font-size: clamp(.85rem, 1.6vw, 1.18rem);
-  line-height: 1;
-}
-.tableau-card span:last-child { padding-top: .24em; font-size: clamp(1.35rem, 3.6vw, 2.85rem); line-height: 1; }
+.tableau-chips { display: flex; align-items: end; justify-content: flex-end; gap: .28rem; margin-top: .8rem; }
 
 .home-directory {
   display: grid;
@@ -276,20 +263,63 @@ tbody th { font-size: .91rem; font-weight: 680; }
 .ordering { min-width: 1.55rem; color: var(--muted); font: 500 .77rem/1 var(--mono); }
 tbody small { display: block; color: var(--muted); font-size: .76rem; font-weight: 400; }
 .card-strip { display: inline-flex; gap: .22rem; }
-.mini-card {
+.playing-card {
+  position: relative;
   display: grid;
   place-items: center;
-  min-width: 1.7rem;
-  min-height: 1.92rem;
-  padding-inline: .12rem;
-  border-radius: .16rem;
+  width: var(--card-width, 2.65rem);
+  min-width: 0;
+  flex: none;
+  aspect-ratio: 5 / 7;
+  border: 1px solid #b5c3b9;
+  border-radius: var(--radius);
   background: var(--paper);
   color: var(--ink);
-  font-size: .75rem;
-  font-weight: 740;
+  font-variant-numeric: lining-nums tabular-nums;
   white-space: nowrap;
 }
-.mini-card.red { color: var(--red); }
+.playing-card.red { color: var(--red); }
+.card-corner {
+  position: absolute;
+  top: .22em;
+  left: .28em;
+  display: flex;
+  align-items: baseline;
+  gap: .08em;
+  font: 760 var(--card-corner-size, .84rem)/1 system-ui, sans-serif;
+}
+.card-corner > :last-child { font-size: .8em; }
+.card-pip { margin-top: .28em; font: var(--card-pip-size, 1.56rem)/1 var(--serif); }
+.rankings-table .playing-card {
+  --card-width: 2rem;
+  --card-corner-size: .72rem;
+  --card-pip-size: 1rem;
+}
+.poker-chip-stack {
+  display: inline-flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: flex-start;
+  width: 1.65em;
+  min-height: .55em;
+  color: var(--green);
+}
+.poker-chip-stack-paper { color: var(--paper); }
+.poker-chip {
+  width: 100%;
+  height: .55em;
+  border: 1px solid var(--dark-green);
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: inset 0 0 0 1px #ffffff30;
+}
+.poker-chip + .poker-chip { margin-bottom: -.26em; }
+.poker-chip-stack:empty::before {
+  width: .75em;
+  border-bottom: 1px solid var(--muted);
+  margin-bottom: .15em;
+  content: "";
+}
 .rankings-table :is(th, td):nth-last-child(-n+2), .equity-results :is(th, td):not(:first-child) { text-align: right; }
 .hand-count, .hand-chance { font: .85rem/1.4 var(--mono); white-space: nowrap; }
 .hand-chance { color: var(--green); }
@@ -388,10 +418,8 @@ tbody small { display: block; color: var(--muted); font-size: .76rem; font-weigh
 .quiz-card-group p { margin: 0 0 .3rem; color: var(--muted); font-size: .82rem; font-weight: 590; }
 .quiz-card-strip { display: flex; flex-wrap: wrap; gap: .35rem; }
 .quiz-card {
-  position: relative;
-  min-width: 2.5rem;
-  min-height: 2.85rem;
-  font-size: .94rem;
+  --card-width: 2.55rem;
+  --card-corner-size: .78rem;
 }
 label.quiz-card, .quiz-card-input { cursor: pointer; }
 .quiz-card:has(input:checked) { background: var(--green); }
@@ -537,7 +565,7 @@ label.quiz-card, .quiz-card-input { cursor: pointer; }
   .hero { gap: 1.45rem; padding-block: 1.8rem; }
   .hero-tableau { max-width: 29rem; }
   .home-directory { gap: 1rem; }
-  .tableau-card span:last-child { font-size: clamp(1.55rem, 5vw, 2.65rem); }
+  .tableau-cards .tableau-card { --card-pip-size: clamp(1.28rem, 5.3vw, 2rem); }
   .hero-lead { margin-block: .65rem 1.1rem; }
   .lesson-layout { gap: 1.25rem; }
   .lesson-index { position: static; display: flex; flex-wrap: wrap; gap: 0 .85rem; border-bottom: 1px solid var(--line); }
@@ -551,7 +579,22 @@ label.quiz-card, .quiz-card-input { cursor: pointer; }
   .header-layout .section-nav a { font-size: .78rem; }
   .calculator-heading { gap: .3rem 1rem; }
   .calculator-heading h1 { margin-bottom: 0; }
-  .rankings-table .mini-card { min-width: 1.11rem; min-height: 1.36rem; padding-inline: .04rem; font-size: .63rem; }
+  .rankings-table :is(table, thead, tbody) { display: block; }
+  .rankings-table tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr) minmax(0, 1.05fr);
+    align-items: center;
+  }
+  .rankings-table .hand-example-heading {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .rankings-table .hand-example { grid-area: 2 / 1 / 3 / -1; padding-top: 0; }
+  .rankings-table .hand-count, .rankings-table .hand-chance { font-family: inherit; font-variant-numeric: tabular-nums; }
   .rankings-table .ordering { display: none; }
   tbody th { font-size: .78rem; }
   tbody small { font-size: .69rem; }
@@ -561,16 +604,7 @@ label.quiz-card, .quiz-card-input { cursor: pointer; }
   .field :is(input, select) { font-size: 1rem; }
 }
 @media (max-width: 26rem) {
-  .rankings-table table { table-layout: fixed; }
-  .rankings-table :is(th, td) { padding-inline: .23rem; }
-  .rankings-table th { overflow-wrap: anywhere; hyphens: auto; }
-  .rankings-table thead th:nth-child(1) { width: 27%; }
-  .rankings-table thead th:nth-child(2) { width: 23%; }
-  .rankings-table thead th:nth-child(3) { width: 23%; }
-  .rankings-table thead th:nth-child(4) { width: 27%; }
-  .hand-count, .hand-chance { font-family: inherit; font-variant-numeric: tabular-nums; }
-  .card-strip { flex-wrap: wrap; gap: .13rem; }
   .result, .deal-timeline > div, .action-list > div { grid-template-columns: 1fr; }
-  .quiz-card { min-width: 2.27rem; min-height: 2.75rem; }
+  .quiz-card { --card-width: 2.28rem; --card-pip-size: 1.26rem; }
   #quiz-cards, #quiz-choices:has(.quiz-card-group) { padding-inline: .63rem; }
 }

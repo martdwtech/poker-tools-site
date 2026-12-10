@@ -40,26 +40,52 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Pokračovat v kvízu</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>Co se naučíte</h2><ul><li>Rozpoznat čtyři fáze rozdání.</li><li>Odlišit check a bet od callu a raisu.</li></ul></section>
-        <div class="academy-explanation"><p>V No-Limit Texas Hold’emu dostane každý dvě vlastní karty. Povinné sázky zvané blindy založí bank ještě před prvními společnými kartami. Na flopu se odkryjí tři karty, na turnu čtvrtá a na riveru pátá. V každé fázi probíhá sázení. Pokud všichni kromě jednoho zahodí karty, poslední hráč vyhrává bez odkrytí.</p>
-<p>Nejdřív si ujasněte, zda musíte dorovnat sázku. Pokud ne, můžete počkat (check) nebo vsadit (bet), máte-li žetony. Proti sázce můžete zahodit karty (fold), dorovnat (call) nebo podle pravidel navýšit (raise). No Limit dovoluje vsadit až celý stack, přesto platí pravidla pro minimální navýšení.</p></div>
-        <section class="academy-section"><h2>Pojmy</h2><dl class="guide-definitions deal-timeline"><div><dt>Fáze rozdání</dt><dd>Část rozdání s vlastním kolem sázek.</dd></div><div><dt>Showdown</dt><dd>Odkrytí a porovnání kombinací hráčů, kteří zůstali ve hře.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>V No-Limit Texas Hold’emu dostane každý dvě vlastní karty. Povinné sázky zvané blindy založí bank ještě před prvními společnými kartami. Na flopu se odkryjí tři karty, na turnu čtvrtá a na riveru pátá. V každé fázi probíhá sázení. Pokud všichni kromě jednoho zahodí karty, poslední hráč vyhrává bez odkrytí.</p></div>
+          <section class="academy-section"><h2>Co se naučíte</h2><ul><li>Rozpoznat čtyři fáze rozdání.</li><li>Odlišit check a bet od callu a raisu.</li></ul></section>
+        </div>
+        <figure class="academy-illustration">
+      <h3>Žetony na stole před rozdáním</h3>
+      <div class="academy-blind-table">
+        <div class="academy-chip-amount"><span class="academy-dealer" aria-hidden="true">D</span><strong>Rozdávající</strong><span>BTN</span></div>
+        <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Malý blind</span><strong>0,5 BB</strong></div>
+        <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span><span class="poker-chip"></span></span><span>Velký blind</span><strong>1 BB</strong></div>
+      </div>
+      <figcaption>Při hře alespoň tří hráčů oba hráči nalevo od rozdávajícího vloží povinné sázky ještě před rozdáním karet.</figcaption>
+    </figure>
         <section class="academy-section"><h2>Modelové rozdání</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Fáze rozdání" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="true">Flop</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Společné karty</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="3 – kříže" role="img">3♣</span><span class="mini-card academy-card" aria-label="8 – piky" role="img">8♠</span><span class="mini-card academy-card red" aria-label="2 – srdce" role="img">2♥</span></div>
+            <div class="academy-board"><strong>Společné karty</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="3 – kříže"><span class="card-corner" aria-hidden="true"><span>3</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card academy-card" role="img" aria-label="8 – piky"><span class="card-corner" aria-hidden="true"><span>8</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="2 – srdce"><span class="card-corner" aria-hidden="true"><span>2</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></div>
               <span data-empty-board hidden>Zatím žádné odkryté společné karty</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Vaše karty · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="eso – piky" role="img">A♠</span><span class="mini-card academy-card" aria-label="9 – piky" role="img">9♠</span></div></div>
-              <div class="academy-seat" data-academy-rival><strong>Soupeř · BB</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="dáma – srdce" role="img">Q♥</span><span class="mini-card academy-card red" aria-label="kluk – káry" role="img">J♦</span></div></div>
+              <div class="academy-seat"><strong>Vaše karty · BTN</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="eso – piky"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card academy-card" role="img" aria-label="9 – piky"><span class="card-corner" aria-hidden="true"><span>9</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Soupeř · BB</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="dáma – srdce"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="kluk – káry"><span class="card-corner" aria-hidden="true"><span>J</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
 
             </div>
           </div>
-          <figcaption class="academy-caption">Efektivní stack na začátku rozdání: 100 BB · BTN / BB</figcaption>
+          <figcaption class="academy-caption">
+            Efektivní stack na začátku rozdání: 100 BB · BTN / BB</figcaption>
         </figure><p>Velký blind na flopu čeká. Teď můžete také počkat nebo vsadit. Po sázce 4 BB může soupeř zahodit, dorovnat 4 BB nebo navýšit. Samotné A♠9♠ neurčuje nejvýhodnější postup.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Situace</th><th scope="col">Bez zvýšení sázky</th><th scope="col">Zvýšení sázky</th></tr></thead>
       <tbody><tr><th scope="row">Není co dorovnat</th><td>Check</td><td>Bet</td></tr><tr><th scope="row">Soupeř vsadil 4 BB</th><td>Call nebo fold</td><td>Raise</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>Nejdřív si ujasněte, zda musíte dorovnat sázku. Pokud ne, můžete počkat (check) nebo vsadit (bet), máte-li žetony. Proti sázce můžete zahodit karty (fold), dorovnat (call) nebo podle pravidel navýšit (raise). No Limit dovoluje vsadit až celý stack, přesto platí pravidla pro minimální navýšení.</p></div>
+        <section class="academy-illustration" aria-labelledby="academy-action-examples">
+      <h3 id="academy-action-examples">Kolik žetonů přidáte?</h3>
+      <ol class="academy-action-examples"><li><div><h4>Check</h4><p>Není co dorovnat. Předáte akci bez vložení žetonů.</p></div><div class="academy-compare-chips">
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"></span><span>Sázka soupeře</span><strong>0 BB</strong></div>
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"></span><span>Váš vklad</span><strong>0 BB</strong></div>
+        </div></li><li><div><h4>Call</h4><p>Soupeř vsadil 4 BB. Dorovnáte stejnou částku.</p></div><div class="academy-compare-chips">
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Sázka soupeře</span><strong>4 BB</strong></div>
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Váš vklad</span><strong>4 BB</strong></div>
+        </div></li><li><div><h4>Raise</h4><p>Soupeř vsadil 4 BB. Vložíte celkem 8 BB, tedy navýšíte na 8 BB.</p></div><div class="academy-compare-chips">
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Sázka soupeře</span><strong>4 BB</strong></div>
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span><span class="poker-chip"></span></span><span>Váš vklad</span><strong>8 BB</strong></div>
+        </div></li></ol>
+    </section>
+
+        <section class="academy-section"><h2>Pojmy</h2><dl class="guide-definitions deal-timeline"><div><dt>Fáze rozdání</dt><dd>Část rozdání s vlastním kolem sázek.</dd></div><div><dt>Showdown</dt><dd>Odkrytí a porovnání kombinací hráčů, kteří zůstali ve hře.</dd></div></dl></section>
         <section class="academy-section"><h2>Časté chyby</h2><ul><li>Check proti sázce, kterou jste ještě nedorovnali.</li><li>Záměna navýšení na 4 BB a navýšení o 4 BB.</li></ul></section>
         <section class="academy-section"><h2>Co si zapamatovat</h2><p class="reference-note">Nejdříve určete cenu pokračování a legální akce. Pak porovnejte jejich důvody.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

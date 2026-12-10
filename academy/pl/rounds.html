@@ -41,26 +41,52 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Wróć do quizu</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Rozpoznaj cztery rundy licytacji.</li><li>Odróżnij czekanie i zakład od sprawdzenia i podbicia.</li></ul></section>
-        <div class="academy-explanation"><p>W Texas Hold’em No Limit każdy gracz dostaje po dwie karty własne. Przed flopem nie ma kart wspólnych, a obowiązkowe ciemne tworzą pierwszą pulę. Flop odsłania trzy karty, turn czwartą, a river piątą. W każdej rundzie gracze, którzy pozostali w rozdaniu, mogą podejmować decyzje. Gdy wszyscy poza jedną osobą spasują, ta osoba wygrywa bez odkrywania kart.</p>
-<p>Najpierw sprawdź, czy trzeba coś dopłacić. Bez zakładu do wyrównania możesz zaczekać (check) albo postawić zakład (bet), jeśli masz żetony. Gdy rywal już postawił zakład, możesz spasować (fold), sprawdzić (call) lub podbić (raise), o ile zasady i stack na to pozwalają. No Limit oznacza, że górną granicą zakładu są dostępne żetony, a nie że znika minimalny rozmiar podbicia.</p></div>
-        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Runda licytacji</dt><dd>Etap pomiędzy odsłonięciami kart wspólnych.</dd></div><div><dt>Showdown</dt><dd>Porównanie najlepszych układów graczy, którzy dotrwali do odkrycia kart.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>W Texas Hold’em No Limit każdy gracz dostaje po dwie karty własne. Przed flopem nie ma kart wspólnych, a obowiązkowe ciemne tworzą pierwszą pulę. Flop odsłania trzy karty, turn czwartą, a river piątą. W każdej rundzie gracze, którzy pozostali w rozdaniu, mogą podejmować decyzje. Gdy wszyscy poza jedną osobą spasują, ta osoba wygrywa bez odkrywania kart.</p></div>
+          <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Rozpoznaj cztery rundy licytacji.</li><li>Odróżnij czekanie i zakład od sprawdzenia i podbicia.</li></ul></section>
+        </div>
+        <figure class="academy-illustration">
+      <h3>Żetony na stole przed rozdaniem</h3>
+      <div class="academy-blind-table">
+        <div class="academy-chip-amount"><span class="academy-dealer" aria-hidden="true">D</span><strong>Rozdający</strong><span>BTN</span></div>
+        <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Mała ciemna</span><strong>0,5 BB</strong></div>
+        <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span><span class="poker-chip"></span></span><span>Duża ciemna</span><strong>1 BB</strong></div>
+      </div>
+      <figcaption>Przy stole z co najmniej trzema graczami dwie osoby po lewej od rozdającego wpłacają ciemne, zanim ktokolwiek dostanie karty.</figcaption>
+    </figure>
         <section class="academy-section"><h2>Przykładowe rozdanie</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Etap rozdania" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="true">Flop</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="3 trefl" role="img">3♣</span><span class="mini-card academy-card" aria-label="8 pik" role="img">8♠</span><span class="mini-card academy-card red" aria-label="2 kier" role="img">2♥</span></div>
+            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="3 trefl"><span class="card-corner" aria-hidden="true"><span>3</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card academy-card" role="img" aria-label="8 pik"><span class="card-corner" aria-hidden="true"><span>8</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="2 kier"><span class="card-corner" aria-hidden="true"><span>2</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></div>
               <span data-empty-board hidden>Brak odkrytych kart wspólnych</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Twoje karty · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="as pik" role="img">A♠</span><span class="mini-card academy-card" aria-label="9 pik" role="img">9♠</span></div></div>
-              <div class="academy-seat" data-academy-rival><strong>Rywal · BB</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="dama kier" role="img">Q♥</span><span class="mini-card academy-card red" aria-label="walet karo" role="img">J♦</span></div></div>
+              <div class="academy-seat"><strong>Twoje karty · BTN</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="as pik"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card academy-card" role="img" aria-label="9 pik"><span class="card-corner" aria-hidden="true"><span>9</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Rywal · BB</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="dama kier"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="walet karo"><span class="card-corner" aria-hidden="true"><span>J</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
 
             </div>
           </div>
-          <figcaption class="academy-caption">Efektywny stack na początku rozdania: 100 BB · BTN / BB</figcaption>
+          <figcaption class="academy-caption">
+            Efektywny stack na początku rozdania: 100 BB · BTN / BB</figcaption>
         </figure><p>Na flopie BB zaczekał do Ciebie na BTN. Na tym etapie decyzja brzmi check albo bet. Przy bet za 4 BB rywal może spasować, dopłacić 4 BB lub legalnie podbić. Samo A♠9♠ nie przesądza, czy opłaca się stawiać zakład.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Stan rundy</th><th scope="col">Ruch bez wzrostu zakładu</th><th scope="col">Ruch zwiększający zakład</th></tr></thead>
       <tbody><tr><th scope="row">Brak zakładu do wyrównania</th><td>Check</td><td>Bet</td></tr><tr><th scope="row">Rywal postawił 4 BB</th><td>Call albo fold</td><td>Raise</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>Najpierw sprawdź, czy trzeba coś dopłacić. Bez zakładu do wyrównania możesz zaczekać (check) albo postawić zakład (bet), jeśli masz żetony. Gdy rywal już postawił zakład, możesz spasować (fold), sprawdzić (call) lub podbić (raise), o ile zasady i stack na to pozwalają. No Limit oznacza, że górną granicą zakładu są dostępne żetony, a nie że znika minimalny rozmiar podbicia.</p></div>
+        <section class="academy-illustration" aria-labelledby="academy-action-examples">
+      <h3 id="academy-action-examples">Ile dokładasz?</h3>
+      <ol class="academy-action-examples"><li><div><h4>Czekanie (check)</h4><p>Nie ma zakładu do wyrównania. Przekazujesz kolejkę bez wpłaty.</p></div><div class="academy-compare-chips">
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"></span><span>Zakład rywala</span><strong>0 BB</strong></div>
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"></span><span>Twoja wpłata</span><strong>0 BB</strong></div>
+        </div></li><li><div><h4>Sprawdzenie (call)</h4><p>Rywal postawił 4 BB. Dokładasz tyle samo.</p></div><div class="academy-compare-chips">
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Zakład rywala</span><strong>4 BB</strong></div>
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Twoja wpłata</span><strong>4 BB</strong></div>
+        </div></li><li><div><h4>Podbicie (raise)</h4><p>Rywal postawił 4 BB. Wpłacasz 8 BB łącznie, czyli podbijasz do 8 BB.</p></div><div class="academy-compare-chips">
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Zakład rywala</span><strong>4 BB</strong></div>
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span><span class="poker-chip"></span></span><span>Twoja wpłata</span><strong>8 BB</strong></div>
+        </div></li></ol>
+    </section>
+
+        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Runda licytacji</dt><dd>Etap pomiędzy odsłonięciami kart wspólnych.</dd></div><div><dt>Showdown</dt><dd>Porównanie najlepszych układów graczy, którzy dotrwali do odkrycia kart.</dd></div></dl></section>
         <section class="academy-section"><h2>Typowe błędy</h2><ul><li>Próba czekania bez wyrównania zakładu.</li><li>Mylenie zakładu 4 BB z podbiciem do 4 BB.</li></ul></section>
         <section class="academy-section"><h2>Do zapamiętania</h2><p class="reference-note">Policz brakujące żetony, a następnie rozpoznaj legalne ruchy. Dopiero potem oceniaj ich sens.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

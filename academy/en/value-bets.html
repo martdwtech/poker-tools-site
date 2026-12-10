@@ -40,26 +40,32 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Resume quiz</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>What you will learn</h2><ul><li>State what a bet is meant to achieve.</li><li>Identify weaker hands that may call at a chosen size.</li></ul></section>
-        <div class="academy-explanation"><p>A value bet earns chips when weaker hands call. A bluff seeks folds from stronger hands. The strength of your own hand is only one part of that choice. Ask what calls, what folds, and how the response changes with the bet size.</p>
-<p>Suppose a river check leads to showdown, raises are excluded, and all folds come from weaker hands. If four worse hands call a 10 BB bet for each better hand that calls, the gain conditional on being called is (4 × 10 − 10)/5 = +6 BB. To value the whole bet, you would also need the chance of getting called.</p></div>
-        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Value bet</dt><dd>A bet intended to be paid off by enough weaker hands.</dd></div><div><dt>Calling range</dt><dd>The hands that pay a given price.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>A value bet earns chips when weaker hands call. A bluff seeks folds from stronger hands. The strength of your own hand is only one part of that choice. Ask what calls, what folds, and how the response changes with the bet size.</p></div>
+          <section class="academy-section"><h2>What you will learn</h2><ul><li>State what a bet is meant to achieve.</li><li>Identify weaker hands that may call at a chosen size.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Worked hand</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Street" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="ace of clubs" role="img">A♣</span><span class="mini-card academy-card" aria-label="9 of clubs" role="img">9♣</span><span class="mini-card academy-card red" aria-label="4 of hearts" role="img">4♥</span><span class="mini-card academy-card" aria-label="2 of spades" role="img">2♠</span><span class="mini-card academy-card red" aria-label="7 of diamonds" role="img">7♦</span></div>
+            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="ace of clubs"><span class="card-corner" aria-hidden="true"><span>A</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card academy-card" role="img" aria-label="9 of clubs"><span class="card-corner" aria-hidden="true"><span>9</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red academy-card" role="img" aria-label="4 of hearts"><span class="card-corner" aria-hidden="true"><span>4</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card academy-card" role="img" aria-label="2 of spades"><span class="card-corner" aria-hidden="true"><span>2</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="7 of diamonds"><span class="card-corner" aria-hidden="true"><span>7</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div>
               <span data-empty-board hidden>No community cards showing</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Your cards · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="ace of spades" role="img">A♠</span><span class="mini-card academy-card red" aria-label="king of diamonds" role="img">K♦</span></div></div>
+              <div class="academy-seat"><strong>Your cards · BTN</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="ace of spades"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="king of diamonds"><span class="card-corner" aria-hidden="true"><span>K</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
 
 
             </div>
           </div>
-          <figcaption class="academy-caption">Effective stack at the start: 100 BB · BTN / BB</figcaption>
+          <figcaption class="academy-caption">
+            Effective stack at the start: 100 BB · BTN / BB</figcaption>
         </figure><p>BB checks to BTN on the river. A♠K♦ is top pair with a king kicker. Consider a small bet into 30 BB if enough weaker aces call. A check may be better under a model where calls mostly come from two pair or stronger.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Response to a 10 BB bet</th><th scope="col">Change versus checking</th></tr></thead>
       <tbody><tr><th scope="row">A weaker hand calls</th><td>+10 BB</td></tr><tr><th scope="row">A stronger hand calls</th><td>−10 BB</td></tr><tr><th scope="row">A weaker hand folds</th><td>0 BB</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>Suppose a river check leads to showdown, raises are excluded, and all folds come from weaker hands. If four worse hands call a 10 BB bet for each better hand that calls, the gain conditional on being called is (4 × 10 − 10)/5 = +6 BB. To value the whole bet, you would also need the chance of getting called.</p></div>
+
+
+        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Value bet</dt><dd>A bet intended to be paid off by enough weaker hands.</dd></div><div><dt>Calling range</dt><dd>The hands that pay a given price.</dd></div></dl></section>
         <section class="academy-section"><h2>Common mistakes</h2><ul><li>Treating top pair as an automatic bet.</li><li>Counting the opponent’s entire range rather than the calling range.</li></ul></section>
         <section class="academy-section"><h2>Takeaways</h2><p class="reference-note">Name the target hands and their expected response before choosing a size.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

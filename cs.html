@@ -48,12 +48,13 @@
           <strong>Královská postupka</strong>
         </figcaption>
         <div class="tableau-cards" role="img" aria-label="eso – piky, král – piky, dáma – piky, kluk – piky, desítka – piky">
-          <span class="tableau-card" aria-hidden="true"><span>A</span><span>♠</span></span>
-          <span class="tableau-card" aria-hidden="true"><span>K</span><span>♠</span></span>
-          <span class="tableau-card" aria-hidden="true"><span>Q</span><span>♠</span></span>
-          <span class="tableau-card" aria-hidden="true"><span>J</span><span>♠</span></span>
-          <span class="tableau-card" aria-hidden="true"><span>10</span><span>♠</span></span>
+          <span class="playing-card tableau-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span>
+          <span class="playing-card tableau-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>K</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span>
+          <span class="playing-card tableau-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span>
+          <span class="playing-card tableau-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>J</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span>
+          <span class="playing-card tableau-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>10</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span>
         </div>
+        <div class="tableau-chips" aria-hidden="true"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span><span class="poker-chip"></span><span class="poker-chip"></span></span><span class="poker-chip-stack poker-chip-stack-paper" aria-hidden="true"><span class="poker-chip"></span><span class="poker-chip"></span></span></div>
       </figure>
     </section>
 
@@ -71,61 +72,61 @@
       </div>
 
       <div class="table-panel rankings-table">
-        <table aria-describedby="frequency-note">
+        <table aria-describedby="frequency-note" role="table">
           <caption class="sr-only">Pořadí pětikaretních kombinací, příklady, přesné počty a pravděpodobnosti</caption>
-          <thead>
-            <tr><th scope="col">Kombinace</th><th scope="col">Příklad</th><th scope="col">Přesný počet</th><th scope="col">Šance</th></tr>
+          <thead role="rowgroup">
+            <tr role="row"><th scope="col" role="columnheader">Kombinace</th><th class="hand-example-heading" scope="col" role="columnheader">Příklad</th><th scope="col" role="columnheader">Přesný počet</th><th scope="col" role="columnheader">Šance</th></tr>
           </thead>
-          <tbody>
-            <tr>
-              <th scope="row"><span class="ordering">1</span><span>Královská postupka<small>Postupka v barvě s esem jako nejvyšší kartou</small></span></th>
-              <td><span class="example" role="img" aria-label="eso – piky, král – piky, dáma – piky, kluk – piky, desítka – piky"><span class="card-strip" aria-hidden="true"><span class="mini-card">A♠</span><span class="mini-card">K♠</span><span class="mini-card">Q♠</span><span class="mini-card">J♠</span><span class="mini-card">10♠</span></span></span></td>
-              <td class="hand-count">4</td><td class="hand-chance">0,000154 %</td>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="ordering">1</span><span>Královská postupka<small>Postupka v barvě s esem jako nejvyšší kartou</small></span></th>
+              <td class="hand-example" role="cell"><span class="example" role="img" aria-label="eso – piky, král – piky, dáma – piky, kluk – piky, desítka – piky"><span class="card-strip" aria-hidden="true"><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>K</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>J</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>10</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></span></span></td>
+              <td class="hand-count" role="cell">4</td><td class="hand-chance" role="cell">0,000154 %</td>
             </tr>
-            <tr>
-              <th scope="row"><span class="ordering">2</span><span>Postupka v barvě<small>Pět karet po sobě ve stejné barvě</small></span></th>
-              <td><span class="example" role="img" aria-label="9 – srdce, 8 – srdce, 7 – srdce, 6 – srdce, 5 – srdce"><span class="card-strip" aria-hidden="true"><span class="mini-card red">9♥</span><span class="mini-card red">8♥</span><span class="mini-card red">7♥</span><span class="mini-card red">6♥</span><span class="mini-card red">5♥</span></span></span></td>
-              <td class="hand-count">36</td><td class="hand-chance">0,001385 %</td>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="ordering">2</span><span>Postupka v barvě<small>Pět karet po sobě ve stejné barvě</small></span></th>
+              <td class="hand-example" role="cell"><span class="example" role="img" aria-label="9 – srdce, 8 – srdce, 7 – srdce, 6 – srdce, 5 – srdce"><span class="card-strip" aria-hidden="true"><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>9</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>8</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>7</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>6</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>5</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></span></span></td>
+              <td class="hand-count" role="cell">36</td><td class="hand-chance" role="cell">0,001385 %</td>
             </tr>
-            <tr>
-              <th scope="row"><span class="ordering">3</span><span>Čtveřice<small>Čtyři karty stejné hodnoty</small></span></th>
-              <td><span class="example" role="img" aria-label="dáma – kříže, dáma – káry, dáma – srdce, dáma – piky, 3 – káry"><span class="card-strip" aria-hidden="true"><span class="mini-card">Q♣</span><span class="mini-card red">Q♦</span><span class="mini-card red">Q♥</span><span class="mini-card">Q♠</span><span class="mini-card red">3♦</span></span></span></td>
-              <td class="hand-count">624</td><td class="hand-chance">0,024010 %</td>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="ordering">3</span><span>Čtveřice<small>Čtyři karty stejné hodnoty</small></span></th>
+              <td class="hand-example" role="cell"><span class="example" role="img" aria-label="dáma – kříže, dáma – káry, dáma – srdce, dáma – piky, 3 – káry"><span class="card-strip" aria-hidden="true"><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>3</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></span></span></td>
+              <td class="hand-count" role="cell">624</td><td class="hand-chance" role="cell">0,024010 %</td>
             </tr>
-            <tr>
-              <th scope="row"><span class="ordering">4</span><span>Full house<small>Trojice a pár</small></span></th>
-              <td><span class="example" role="img" aria-label="král – srdce, král – káry, král – piky, 8 – kříže, 8 – srdce"><span class="card-strip" aria-hidden="true"><span class="mini-card red">K♥</span><span class="mini-card red">K♦</span><span class="mini-card">K♠</span><span class="mini-card">8♣</span><span class="mini-card red">8♥</span></span></span></td>
-              <td class="hand-count">3 744</td><td class="hand-chance">0,144058 %</td>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="ordering">4</span><span>Full house<small>Trojice a pár</small></span></th>
+              <td class="hand-example" role="cell"><span class="example" role="img" aria-label="král – srdce, král – káry, král – piky, 8 – kříže, 8 – srdce"><span class="card-strip" aria-hidden="true"><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>K</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>K</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>K</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>8</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>8</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></span></span></td>
+              <td class="hand-count" role="cell">3 744</td><td class="hand-chance" role="cell">0,144058 %</td>
             </tr>
-            <tr>
-              <th scope="row"><span class="ordering">5</span><span>Barva<small>Pět karet stejné barvy</small></span></th>
-              <td><span class="example" role="img" aria-label="eso – kříže, kluk – kříže, 8 – kříže, 5 – kříže, 2 – kříže"><span class="card-strip" aria-hidden="true"><span class="mini-card">A♣</span><span class="mini-card">J♣</span><span class="mini-card">8♣</span><span class="mini-card">5♣</span><span class="mini-card">2♣</span></span></span></td>
-              <td class="hand-count">5 108</td><td class="hand-chance">0,196540 %</td>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="ordering">5</span><span>Barva<small>Pět karet stejné barvy</small></span></th>
+              <td class="hand-example" role="cell"><span class="example" role="img" aria-label="eso – kříže, kluk – kříže, 8 – kříže, 5 – kříže, 2 – kříže"><span class="card-strip" aria-hidden="true"><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>A</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>J</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>8</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>5</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>2</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span></span></span></td>
+              <td class="hand-count" role="cell">5 108</td><td class="hand-chance" role="cell">0,196540 %</td>
             </tr>
-            <tr>
-              <th scope="row"><span class="ordering">6</span><span>Postupka<small>Pět po sobě jdoucích hodnot</small></span></th>
-              <td><span class="example" role="img" aria-label="9 – piky, 8 – srdce, 7 – kříže, 6 – káry, 5 – piky"><span class="card-strip" aria-hidden="true"><span class="mini-card">9♠</span><span class="mini-card red">8♥</span><span class="mini-card">7♣</span><span class="mini-card red">6♦</span><span class="mini-card">5♠</span></span></span></td>
-              <td class="hand-count">10 200</td><td class="hand-chance">0,392465 %</td>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="ordering">6</span><span>Postupka<small>Pět po sobě jdoucích hodnot</small></span></th>
+              <td class="hand-example" role="cell"><span class="example" role="img" aria-label="9 – piky, 8 – srdce, 7 – kříže, 6 – káry, 5 – piky"><span class="card-strip" aria-hidden="true"><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>9</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>8</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>7</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>6</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>5</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></span></span></td>
+              <td class="hand-count" role="cell">10 200</td><td class="hand-chance" role="cell">0,392465 %</td>
             </tr>
-            <tr>
-              <th scope="row"><span class="ordering">7</span><span>Trojice<small>Tři karty stejné hodnoty</small></span></th>
-              <td><span class="example" role="img" aria-label="7 – piky, 7 – káry, 7 – kříže, dáma – srdce, 2 – piky"><span class="card-strip" aria-hidden="true"><span class="mini-card">7♠</span><span class="mini-card red">7♦</span><span class="mini-card">7♣</span><span class="mini-card red">Q♥</span><span class="mini-card">2♠</span></span></span></td>
-              <td class="hand-count">54 912</td><td class="hand-chance">2,112845 %</td>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="ordering">7</span><span>Trojice<small>Tři karty stejné hodnoty</small></span></th>
+              <td class="hand-example" role="cell"><span class="example" role="img" aria-label="7 – piky, 7 – káry, 7 – kříže, dáma – srdce, 2 – piky"><span class="card-strip" aria-hidden="true"><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>7</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>7</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>7</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>2</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></span></span></td>
+              <td class="hand-count" role="cell">54 912</td><td class="hand-chance" role="cell">2,112845 %</td>
             </tr>
-            <tr>
-              <th scope="row"><span class="ordering">8</span><span>Dva páry<small>Dva páry různých hodnot</small></span></th>
-              <td><span class="example" role="img" aria-label="kluk – piky, kluk – káry, 4 – kříže, 4 – srdce, 9 – piky"><span class="card-strip" aria-hidden="true"><span class="mini-card">J♠</span><span class="mini-card red">J♦</span><span class="mini-card">4♣</span><span class="mini-card red">4♥</span><span class="mini-card">9♠</span></span></span></td>
-              <td class="hand-count">123 552</td><td class="hand-chance">4,753902 %</td>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="ordering">8</span><span>Dva páry<small>Dva páry různých hodnot</small></span></th>
+              <td class="hand-example" role="cell"><span class="example" role="img" aria-label="kluk – piky, kluk – káry, 4 – kříže, 4 – srdce, 9 – piky"><span class="card-strip" aria-hidden="true"><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>J</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>J</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>4</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>4</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>9</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></span></span></td>
+              <td class="hand-count" role="cell">123 552</td><td class="hand-chance" role="cell">4,753902 %</td>
             </tr>
-            <tr>
-              <th scope="row"><span class="ordering">9</span><span>Jeden pár<small>Dvě karty stejné hodnoty</small></span></th>
-              <td><span class="example" role="img" aria-label="eso – srdce, eso – káry, desítka – kříže, 7 – piky, 3 – srdce"><span class="card-strip" aria-hidden="true"><span class="mini-card red">A♥</span><span class="mini-card red">A♦</span><span class="mini-card">10♣</span><span class="mini-card">7♠</span><span class="mini-card red">3♥</span></span></span></td>
-              <td class="hand-count">1 098 240</td><td class="hand-chance">42,256903 %</td>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="ordering">9</span><span>Jeden pár<small>Dvě karty stejné hodnoty</small></span></th>
+              <td class="hand-example" role="cell"><span class="example" role="img" aria-label="eso – srdce, eso – káry, desítka – kříže, 7 – piky, 3 – srdce"><span class="card-strip" aria-hidden="true"><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>A</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>A</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>10</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>7</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>3</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></span></span></td>
+              <td class="hand-count" role="cell">1 098 240</td><td class="hand-chance" role="cell">42,256903 %</td>
             </tr>
-            <tr>
-              <th scope="row"><span class="ordering">10</span><span>Vysoká karta<small>Žádná z uvedených kombinací</small></span></th>
-              <td><span class="example" role="img" aria-label="eso – piky, kluk – káry, 8 – srdce, 5 – kříže, 2 – piky"><span class="card-strip" aria-hidden="true"><span class="mini-card">A♠</span><span class="mini-card red">J♦</span><span class="mini-card red">8♥</span><span class="mini-card">5♣</span><span class="mini-card">2♠</span></span></span></td>
-              <td class="hand-count">1 302 540</td><td class="hand-chance">50,117739 %</td>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="ordering">10</span><span>Vysoká karta<small>Žádná z uvedených kombinací</small></span></th>
+              <td class="hand-example" role="cell"><span class="example" role="img" aria-label="eso – piky, kluk – káry, 8 – srdce, 5 – kříže, 2 – piky"><span class="card-strip" aria-hidden="true"><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>J</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card red" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>8</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>5</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card" aria-hidden="true"><span class="card-corner" aria-hidden="true"><span>2</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></span></span></td>
+              <td class="hand-count" role="cell">1 302 540</td><td class="hand-chance" role="cell">50,117739 %</td>
             </tr>
           </tbody>
         </table>

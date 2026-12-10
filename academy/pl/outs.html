@@ -41,29 +41,35 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Wróć do quizu</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Policz karty uzupełniające układ.</li><li>Oblicz prawdopodobieństwo co najmniej jednego trafienia w dwóch próbach.</li></ul></section>
-        <div class="academy-explanation"><p>Out to karta, która poprawia rękę w zdefiniowany sposób. Jeśli masz cztery kiery w swojej ręce i na stole, dziewięć pozostałych kierów dopełni kolor. Karta poprawiająca układ nie musi dawać zwycięstwa. Na sparowanym stole rywal może już mieć fulla, więc najpierw ustal, czy liczysz poprawę, czy wygraną.</p>
-<p>Z perspektywy gracza widzącego własne dwie karty i trzy z flopa pozostaje 47 nieznanych kart. Dla dziewięciu stałych outów szansa na turnie wynosi 9/47. Do rivera łatwiej odjąć od 1 szansę dwóch pudeł: 1 − (38/47 × 37/46) ≈ 34,97%. Po pierwszym pudle maleją oba liczniki kart, ponieważ dobieranie odbywa się bez zwracania.</p></div>
-        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Out</dt><dd>Niewidziana karta spełniająca wybrany warunek poprawy.</dd></div><div><dt>Dopełnienie</dt><dd>Zdarzenie przeciwne. Tu oznacza brak trafienia obu dobieranych kart.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>Out to karta, która poprawia rękę w zdefiniowany sposób. Jeśli masz cztery kiery w swojej ręce i na stole, dziewięć pozostałych kierów dopełni kolor. Karta poprawiająca układ nie musi dawać zwycięstwa. Na sparowanym stole rywal może już mieć fulla, więc najpierw ustal, czy liczysz poprawę, czy wygraną.</p></div>
+          <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Policz karty uzupełniające układ.</li><li>Oblicz prawdopodobieństwo co najmniej jednego trafienia w dwóch próbach.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Przykładowe rozdanie</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Etap rozdania" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="true">Flop</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="mini-card academy-card red" aria-label="król kier" role="img">K♥</span><span class="mini-card academy-card red" aria-label="2 kier" role="img">2♥</span><span class="mini-card academy-card" aria-label="9 trefl" role="img">9♣</span></div>
+            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="playing-card red academy-card" role="img" aria-label="król kier"><span class="card-corner" aria-hidden="true"><span>K</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="2 kier"><span class="card-corner" aria-hidden="true"><span>2</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card academy-card" role="img" aria-label="9 trefl"><span class="card-corner" aria-hidden="true"><span>9</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span></div>
               <span data-empty-board hidden>Brak odkrytych kart wspólnych</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Twoje karty · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="as kier" role="img">A♥</span><span class="mini-card academy-card red" aria-label="7 kier" role="img">7♥</span></div></div>
+              <div class="academy-seat"><strong>Twoje karty · BTN</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="as kier"><span class="card-corner" aria-hidden="true"><span>A</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="7 kier"><span class="card-corner" aria-hidden="true"><span>7</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></div></div>
 
 
             </div>
           </div>
-          <figcaption class="academy-caption">Efektywny stack na początku rozdania: 100 BB · BTN / BB</figcaption>
+          <figcaption class="academy-caption">
+            Efektywny stack na początku rozdania: 100 BB · BTN / BB</figcaption>
         </figure><p>Masz A♥7♥ na flopie K♥2♥9♣. Liczymy trafienie co najmniej jednego kiera w kolejnych kartach, bez informacji o ręce rywala i bez zmiany definicji outa.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Horyzont</th><th scope="col">Wzór</th><th scope="col">Wynik</th></tr></thead>
       <tbody><tr><th scope="row">Następna karta</th><td>9/47</td><td>19,15%</td></tr><tr><th scope="row">Do rivera</th><td>1 − (38/47 × 37/46)</td><td>34,97%</td></tr></tbody></table></div><form class="academy-widget academy-drill" data-drill data-expected="9" data-academy-controls hidden><h3>Policz outy do koloru</h3>
       <p>Ile kierów pozostało w nieznanej części talii?</p><div class="academy-numeric"><label>Twoja odpowiedź <input type="text" inputmode="decimal" required></label>
       <button class="button button-primary" type="submit">Sprawdź</button></div>
       <p data-drill-result role="status"></p><p data-explanation hidden>W talii jest 13 kierów. Widzisz 4, więc pozostaje 9. To outy do koloru, nie gwarancja wygranej.</p></form></section>
+        <div class="academy-explanation"><p>Z perspektywy gracza widzącego własne dwie karty i trzy z flopa pozostaje 47 nieznanych kart. Dla dziewięciu stałych outów szansa na turnie wynosi 9/47. Do rivera łatwiej odjąć od 1 szansę dwóch pudeł: 1 − (38/47 × 37/46) ≈ 34,97%. Po pierwszym pudle maleją oba liczniki kart, ponieważ dobieranie odbywa się bez zwracania.</p></div>
+
+
+        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Out</dt><dd>Niewidziana karta spełniająca wybrany warunek poprawy.</dd></div><div><dt>Dopełnienie</dt><dd>Zdarzenie przeciwne. Tu oznacza brak trafienia obu dobieranych kart.</dd></div></dl></section>
         <section class="academy-section"><h2>Typowe błędy</h2><ul><li>Dodawanie dwóch prawdopodobieństw bez uwzględnienia trafienia na obu kartach.</li><li>Liczenie tej samej karty jako dwóch outów, gdy pomaga na dwa sposoby.</li></ul></section>
         <section class="academy-section"><h2>Do zapamiętania</h2><p class="reference-note">Policz unikalne outy, ustal liczbę kart do odkrycia i wyraźnie oddziel trafienie od wygranej.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

@@ -40,26 +40,52 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Resume quiz</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>What you will learn</h2><ul><li>Identify the four streets.</li><li>Distinguish a check or bet from a call or raise.</li></ul></section>
-        <div class="academy-explanation"><p>In No-Limit Texas Hold’em each player receives two private cards. The blinds create a pot before any community cards appear. The flop exposes three cards, the turn a fourth, and the river a fifth. There is a round of betting on each street. If everyone but one player folds, the remaining player wins without showing a hand.</p>
-<p>Start by asking whether you owe chips. When there is no bet to match, you may check or bet if you have chips. Facing an outstanding bet, you can fold, call or, when permitted, raise. No Limit allows a player to risk all remaining chips. Rules still apply to minimum raises and short all-ins.</p></div>
-        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Street</dt><dd>One phase of the deal and its betting round.</dd></div><div><dt>Showdown</dt><dd>Comparison of the best hands held by the remaining players.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>In No-Limit Texas Hold’em each player receives two private cards. The blinds create a pot before any community cards appear. The flop exposes three cards, the turn a fourth, and the river a fifth. There is a round of betting on each street. If everyone but one player folds, the remaining player wins without showing a hand.</p></div>
+          <section class="academy-section"><h2>What you will learn</h2><ul><li>Identify the four streets.</li><li>Distinguish a check or bet from a call or raise.</li></ul></section>
+        </div>
+        <figure class="academy-illustration">
+      <h3>Chips on the table before the deal</h3>
+      <div class="academy-blind-table">
+        <div class="academy-chip-amount"><span class="academy-dealer" aria-hidden="true">D</span><strong>Dealer</strong><span>BTN</span></div>
+        <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Small blind</span><strong>0.5 BB</strong></div>
+        <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span><span class="poker-chip"></span></span><span>Big blind</span><strong>1 BB</strong></div>
+      </div>
+      <figcaption>With at least three players, the two seats to the left of the dealer post blinds before anyone gets a card.</figcaption>
+    </figure>
         <section class="academy-section"><h2>Worked hand</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Street" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="true">Flop</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="3 of clubs" role="img">3♣</span><span class="mini-card academy-card" aria-label="8 of spades" role="img">8♠</span><span class="mini-card academy-card red" aria-label="2 of hearts" role="img">2♥</span></div>
+            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="3 of clubs"><span class="card-corner" aria-hidden="true"><span>3</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card academy-card" role="img" aria-label="8 of spades"><span class="card-corner" aria-hidden="true"><span>8</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="2 of hearts"><span class="card-corner" aria-hidden="true"><span>2</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></div>
               <span data-empty-board hidden>No community cards showing</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Your cards · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="ace of spades" role="img">A♠</span><span class="mini-card academy-card" aria-label="9 of spades" role="img">9♠</span></div></div>
-              <div class="academy-seat" data-academy-rival><strong>Opponent · BB</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="queen of hearts" role="img">Q♥</span><span class="mini-card academy-card red" aria-label="jack of diamonds" role="img">J♦</span></div></div>
+              <div class="academy-seat"><strong>Your cards · BTN</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="ace of spades"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card academy-card" role="img" aria-label="9 of spades"><span class="card-corner" aria-hidden="true"><span>9</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Opponent · BB</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="queen of hearts"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="jack of diamonds"><span class="card-corner" aria-hidden="true"><span>J</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
 
             </div>
           </div>
-          <figcaption class="academy-caption">Effective stack at the start: 100 BB · BTN / BB</figcaption>
+          <figcaption class="academy-caption">
+            Effective stack at the start: 100 BB · BTN / BB</figcaption>
         </figure><p>The big blind checks to you on the flop. You can check or bet. If you bet 4 BB, the big blind may fold, call 4 BB or make a legal raise. Holding A♠9♠ alone does not determine which action pays.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Situation</th><th scope="col">No increase in price</th><th scope="col">Increase the price</th></tr></thead>
       <tbody><tr><th scope="row">No outstanding bet</th><td>Check</td><td>Bet</td></tr><tr><th scope="row">Opponent bets 4 BB</th><td>Call or fold</td><td>Raise</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>Start by asking whether you owe chips. When there is no bet to match, you may check or bet if you have chips. Facing an outstanding bet, you can fold, call or, when permitted, raise. No Limit allows a player to risk all remaining chips. Rules still apply to minimum raises and short all-ins.</p></div>
+        <section class="academy-illustration" aria-labelledby="academy-action-examples">
+      <h3 id="academy-action-examples">How much do you put in?</h3>
+      <ol class="academy-action-examples"><li><div><h4>Check</h4><p>There is no bet to match. Pass the action without adding chips.</p></div><div class="academy-compare-chips">
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"></span><span>Opponent’s bet</span><strong>0 BB</strong></div>
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"></span><span>Your contribution</span><strong>0 BB</strong></div>
+        </div></li><li><div><h4>Call</h4><p>Your opponent bets 4 BB. Put in the same amount.</p></div><div class="academy-compare-chips">
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Opponent’s bet</span><strong>4 BB</strong></div>
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Your contribution</span><strong>4 BB</strong></div>
+        </div></li><li><div><h4>Raise</h4><p>Your opponent bets 4 BB. Put in 8 BB total to raise to 8 BB.</p></div><div class="academy-compare-chips">
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span></span><span>Opponent’s bet</span><strong>4 BB</strong></div>
+          <div class="academy-chip-amount"><span class="poker-chip-stack" aria-hidden="true"><span class="poker-chip"></span><span class="poker-chip"></span></span><span>Your contribution</span><strong>8 BB</strong></div>
+        </div></li></ol>
+    </section>
+
+        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Street</dt><dd>One phase of the deal and its betting round.</dd></div><div><dt>Showdown</dt><dd>Comparison of the best hands held by the remaining players.</dd></div></dl></section>
         <section class="academy-section"><h2>Common mistakes</h2><ul><li>Checking while facing an outstanding bet.</li><li>Confusing a raise to 4 BB with a raise by 4 BB.</li></ul></section>
         <section class="academy-section"><h2>Takeaways</h2><p class="reference-note">Identify the price to continue and the legal actions before comparing strategies.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

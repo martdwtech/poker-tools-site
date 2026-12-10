@@ -135,15 +135,24 @@ function showLesson(id) {
 function enableWidgets() {
   const streets = [...document.querySelectorAll('[data-street]')];
   const cards = [...document.querySelectorAll('[data-board] .academy-card')];
-  for (const button of streets) {
-    button.addEventListener('click', () => {
-      const count = Number(button.dataset.street);
-      toggleState(streets, button);
-      cards.forEach((card, index) => { card.hidden = index >= count; });
-      document.querySelector('[data-empty-board]').hidden = count !== 0;
-      for (const rival of document.querySelectorAll('[data-academy-rival]')) rival.hidden = count < cards.length;
-    });
+  const walkthrough = document.querySelector('[data-walkthrough]');
+  function showStreet(button) {
+    const count = Number(button.dataset.street);
+    toggleState(streets, button);
+    cards.forEach((card, index) => { card.hidden = index >= count; });
+    document.querySelector('[data-empty-board]').hidden = count !== 0;
+    for (const rival of document.querySelectorAll('[data-academy-rival]')) rival.hidden = count < cards.length;
+    if (walkthrough) {
+      walkthrough.querySelector('[data-step-caption]').textContent = button.dataset.stepNote;
+      const showdown = count === cards.length;
+      for (const card of walkthrough.querySelectorAll('[data-win-label]')) {
+        card.classList.toggle('winning-card', showdown);
+        card.setAttribute('aria-label', showdown ? card.dataset.winLabel : card.dataset.cardLabel);
+      }
+    }
   }
+  for (const button of streets) button.addEventListener('click', () => showStreet(button));
+  if (walkthrough) showStreet(streets[0]);
 
   const phases = [...document.querySelectorAll('[data-position-phase]')];
   for (const button of phases) {

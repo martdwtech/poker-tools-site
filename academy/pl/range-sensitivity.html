@@ -41,26 +41,32 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Wróć do quizu</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Policz decyzję dla dwóch różnych założeń o blefach.</li><li>Wyznacz poziom, przy którym decyzja się odwraca.</li></ul></section>
-        <div class="academy-explanation"><p>W uproszczonym modelu bluff catchera przegrywasz ze wszystkimi zakładami dla wartości i wygrywasz ze wszystkimi blefami. Wtedy equity równa się udziałowi blefów w zakresie zakładu, jeśli przyjmujesz brak remisów. Wadą modelu jest pominięcie cienkiego value i możliwości podbicia, więc te założenia trzeba podać wprost.</p>
-<p>Przy puli 60 BB i zakładzie 30 BB próg calla to 30/120 = 25%. Dwóm blefom w dziesięciu równie ważonych kombinacjach odpowiada 20% equity i EV −6 BB. Cztery blefy to 40% i EV +18 BB. Zauważ, który parametr odwraca decyzję. Ręka i rozmiar zakładu były takie same w obu wariantach.</p></div>
-        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Bluff catcher</dt><dd>Ręka, która w modelu pokonuje blefy, ale przegrywa z zakładami dla wartości.</dd></div><div><dt>Waga kombinacji</dt><dd>Względna częstość występowania karty własnej i wybrania danego ruchu.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>W uproszczonym modelu bluff catchera przegrywasz ze wszystkimi zakładami dla wartości i wygrywasz ze wszystkimi blefami. Wtedy equity równa się udziałowi blefów w zakresie zakładu, jeśli przyjmujesz brak remisów. Wadą modelu jest pominięcie cienkiego value i możliwości podbicia, więc te założenia trzeba podać wprost.</p></div>
+          <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Policz decyzję dla dwóch różnych założeń o blefach.</li><li>Wyznacz poziom, przy którym decyzja się odwraca.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Przykładowe rozdanie</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Etap rozdania" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="dama trefl" role="img">Q♣</span><span class="mini-card academy-card" aria-label="8 trefl" role="img">8♣</span><span class="mini-card academy-card red" aria-label="4 karo" role="img">4♦</span><span class="mini-card academy-card" aria-label="dziesiątka trefl" role="img">10♣</span><span class="mini-card academy-card" aria-label="2 pik" role="img">2♠</span></div>
+            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="dama trefl"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card academy-card" role="img" aria-label="8 trefl"><span class="card-corner" aria-hidden="true"><span>8</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red academy-card" role="img" aria-label="4 karo"><span class="card-corner" aria-hidden="true"><span>4</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card academy-card" role="img" aria-label="dziesiątka trefl"><span class="card-corner" aria-hidden="true"><span>10</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card academy-card" role="img" aria-label="2 pik"><span class="card-corner" aria-hidden="true"><span>2</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></div>
               <span data-empty-board hidden>Brak odkrytych kart wspólnych</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Twoje karty · BB</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="dama pik" role="img">Q♠</span><span class="mini-card academy-card red" aria-label="dama karo" role="img">Q♦</span></div></div>
+              <div class="academy-seat"><strong>Twoje karty · BB</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="dama pik"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="dama karo"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
 
 
             </div>
           </div>
-          <figcaption class="academy-caption">Efektywny stack na początku rozdania: 100 BB · BB / BTN</figcaption>
+          <figcaption class="academy-caption">
+            Efektywny stack na początku rozdania: 100 BB · BB / BTN</figcaption>
         </figure><p>BB czeka na riverze z Q♠Q♦, a BTN stawia 30 BB. Na stole są trzy trefle, więc set dam może przegrać z kolorem. Zakładamy, że zakres BTN zawiera tylko zwycięskie kolory i słabsze blefy. To ćwiczenie, a nie zalecenie sprawdzania setem.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Blefy : value</th><th scope="col">Equity</th><th scope="col">EV sprawdzenia</th></tr></thead>
       <tbody><tr><th scope="row">2 : 8</th><td>20%</td><td>−6 BB</td></tr><tr><th scope="row">4 : 6</th><td>40%</td><td>+18 BB</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>Przy puli 60 BB i zakładzie 30 BB próg calla to 30/120 = 25%. Dwóm blefom w dziesięciu równie ważonych kombinacjach odpowiada 20% equity i EV −6 BB. Cztery blefy to 40% i EV +18 BB. Zauważ, który parametr odwraca decyzję. Ręka i rozmiar zakładu były takie same w obu wariantach.</p></div>
+
+
+        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Bluff catcher</dt><dd>Ręka, która w modelu pokonuje blefy, ale przegrywa z zakładami dla wartości.</dd></div><div><dt>Waga kombinacji</dt><dd>Względna częstość występowania karty własnej i wybrania danego ruchu.</dd></div></dl></section>
         <section class="academy-section"><h2>Typowe błędy</h2><ul><li>Nadawanie wszystkim legalnym rękom jednakowych wag bez założenia.</li><li>Uznanie progu 25% za wynik solvera.</li></ul></section>
         <section class="academy-section"><h2>Do zapamiętania</h2><p class="reference-note">Zmień jedno jawne założenie o zakresie, policz wynik ponownie i zaznacz, gdzie wniosek przestaje obowiązywać.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

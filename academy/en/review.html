@@ -40,26 +40,32 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Resume quiz</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>What you will learn</h2><ul><li>Record facts available at each decision.</li><li>Form a review question that does not depend on the result.</li></ul></section>
-        <div class="academy-explanation"><p>Record positions, stacks, community cards, pot sizes and actions in order. Use the same unit throughout, such as big blinds. Keep opponents’ hands unknown until showdown. Then write down the assumptions you made and one alternative line to investigate.</p>
-<p>Evaluate the information available at the time. A question such as “Do weaker aces call this size?” can be tested across sessions. A revealed hand may fit or contradict your working model, but it does not determine the entire range.</p></div>
-        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Hand history</dt><dd>An ordered record of cards, actions and amounts.</dd></div><div><dt>Assumption</dt><dd>A hypothesis about an unknown hand or response that can be changed for review.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>Record positions, stacks, community cards, pot sizes and actions in order. Use the same unit throughout, such as big blinds. Keep opponents’ hands unknown until showdown. Then write down the assumptions you made and one alternative line to investigate.</p></div>
+          <section class="academy-section"><h2>What you will learn</h2><ul><li>Record facts available at each decision.</li><li>Form a review question that does not depend on the result.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Worked hand</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Street" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="ace of clubs" role="img">A♣</span><span class="mini-card academy-card red" aria-label="9 of diamonds" role="img">9♦</span><span class="mini-card academy-card red" aria-label="3 of hearts" role="img">3♥</span><span class="mini-card academy-card" aria-label="7 of spades" role="img">7♠</span><span class="mini-card academy-card red" aria-label="2 of diamonds" role="img">2♦</span></div>
+            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="ace of clubs"><span class="card-corner" aria-hidden="true"><span>A</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red academy-card" role="img" aria-label="9 of diamonds"><span class="card-corner" aria-hidden="true"><span>9</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card red academy-card" role="img" aria-label="3 of hearts"><span class="card-corner" aria-hidden="true"><span>3</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card academy-card" role="img" aria-label="7 of spades"><span class="card-corner" aria-hidden="true"><span>7</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="2 of diamonds"><span class="card-corner" aria-hidden="true"><span>2</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div>
               <span data-empty-board hidden>No community cards showing</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Your cards · CO</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="ace of spades" role="img">A♠</span><span class="mini-card academy-card" aria-label="queen of spades" role="img">Q♠</span></div></div>
-              <div class="academy-seat" data-academy-rival><strong>Opponent · BB</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="ace of diamonds" role="img">A♦</span><span class="mini-card academy-card" aria-label="jack of spades" role="img">J♠</span></div></div>
+              <div class="academy-seat"><strong>Your cards · CO</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="ace of spades"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card academy-card" role="img" aria-label="queen of spades"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Opponent · BB</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="ace of diamonds"><span class="card-corner" aria-hidden="true"><span>A</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card academy-card" role="img" aria-label="jack of spades"><span class="card-corner" aria-hidden="true"><span>J</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></div></div>
 
             </div>
           </div>
-          <figcaption class="academy-caption">Effective stack at the start: 100 BB · CO / BB</figcaption>
+          <figcaption class="academy-caption">
+            Effective stack at the start: 100 BB · CO / BB</figcaption>
         </figure><p>CO opens to 2.5 BB, SB folds and BB calls. With no ante or rake the flop pot is 5.5 BB. BB checks, CO bets 2 BB and BB calls. Turn and river check through. A♦J♠ becomes known only at showdown.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Point</th><th scope="col">Pot before action</th><th scope="col">What CO can know</th></tr></thead>
       <tbody><tr><th scope="row">Flop</th><td>5.5 BB</td><td>BB checked; cards unknown</td></tr><tr><th scope="row">River</th><td>9.5 BB</td><td>BB checked each street</td></tr><tr><th scope="row">Showdown</th><td>9.5 BB</td><td>BB had A♦J♠</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>Evaluate the information available at the time. A question such as “Do weaker aces call this size?” can be tested across sessions. A revealed hand may fit or contradict your working model, but it does not determine the entire range.</p></div>
+
+
+        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Hand history</dt><dd>An ordered record of cards, actions and amounts.</dd></div><div><dt>Assumption</dt><dd>A hypothesis about an unknown hand or response that can be changed for review.</dd></div></dl></section>
         <section class="academy-section"><h2>Common mistakes</h2><ul><li>Using a later showdown as evidence available on the flop.</li><li>Recording the winner without amounts or actions.</li></ul></section>
         <section class="academy-section"><h2>Takeaways</h2><p class="reference-note">Keep facts, hypotheses and counterfactual lines in separate parts of the review.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

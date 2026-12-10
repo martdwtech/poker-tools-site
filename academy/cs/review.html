@@ -40,26 +40,32 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Pokračovat v kvízu</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>Co se naučíte</h2><ul><li>Zapsat informace dostupné při každém tahu.</li><li>Najít otázku nezávislou na konečném výsledku.</li></ul></section>
-        <div class="academy-explanation"><p>Zapisujte pozice, stacky, společné karty, bank a akce v pořadí. Částky uvádějte ve stejné jednotce, například BB. Karty soupeře jsou až do odkrytí neznámé. Poté zaznamenejte své předpoklady a jednu možnou alternativu.</p>
-<p>Hodnoťte rozhodnutí podle informací z daného okamžiku. Otázku „Dorovnají při této velikosti slabší esa?“ můžete ověřovat v podobných modelových příkladech. Jedna později odkrytá ruka může zapadat do vašeho odhadu, ale neurčuje celý rozsah.</p></div>
-        <section class="academy-section"><h2>Pojmy</h2><dl class="guide-definitions deal-timeline"><div><dt>Historie rozdání</dt><dd>Záznam karet, akcí a částek v časovém pořadí.</dd></div><div><dt>Předpoklad</dt><dd>Hypotéza o soupeřově neznámé ruce nebo reakci.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>Zapisujte pozice, stacky, společné karty, bank a akce v pořadí. Částky uvádějte ve stejné jednotce, například BB. Karty soupeře jsou až do odkrytí neznámé. Poté zaznamenejte své předpoklady a jednu možnou alternativu.</p></div>
+          <section class="academy-section"><h2>Co se naučíte</h2><ul><li>Zapsat informace dostupné při každém tahu.</li><li>Najít otázku nezávislou na konečném výsledku.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Modelové rozdání</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Fáze rozdání" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Společné karty</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="eso – kříže" role="img">A♣</span><span class="mini-card academy-card red" aria-label="9 – káry" role="img">9♦</span><span class="mini-card academy-card red" aria-label="3 – srdce" role="img">3♥</span><span class="mini-card academy-card" aria-label="7 – piky" role="img">7♠</span><span class="mini-card academy-card red" aria-label="2 – káry" role="img">2♦</span></div>
+            <div class="academy-board"><strong>Společné karty</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="eso – kříže"><span class="card-corner" aria-hidden="true"><span>A</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red academy-card" role="img" aria-label="9 – káry"><span class="card-corner" aria-hidden="true"><span>9</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card red academy-card" role="img" aria-label="3 – srdce"><span class="card-corner" aria-hidden="true"><span>3</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card academy-card" role="img" aria-label="7 – piky"><span class="card-corner" aria-hidden="true"><span>7</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="2 – káry"><span class="card-corner" aria-hidden="true"><span>2</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div>
               <span data-empty-board hidden>Zatím žádné odkryté společné karty</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Vaše karty · CO</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="eso – piky" role="img">A♠</span><span class="mini-card academy-card" aria-label="dáma – piky" role="img">Q♠</span></div></div>
-              <div class="academy-seat" data-academy-rival><strong>Soupeř · BB</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="eso – káry" role="img">A♦</span><span class="mini-card academy-card" aria-label="kluk – piky" role="img">J♠</span></div></div>
+              <div class="academy-seat"><strong>Vaše karty · CO</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="eso – piky"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card academy-card" role="img" aria-label="dáma – piky"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Soupeř · BB</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="eso – káry"><span class="card-corner" aria-hidden="true"><span>A</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card academy-card" role="img" aria-label="kluk – piky"><span class="card-corner" aria-hidden="true"><span>J</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></div></div>
 
             </div>
           </div>
-          <figcaption class="academy-caption">Efektivní stack na začátku rozdání: 100 BB · CO / BB</figcaption>
+          <figcaption class="academy-caption">
+            Efektivní stack na začátku rozdání: 100 BB · CO / BB</figcaption>
         </figure><p>CO otevírá na 2,5 BB, SB zahazuje a BB dorovnává. Bez ante a poplatků je na flopu v banku 5,5 BB. BB čeká, CO sází 2 BB a BB dorovná. Turn i river zůstanou bez sázek. A♦J♠ zjistíte až při odkrytí.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Moment</th><th scope="col">Bank před akcí</th><th scope="col">Co může CO vědět</th></tr></thead>
       <tbody><tr><th scope="row">Flop</th><td>5,5 BB</td><td>BB čekal, karty dosud neznámé</td></tr><tr><th scope="row">River</th><td>9,5 BB</td><td>BB čekal v každém kole</td></tr><tr><th scope="row">Odkrytí</th><td>9,5 BB</td><td>BB A♦J♠</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>Hodnoťte rozhodnutí podle informací z daného okamžiku. Otázku „Dorovnají při této velikosti slabší esa?“ můžete ověřovat v podobných modelových příkladech. Jedna později odkrytá ruka může zapadat do vašeho odhadu, ale neurčuje celý rozsah.</p></div>
+
+
+        <section class="academy-section"><h2>Pojmy</h2><dl class="guide-definitions deal-timeline"><div><dt>Historie rozdání</dt><dd>Záznam karet, akcí a částek v časovém pořadí.</dd></div><div><dt>Předpoklad</dt><dd>Hypotéza o soupeřově neznámé ruce nebo reakci.</dd></div></dl></section>
         <section class="academy-section"><h2>Časté chyby</h2><ul><li>Použití později odkrytých karet jako známé informace na flopu.</li><li>Zápis vítěze bez částek a akcí.</li></ul></section>
         <section class="academy-section"><h2>Co si zapamatovat</h2><p class="reference-note">Oddělte pořadí faktů od hypotéz a rozhodnutí, která chcete prověřit.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

@@ -40,26 +40,32 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Pokračovat v kvízu</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>Co se naučíte</h2><ul><li>Odlišit šanci od výsledku jednoho rozdání.</li><li>Rozpoznat posouzení založené jen na riveru.</li></ul></section>
-        <div class="academy-explanation"><p>Rozptyl popisuje, jak moc se výsledky od sebe mohou lišit. I silný favorit může prohrát. Předchozí série proher navíc nezvyšuje šanci na příznivou kartu v novém nezávislém rozdání.</p>
-<p>Při rozboru poznamenejte cenu, předpoklady a možnosti ještě před prohlédnutím výsledku. Jedno rozdání může upozornit na zapomenutou možnost. Samo o sobě běžně neprokazuje, zda bylo rozhodnutí dobré nebo špatné.</p></div>
-        <section class="academy-section"><h2>Pojmy</h2><dl class="guide-definitions deal-timeline"><div><dt>Rozptyl</dt><dd>Míra odchylky výsledků od jejich průměru.</dd></div><div><dt>Hodnocení podle výsledku</dt><dd>Posouzení dřívější volby jen podle toho, jak dopadla.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>Rozptyl popisuje, jak moc se výsledky od sebe mohou lišit. I silný favorit může prohrát. Předchozí série proher navíc nezvyšuje šanci na příznivou kartu v novém nezávislém rozdání.</p></div>
+          <section class="academy-section"><h2>Co se naučíte</h2><ul><li>Odlišit šanci od výsledku jednoho rozdání.</li><li>Rozpoznat posouzení založené jen na riveru.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Modelové rozdání</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Fáze rozdání" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Společné karty</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="2 – piky" role="img">2♠</span><span class="mini-card academy-card" aria-label="4 – piky" role="img">4♠</span><span class="mini-card academy-card red" aria-label="7 – káry" role="img">7♦</span><span class="mini-card academy-card red" aria-label="kluk – srdce" role="img">J♥</span><span class="mini-card academy-card" aria-label="král – kříže" role="img">K♣</span></div>
+            <div class="academy-board"><strong>Společné karty</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="2 – piky"><span class="card-corner" aria-hidden="true"><span>2</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card academy-card" role="img" aria-label="4 – piky"><span class="card-corner" aria-hidden="true"><span>4</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="7 – káry"><span class="card-corner" aria-hidden="true"><span>7</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card red academy-card" role="img" aria-label="kluk – srdce"><span class="card-corner" aria-hidden="true"><span>J</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card academy-card" role="img" aria-label="král – kříže"><span class="card-corner" aria-hidden="true"><span>K</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span></div>
               <span data-empty-board hidden>Zatím žádné odkryté společné karty</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Vaše karty · CO</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="eso – piky" role="img">A♠</span><span class="mini-card academy-card red" aria-label="eso – káry" role="img">A♦</span></div></div>
-              <div class="academy-seat" data-academy-rival><strong>Soupeř · BB</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="král – srdce" role="img">K♥</span><span class="mini-card academy-card red" aria-label="král – káry" role="img">K♦</span></div></div>
+              <div class="academy-seat"><strong>Vaše karty · CO</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="eso – piky"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="eso – káry"><span class="card-corner" aria-hidden="true"><span>A</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Soupeř · BB</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="král – srdce"><span class="card-corner" aria-hidden="true"><span>K</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="král – káry"><span class="card-corner" aria-hidden="true"><span>K</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
 
             </div>
           </div>
-          <figcaption class="academy-caption">Efektivní stack na začátku rozdání: 100 BB · CO / BB</figcaption>
+          <figcaption class="academy-caption">
+            Efektivní stack na začátku rozdání: 100 BB · CO / BB</figcaption>
         </figure><p>Při známých rukách po turnu vyhrají králové na dvou ze 44 riverů. K♣ je jedním z nich. Málo pravděpodobný výsledek nastal a králové vyhráli, ale původní výpočet platí.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">River</th><th scope="col">Počet karet</th><th scope="col">Vítěz</th></tr></thead>
       <tbody><tr><th scope="row">K♠ nebo K♣</th><td>2</td><td>K♥K♦</td></tr><tr><th scope="row">Jiná karta</th><td>42</td><td>A♠A♦</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>Při rozboru poznamenejte cenu, předpoklady a možnosti ještě před prohlédnutím výsledku. Jedno rozdání může upozornit na zapomenutou možnost. Samo o sobě běžně neprokazuje, zda bylo rozhodnutí dobré nebo špatné.</p></div>
+
+
+        <section class="academy-section"><h2>Pojmy</h2><dl class="guide-definitions deal-timeline"><div><dt>Rozptyl</dt><dd>Míra odchylky výsledků od jejich průměru.</dd></div><div><dt>Hodnocení podle výsledku</dt><dd>Posouzení dřívější volby jen podle toho, jak dopadla.</dd></div></dl></section>
         <section class="academy-section"><h2>Časté chyby</h2><ul><li>Výklad 95,45 % jako jistoty.</li><li>Zvyšování sázek za účelem vyrovnání dřívější ztráty.</li></ul></section>
         <section class="academy-section"><h2>Co si zapamatovat</h2><p class="reference-note">Rozhodnutí hodnoťte odděleně od výsledku a počítejte s nejistotou.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

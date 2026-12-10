@@ -37,6 +37,22 @@
 .academy-actions [data-bookmark][aria-pressed="true"] { border-color: var(--green); color: var(--green); }
 .academy-article { max-width: 61rem; }
 .academy-section, .academy-explanation { margin-top: clamp(1.2rem, 3.2vw, 2.35rem); }
+.academy-lesson-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 2.5rem);
+  align-items: start;
+  margin-top: clamp(1.2rem, 3.2vw, 2rem);
+}
+.academy-lesson-opening > * { margin-top: 0; }
+.academy-lesson-opening .academy-explanation p { margin: 0; }
+.academy-lesson-opening .academy-section {
+  padding: .8rem 1rem;
+  border-inline-start: 2px solid var(--control-line);
+  background: var(--surface);
+}
+.academy-lesson-opening h2 { font-size: 1.2rem; }
+.academy-lesson-opening ul { margin-block: .45rem 0; }
 .academy-section h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); }
 .academy-section > :is(p,ul), .academy-explanation > p, .academy-widget > p { max-width: 69ch; color: var(--muted); }
 .academy-section > ul { padding-inline-start: 1.35rem; }
@@ -49,14 +65,109 @@
 .academy-table { margin: .8rem 0; }
 .academy-street { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-bottom: .7rem; }
 .academy-street .button[aria-pressed="true"] { border-color: var(--green); color: var(--green); }
-.academy-felt { padding: clamp(.85rem, 3vw, 1.65rem); background: var(--felt); border-block: 1px solid var(--control-line); }
+.academy-felt {
+  padding: clamp(.82rem, 3vw, 1.65rem);
+  border: 1px solid var(--control-line);
+  border-radius: .6rem;
+  background: var(--felt);
+}
 .academy-board { text-align: center; }
 .academy-table strong { display: block; margin-bottom: .38rem; color: var(--muted); font-size: .84rem; font-weight: 640; }
 .academy-card-row { display: flex; flex-wrap: wrap; justify-content: center; gap: .32rem; }
-.academy-card { min-width: 2rem; min-height: 2.4rem; padding-inline: .15rem; font: 700 .9rem/1 var(--serif); }
+.academy-card {
+  --card-width: clamp(2.35rem, 7vw, 3.3rem);
+  --card-corner-size: clamp(.78rem, 2.24vw, 1rem);
+  --card-pip-size: clamp(1.33rem, 4.3vw, 1.9rem);
+}
+.academy-card.winning-card { border-color: var(--dark-green); outline: 2px solid var(--green); outline-offset: 1px; }
+.academy-card.winning-card::after {
+  position: absolute;
+  right: .24rem;
+  bottom: .28rem;
+  width: .44rem;
+  height: .27rem;
+  border: solid var(--ink);
+  border-width: 0 0 2px 2px;
+  transform: rotate(-45deg);
+  content: "";
+}
 .academy-seats { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem 1.6rem; margin-top: .8rem; }
 .academy-seat { min-width: 6rem; text-align: center; }
 .academy-caption { margin-top: .35rem; color: var(--muted); font-size: .8rem; }
+[data-step-caption] {
+  margin: .55rem 0 .35rem;
+  padding: .35rem .7rem;
+  border-inline-start: 2px solid var(--green);
+  background: var(--surface);
+  color: var(--text);
+  font-size: .94rem;
+}
+.academy-illustration {
+  margin: clamp(1.2rem, 3vw, 2rem) 0;
+  padding: .85rem clamp(.68rem, 2.5vw, 1.25rem);
+  border-block: 1px solid var(--line);
+  background: var(--surface);
+}
+.academy-illustration figcaption { margin-top: .6rem; color: var(--muted); font-size: .89rem; }
+.academy-blind-table, .academy-payout {
+  display: grid;
+  gap: .5rem;
+  align-items: center;
+  margin-top: .7rem;
+  padding: clamp(.52rem, 2vw, .9rem);
+  border: 1px solid var(--control-line);
+  border-radius: .6rem;
+  background: var(--felt);
+}
+.academy-blind-table { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.academy-chip-amount { display: grid; justify-items: center; gap: .16rem; align-self: stretch; text-align: center; }
+.academy-chip-amount > span:not(.poker-chip-stack, .academy-dealer) { color: var(--muted); font-size: .81rem; line-height: 1.3; }
+.academy-chip-amount strong { font-variant-numeric: tabular-nums; font-size: .93rem; }
+.academy-chip-amount .poker-chip-stack { min-height: 1.4em; font-size: 1.22rem; }
+.academy-dealer {
+  display: grid;
+  width: 1.7rem;
+  height: 1.7rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  font: 750 .96rem/1 system-ui, sans-serif;
+}
+.academy-action-examples { margin: .65rem 0 0; padding: 0; list-style: none; }
+.academy-action-examples li {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(11rem, 1fr);
+  gap: .55rem 1rem;
+  align-items: center;
+  padding: .65rem 0;
+  border-top: 1px solid var(--line);
+}
+.academy-action-examples p { margin: .25rem 0 0; color: var(--muted); font-size: .88rem; }
+.academy-compare-chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+.academy-payout { justify-items: center; gap: .3rem; }
+.academy-payout-recipients {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(100%, 20rem);
+}
+.academy-payout-recipients::before {
+  position: absolute;
+  inset: .36rem 25% auto;
+  border-top: 1px solid var(--control-line);
+  content: "";
+}
+.academy-payout-recipient { display: grid; justify-items: center; }
+.academy-payout-arrow {
+  z-index: 1;
+  padding-inline: .25rem;
+  background: var(--felt);
+  color: var(--green);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+.academy-split-board { margin-top: .65rem; }
 .academy-widget { margin-block: 1.2rem; padding: .8rem 1rem; border-top: 1px solid var(--line); background: var(--surface); }
 .academy-widget p { margin-block: .4rem .8rem; }
 .academy-numeric { display: flex; flex-wrap: wrap; align-items: end; gap: .55rem; }
@@ -97,8 +208,12 @@
 .academy-next { margin-block: 1.3rem 0; }
 .academy-storage { margin-block: 1rem 0; color: var(--error); }
 @media (max-width: 42rem) {
-  .academy-modules { grid-template-columns: 1fr; }
+  .academy-modules, .academy-lesson-opening { grid-template-columns: 1fr; }
   .academy-data :is(th,td) { padding-inline: .4rem; }
   .academy-street { gap: .3rem; }
   .academy-street .button { padding-inline: .53rem; }
+}
+@media (max-width: 28rem) {
+  .academy-action-examples li { grid-template-columns: 1fr; }
+  .academy-compare-chips { padding: .35rem 0; background: var(--felt); }
 }

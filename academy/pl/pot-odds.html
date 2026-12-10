@@ -41,29 +41,35 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Wróć do quizu</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Zidentyfikuj koszt sprawdzenia i pełną pulę po wpłacie.</li><li>Porównaj próg z oszacowaną equity.</li></ul></section>
-        <div class="academy-explanation"><p>Pot odds porównują koszt dopłaty z pulą, o którą grasz. Jeśli przed ruchem rywala było P, rywal dołożył B, a Ty musisz dołożyć C, próg equity to C/(P+B+C). Kwot wpłaconych wcześniej nie odzyskasz przez pas, dlatego porównanie zaczynasz w bieżącym momencie.</p>
-<p>Na riverze w modelu heads-up bez rake’u, podbić i dalszych decyzji sprawdzenie opłaca się względem pasa, jeśli Twoja equity jest wyższa od progu. Equity to udział w puli, więc remis u dwóch graczy wnosi połowę, a nie całe zwycięstwo. Wcześniejsze rundy wymagają uwzględnienia przyszłych zakładów.</p></div>
-        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Koszt sprawdzenia</dt><dd>Żetony potrzebne teraz do wyrównania zakładu.</dd></div><div><dt>Próg opłacalności</dt><dd>Equity, przy której średni zysk ze sprawdzenia względem pasa wynosi zero.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>Pot odds porównują koszt dopłaty z pulą, o którą grasz. Jeśli przed ruchem rywala było P, rywal dołożył B, a Ty musisz dołożyć C, próg equity to C/(P+B+C). Kwot wpłaconych wcześniej nie odzyskasz przez pas, dlatego porównanie zaczynasz w bieżącym momencie.</p></div>
+          <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Zidentyfikuj koszt sprawdzenia i pełną pulę po wpłacie.</li><li>Porównaj próg z oszacowaną equity.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Przykładowe rozdanie</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Etap rozdania" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="król pik" role="img">K♠</span><span class="mini-card academy-card" aria-label="8 trefl" role="img">8♣</span><span class="mini-card academy-card red" aria-label="4 karo" role="img">4♦</span><span class="mini-card academy-card" aria-label="2 pik" role="img">2♠</span><span class="mini-card academy-card red" aria-label="9 kier" role="img">9♥</span></div>
+            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="król pik"><span class="card-corner" aria-hidden="true"><span>K</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card academy-card" role="img" aria-label="8 trefl"><span class="card-corner" aria-hidden="true"><span>8</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red academy-card" role="img" aria-label="4 karo"><span class="card-corner" aria-hidden="true"><span>4</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card academy-card" role="img" aria-label="2 pik"><span class="card-corner" aria-hidden="true"><span>2</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="9 kier"><span class="card-corner" aria-hidden="true"><span>9</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></div>
               <span data-empty-board hidden>Brak odkrytych kart wspólnych</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Twoje karty · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="król kier" role="img">K♥</span><span class="mini-card academy-card red" aria-label="dama kier" role="img">Q♥</span></div></div>
+              <div class="academy-seat"><strong>Twoje karty · BTN</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="król kier"><span class="card-corner" aria-hidden="true"><span>K</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="dama kier"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></div></div>
 
 
             </div>
           </div>
-          <figcaption class="academy-caption">Efektywny stack na początku rozdania: 100 BB · BTN / BB</figcaption>
+          <figcaption class="academy-caption">
+            Efektywny stack na początku rozdania: 100 BB · BTN / BB</figcaption>
         </figure><p>Na riverze BB stawia 20 BB do 40 BB. Przy założonej equity 30% i bez opłat EV sprawdzenia wynosi 0,30 × 80 − 20 = +4 BB. Przy equity 20% wynosi −4 BB.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Pula przed zakładem</th><th scope="col">Zakład rywala</th><th scope="col">Pula po callu</th><th scope="col">Próg</th></tr></thead>
       <tbody><tr><th scope="row">40 BB</th><td>20 BB</td><td>80 BB</td><td>25%</td></tr><tr><th scope="row">40 BB</th><td>40 BB</td><td>120 BB</td><td>33,33%</td></tr></tbody></table></div><form class="academy-widget academy-drill" data-drill data-expected="25" data-academy-controls hidden><h3>Policz próg opłacalności</h3>
       <p>Jaki procent equity jest potrzebny, aby sprawdzić 20 BB przy puli 40 BB przed zakładem rywala? Wpisz samą liczbę.</p><div class="academy-numeric"><label>Twoja odpowiedź <input type="text" inputmode="decimal" required></label>
       <button class="button button-primary" type="submit">Sprawdź</button></div>
       <p data-drill-result role="status"></p><p data-explanation hidden>Po zakładzie i sprawdzeniu pula wynosi 80 BB. Dzielisz koszt 20 BB przez 80 BB i otrzymujesz 25%.</p></form></section>
+        <div class="academy-explanation"><p>Na riverze w modelu heads-up bez rake’u, podbić i dalszych decyzji sprawdzenie opłaca się względem pasa, jeśli Twoja equity jest wyższa od progu. Equity to udział w puli, więc remis u dwóch graczy wnosi połowę, a nie całe zwycięstwo. Wcześniejsze rundy wymagają uwzględnienia przyszłych zakładów.</p></div>
+
+
+        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Koszt sprawdzenia</dt><dd>Żetony potrzebne teraz do wyrównania zakładu.</dd></div><div><dt>Próg opłacalności</dt><dd>Equity, przy której średni zysk ze sprawdzenia względem pasa wynosi zero.</dd></div></dl></section>
         <section class="academy-section"><h2>Typowe błędy</h2><ul><li>Liczenie 20/60 zamiast 20/80.</li><li>Uznanie, że pot odds mówią, jak często rywal blefuje.</li></ul></section>
         <section class="academy-section"><h2>Do zapamiętania</h2><p class="reference-note">Próg to cena w stosunku do pełnej puli po dopłacie. Oszacowanie equity wymaga osobnego uzasadnienia.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

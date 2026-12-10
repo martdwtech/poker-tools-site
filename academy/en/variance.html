@@ -40,26 +40,32 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Resume quiz</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>What you will learn</h2><ul><li>Separate a probability from the result of one deal.</li><li>Recognise a review that relies only on the river card.</li></ul></section>
-        <div class="academy-explanation"><p>Variance concerns how widely outcomes can differ. A large favourite still loses some trials. A run of losses also does not make the next deal owe you a win. Treat each modelled distribution and each observed result as different information.</p>
-<p>When reviewing, write down the price, the assumptions and the plausible outcomes before looking at the result. A single deal can show a neglected possibility, but it normally cannot establish that the earlier decision was good or bad.</p></div>
-        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Variance</dt><dd>A measure of dispersion around the mean.</dd></div><div><dt>Outcome-based judgment</dt><dd>Rating an earlier choice solely by the result that followed.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>Variance concerns how widely outcomes can differ. A large favourite still loses some trials. A run of losses also does not make the next deal owe you a win. Treat each modelled distribution and each observed result as different information.</p></div>
+          <section class="academy-section"><h2>What you will learn</h2><ul><li>Separate a probability from the result of one deal.</li><li>Recognise a review that relies only on the river card.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Worked hand</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Street" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="2 of spades" role="img">2♠</span><span class="mini-card academy-card" aria-label="4 of spades" role="img">4♠</span><span class="mini-card academy-card red" aria-label="7 of diamonds" role="img">7♦</span><span class="mini-card academy-card red" aria-label="jack of hearts" role="img">J♥</span><span class="mini-card academy-card" aria-label="king of clubs" role="img">K♣</span></div>
+            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="2 of spades"><span class="card-corner" aria-hidden="true"><span>2</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card academy-card" role="img" aria-label="4 of spades"><span class="card-corner" aria-hidden="true"><span>4</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="7 of diamonds"><span class="card-corner" aria-hidden="true"><span>7</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card red academy-card" role="img" aria-label="jack of hearts"><span class="card-corner" aria-hidden="true"><span>J</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card academy-card" role="img" aria-label="king of clubs"><span class="card-corner" aria-hidden="true"><span>K</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span></div>
               <span data-empty-board hidden>No community cards showing</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Your cards · CO</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="ace of spades" role="img">A♠</span><span class="mini-card academy-card red" aria-label="ace of diamonds" role="img">A♦</span></div></div>
-              <div class="academy-seat" data-academy-rival><strong>Opponent · BB</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="king of hearts" role="img">K♥</span><span class="mini-card academy-card red" aria-label="king of diamonds" role="img">K♦</span></div></div>
+              <div class="academy-seat"><strong>Your cards · CO</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="ace of spades"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="ace of diamonds"><span class="card-corner" aria-hidden="true"><span>A</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Opponent · BB</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="king of hearts"><span class="card-corner" aria-hidden="true"><span>K</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="king of diamonds"><span class="card-corner" aria-hidden="true"><span>K</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
 
             </div>
           </div>
-          <figcaption class="academy-caption">Effective stack at the start: 100 BB · CO / BB</figcaption>
+          <figcaption class="academy-caption">
+            Effective stack at the start: 100 BB · CO / BB</figcaption>
         </figure><p>With hands exposed after the turn, kings win on two of 44 possible rivers. K♣ is one of them. The rare outcome happens and kings win, but the prior calculation remains valid.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">River</th><th scope="col">Cards</th><th scope="col">Winner</th></tr></thead>
       <tbody><tr><th scope="row">K♠ or K♣</th><td>2</td><td>K♥K♦</td></tr><tr><th scope="row">Any other card</th><td>42</td><td>A♠A♦</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>When reviewing, write down the price, the assumptions and the plausible outcomes before looking at the result. A single deal can show a neglected possibility, but it normally cannot establish that the earlier decision was good or bad.</p></div>
+
+
+        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Variance</dt><dd>A measure of dispersion around the mean.</dd></div><div><dt>Outcome-based judgment</dt><dd>Rating an earlier choice solely by the result that followed.</dd></div></dl></section>
         <section class="academy-section"><h2>Common mistakes</h2><ul><li>Reading 95.45% as certainty.</li><li>Increasing stakes to recover a prior loss.</li></ul></section>
         <section class="academy-section"><h2>Takeaways</h2><p class="reference-note">Judge the process separately from the result and acknowledge uncertainty.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

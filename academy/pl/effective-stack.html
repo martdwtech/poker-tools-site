@@ -41,26 +41,32 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Wróć do quizu</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Oblicz SPR i zauważ, kiedy podbicie staje się all-inem.</li><li>Oddziel wynik podbicia po pasie od wyniku po sprawdzeniu.</li></ul></section>
-        <div class="academy-explanation"><p>Efektywny stack pomiędzy dwiema rękami to mniejszy z pozostałych stacków. Stosunek tej liczby do puli to SPR. Jeśli przed zakładem na flopie obie strony mają po 20 BB, a pula wynosi 20 BB, SPR to 1. Niski SPR oznacza, że kolejny większy ruch może wykorzystać cały dostępny stack.</p>
-<p>W modelu sprawdzamy tylko raise all-in i fold. BB stawia 10 BB do puli 20 BB. BTN może podbić do 20 BB. Po pasie BB BTN zdobywa 30 BB. Po sprawdzeniu gra o 60 BB i inwestuje 20 BB. Jeśli jego equity po callu to 40%, gałąź ta ma EV +4 BB. Wymyślona częstość pasa 50% daje 0,5 × 30 + 0,5 × 4 = 17 BB. Wynik nie wycenia calla ani nie pochodzi z solvera.</p></div>
-        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Stack efektywny</dt><dd>Maksymalna liczba dalszych żetonów, które dwaj gracze mogą wzajemnie pokryć.</dd></div><div><dt>SPR</dt><dd>Pozostały efektywny stack podzielony przez pulę na określonym etapie.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>Efektywny stack pomiędzy dwiema rękami to mniejszy z pozostałych stacków. Stosunek tej liczby do puli to SPR. Jeśli przed zakładem na flopie obie strony mają po 20 BB, a pula wynosi 20 BB, SPR to 1. Niski SPR oznacza, że kolejny większy ruch może wykorzystać cały dostępny stack.</p></div>
+          <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Oblicz SPR i zauważ, kiedy podbicie staje się all-inem.</li><li>Oddziel wynik podbicia po pasie od wyniku po sprawdzeniu.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Przykładowe rozdanie</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Etap rozdania" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="true">Flop</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="mini-card academy-card red" aria-label="7 kier" role="img">7♥</span><span class="mini-card academy-card red" aria-label="6 karo" role="img">6♦</span><span class="mini-card academy-card red" aria-label="2 kier" role="img">2♥</span></div>
+            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="playing-card red academy-card" role="img" aria-label="7 kier"><span class="card-corner" aria-hidden="true"><span>7</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="6 karo"><span class="card-corner" aria-hidden="true"><span>6</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card red academy-card" role="img" aria-label="2 kier"><span class="card-corner" aria-hidden="true"><span>2</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></div>
               <span data-empty-board hidden>Brak odkrytych kart wspólnych</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Twoje karty · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="9 kier" role="img">9♥</span><span class="mini-card academy-card red" aria-label="8 kier" role="img">8♥</span></div></div>
+              <div class="academy-seat"><strong>Twoje karty · BTN</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="9 kier"><span class="card-corner" aria-hidden="true"><span>9</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="8 kier"><span class="card-corner" aria-hidden="true"><span>8</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></div></div>
 
 
             </div>
           </div>
-          <figcaption class="academy-caption">Efektywny stack przed zakładem: 20 BB · BTN / BB</figcaption>
+          <figcaption class="academy-caption">
+            Efektywny stack przed zakładem: 20 BB · BTN / BB</figcaption>
         </figure><p>BTN ma 9♥8♥ na 7♥6♦2♥. Ma draw do strita i koloru, ale część trafień się pokrywa. Wartość 40% w ćwiczeniu jest założeniem o equity wobec zakresu sprawdzenia, a nie liczbą z samych outów.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Reakcja po raise do 20 BB</th><th scope="col">Założenie</th><th scope="col">EV gałęzi</th></tr></thead>
       <tbody><tr><th scope="row">BB pasuje</th><td>50%</td><td>+30 BB</td></tr><tr><th scope="row">BB sprawdza</th><td>50%, equity 40%</td><td>+4 BB</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>W modelu sprawdzamy tylko raise all-in i fold. BB stawia 10 BB do puli 20 BB. BTN może podbić do 20 BB. Po pasie BB BTN zdobywa 30 BB. Po sprawdzeniu gra o 60 BB i inwestuje 20 BB. Jeśli jego equity po callu to 40%, gałąź ta ma EV +4 BB. Wymyślona częstość pasa 50% daje 0,5 × 30 + 0,5 × 4 = 17 BB. Wynik nie wycenia calla ani nie pochodzi z solvera.</p></div>
+
+
+        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Stack efektywny</dt><dd>Maksymalna liczba dalszych żetonów, które dwaj gracze mogą wzajemnie pokryć.</dd></div><div><dt>SPR</dt><dd>Pozostały efektywny stack podzielony przez pulę na określonym etapie.</dd></div></dl></section>
         <section class="academy-section"><h2>Typowe błędy</h2><ul><li>Dodawanie outów do strita i koloru bez usunięcia wspólnych kart.</li><li>Przypisywanie modelowi 50% pasów bez danych lub jawnego założenia.</li></ul></section>
         <section class="academy-section"><h2>Do zapamiętania</h2><p class="reference-note">Zmierz stack i pulę przed ruchem. Wyrażaj EV oddzielnie dla każdej reakcji rywala.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

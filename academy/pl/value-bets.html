@@ -41,26 +41,32 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Wróć do quizu</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Określ, co zakład ma osiągnąć.</li><li>Wskaż słabsze ręce, które realnie mogą sprawdzić.</li></ul></section>
-        <div class="academy-explanation"><p>Zakład dla wartości zarabia dzięki sprawdzeniom słabszych rąk. Blef z kolei ma skłonić część lepszych rąk do pasa. Pytanie „czy mam dobrą rękę?” to dopiero początek. Trzeba jeszcze porównać zakres sprawdzenia z zakresem pasa oraz zastanowić się, jak te zakresy zmienią się przy innym rozmiarze.</p>
-<p>Rozważ river bez podbić, w którym check prowadzi od razu do odkrycia. Jeśli ręce pasujące do zakładu i tak przegrywają z Tobą, dodatkowy efekt zakładu pochodzi od sprawdzeń. Przykładowo cztery sprawdzenia gorszej ręki i jedno lepszej przy bet za 10 BB dają średnio +6 BB wśród tych pięciu sprawdzeń. Nie jest to EV całej decyzji bez podania częstości sprawdzenia.</p></div>
-        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Value bet</dt><dd>Zakład obliczony na sprawdzenia wystarczająco wielu słabszych rąk.</dd></div><div><dt>Zakres sprawdzenia</dt><dd>Ręce, z którymi rywal dopłaca przy danym rozmiarze.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>Zakład dla wartości zarabia dzięki sprawdzeniom słabszych rąk. Blef z kolei ma skłonić część lepszych rąk do pasa. Pytanie „czy mam dobrą rękę?” to dopiero początek. Trzeba jeszcze porównać zakres sprawdzenia z zakresem pasa oraz zastanowić się, jak te zakresy zmienią się przy innym rozmiarze.</p></div>
+          <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Określ, co zakład ma osiągnąć.</li><li>Wskaż słabsze ręce, które realnie mogą sprawdzić.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Przykładowe rozdanie</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Etap rozdania" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="as trefl" role="img">A♣</span><span class="mini-card academy-card" aria-label="9 trefl" role="img">9♣</span><span class="mini-card academy-card red" aria-label="4 kier" role="img">4♥</span><span class="mini-card academy-card" aria-label="2 pik" role="img">2♠</span><span class="mini-card academy-card red" aria-label="7 karo" role="img">7♦</span></div>
+            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="as trefl"><span class="card-corner" aria-hidden="true"><span>A</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card academy-card" role="img" aria-label="9 trefl"><span class="card-corner" aria-hidden="true"><span>9</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red academy-card" role="img" aria-label="4 kier"><span class="card-corner" aria-hidden="true"><span>4</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card academy-card" role="img" aria-label="2 pik"><span class="card-corner" aria-hidden="true"><span>2</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="7 karo"><span class="card-corner" aria-hidden="true"><span>7</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div>
               <span data-empty-board hidden>Brak odkrytych kart wspólnych</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Twoje karty · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="as pik" role="img">A♠</span><span class="mini-card academy-card red" aria-label="król karo" role="img">K♦</span></div></div>
+              <div class="academy-seat"><strong>Twoje karty · BTN</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="as pik"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="król karo"><span class="card-corner" aria-hidden="true"><span>K</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
 
 
             </div>
           </div>
-          <figcaption class="academy-caption">Efektywny stack na początku rozdania: 100 BB · BTN / BB</figcaption>
+          <figcaption class="academy-caption">
+            Efektywny stack na początku rozdania: 100 BB · BTN / BB</figcaption>
         </figure><p>Na riverze BB czeka do BTN. Z A♠K♦ masz parę asów z królem. Rozważ mały bet do 30 BB tylko przy modelu, w którym część słabszych Ax dopłaca. Jeśli BB dopłaca głównie z dwiema parami lub lepiej, rozsądny może być check.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Po Twoim bet 10 BB</th><th scope="col">Przyrost względem checku w modelu</th></tr></thead>
       <tbody><tr><th scope="row">Sprawdza słabsza ręka</th><td>+10 BB</td></tr><tr><th scope="row">Sprawdza lepsza ręka</th><td>−10 BB</td></tr><tr><th scope="row">Pasuje słabsza ręka</th><td>0 BB</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>Rozważ river bez podbić, w którym check prowadzi od razu do odkrycia. Jeśli ręce pasujące do zakładu i tak przegrywają z Tobą, dodatkowy efekt zakładu pochodzi od sprawdzeń. Przykładowo cztery sprawdzenia gorszej ręki i jedno lepszej przy bet za 10 BB dają średnio +6 BB wśród tych pięciu sprawdzeń. Nie jest to EV całej decyzji bez podania częstości sprawdzenia.</p></div>
+
+
+        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Value bet</dt><dd>Zakład obliczony na sprawdzenia wystarczająco wielu słabszych rąk.</dd></div><div><dt>Zakres sprawdzenia</dt><dd>Ręce, z którymi rywal dopłaca przy danym rozmiarze.</dd></div></dl></section>
         <section class="academy-section"><h2>Typowe błędy</h2><ul><li>Uznanie każdej top pary za automatyczny value bet.</li><li>Zliczenie wszystkich rąk rywala zamiast jego zakresu sprawdzenia.</li></ul></section>
         <section class="academy-section"><h2>Do zapamiętania</h2><p class="reference-note">Nazwij cel zakładu i ręce, które mają wykonać oczekiwaną akcję. Jeśli ich nie umiesz wskazać, wróć do założeń.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

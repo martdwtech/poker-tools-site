@@ -40,29 +40,35 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Resume quiz</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>What you will learn</h2><ul><li>Count cards that complete a specified draw.</li><li>Use a complement to handle two draws.</li></ul></section>
-        <div class="academy-explanation"><p>An out is an unseen card that improves your hand in a specified way. Four known hearts leave nine hearts that complete a flush. Completing the flush and winning are different events. For example, on a paired board an opponent may already have a full house.</p>
-<p>After seeing two private cards and the flop, 47 cards remain unknown. With nine fixed outs, the next-card chance is 9/47. To find the chance of hitting at least once by the river, subtract two misses from 1: 1 − (38/47 × 37/46), or about 34.97%. After the first miss there is one fewer unseen card and one fewer non-out.</p></div>
-        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Out</dt><dd>An unseen card meeting the stated improvement condition.</dd></div><div><dt>Complement</dt><dd>The event in which the stated condition fails. Here, missing on both draws.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>An out is an unseen card that improves your hand in a specified way. Four known hearts leave nine hearts that complete a flush. Completing the flush and winning are different events. For example, on a paired board an opponent may already have a full house.</p></div>
+          <section class="academy-section"><h2>What you will learn</h2><ul><li>Count cards that complete a specified draw.</li><li>Use a complement to handle two draws.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Worked hand</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Street" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="true">Flop</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="mini-card academy-card red" aria-label="king of hearts" role="img">K♥</span><span class="mini-card academy-card red" aria-label="2 of hearts" role="img">2♥</span><span class="mini-card academy-card" aria-label="9 of clubs" role="img">9♣</span></div>
+            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="playing-card red academy-card" role="img" aria-label="king of hearts"><span class="card-corner" aria-hidden="true"><span>K</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="2 of hearts"><span class="card-corner" aria-hidden="true"><span>2</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card academy-card" role="img" aria-label="9 of clubs"><span class="card-corner" aria-hidden="true"><span>9</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span></div>
               <span data-empty-board hidden>No community cards showing</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Your cards · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="ace of hearts" role="img">A♥</span><span class="mini-card academy-card red" aria-label="7 of hearts" role="img">7♥</span></div></div>
+              <div class="academy-seat"><strong>Your cards · BTN</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="ace of hearts"><span class="card-corner" aria-hidden="true"><span>A</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="7 of hearts"><span class="card-corner" aria-hidden="true"><span>7</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span></div></div>
 
 
             </div>
           </div>
-          <figcaption class="academy-caption">Effective stack at the start: 100 BB · BTN / BB</figcaption>
+          <figcaption class="academy-caption">
+            Effective stack at the start: 100 BB · BTN / BB</figcaption>
         </figure><p>You hold A♥7♥ on K♥2♥9♣. Only the chance of seeing at least one heart is counted. No information about the opponent’s cards is assumed.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Cards to come</th><th scope="col">Calculation</th><th scope="col">Chance</th></tr></thead>
       <tbody><tr><th scope="row">One</th><td>9/47</td><td>19.15%</td></tr><tr><th scope="row">Two</th><td>1 − (38/47 × 37/46)</td><td>34.97%</td></tr></tbody></table></div><form class="academy-widget academy-drill" data-drill data-expected="9" data-academy-controls hidden><h3>Count flush outs</h3>
       <p>How many hearts remain in the unseen deck?</p><div class="academy-numeric"><label>Your answer <input type="text" inputmode="decimal" required></label>
       <button class="button button-primary" type="submit">Check</button></div>
       <p data-drill-result role="status"></p><p data-explanation hidden>The deck has 13 hearts. You see four, so nine remain. They complete your flush without guaranteeing a win.</p></form></section>
+        <div class="academy-explanation"><p>After seeing two private cards and the flop, 47 cards remain unknown. With nine fixed outs, the next-card chance is 9/47. To find the chance of hitting at least once by the river, subtract two misses from 1: 1 − (38/47 × 37/46), or about 34.97%. After the first miss there is one fewer unseen card and one fewer non-out.</p></div>
+
+
+        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Out</dt><dd>An unseen card meeting the stated improvement condition.</dd></div><div><dt>Complement</dt><dd>The event in which the stated condition fails. Here, missing on both draws.</dd></div></dl></section>
         <section class="academy-section"><h2>Common mistakes</h2><ul><li>Adding two one-card probabilities and double-counting two hits.</li><li>Counting a physical card twice because it completes two draws.</li></ul></section>
         <section class="academy-section"><h2>Takeaways</h2><p class="reference-note">Count unique outs and state precisely what a hit means.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

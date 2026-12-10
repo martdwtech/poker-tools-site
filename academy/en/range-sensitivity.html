@@ -40,26 +40,32 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Resume quiz</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>What you will learn</h2><ul><li>Evaluate the same price under two bluff assumptions.</li><li>Find where the conclusion changes.</li></ul></section>
-        <div class="academy-explanation"><p>In a toy bluff-catching model you lose to every value bet and beat every bluff, with no ties. Equity therefore equals the bluff share of the betting range. Thin value and raises are excluded. State the restrictions before treating the calculation as a decision aid for a hypothetical hand.</p>
-<p>With a 60 BB pot and a 30 BB bet, break-even equity is 30/120 = 25%. Two bluffs in ten equally weighted combinations give 20% equity and −6 BB for calling. Four bluffs give 40% and +18 BB. The switch comes from the change in range assumptions, with the same cards and price.</p></div>
-        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Bluff catcher</dt><dd>A hand that beats bluffs but loses to the assumed value bets.</dd></div><div><dt>Combination weight</dt><dd>The relative frequency of a hand and the action being analysed.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>In a toy bluff-catching model you lose to every value bet and beat every bluff, with no ties. Equity therefore equals the bluff share of the betting range. Thin value and raises are excluded. State the restrictions before treating the calculation as a decision aid for a hypothetical hand.</p></div>
+          <section class="academy-section"><h2>What you will learn</h2><ul><li>Evaluate the same price under two bluff assumptions.</li><li>Find where the conclusion changes.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Worked hand</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Street" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="queen of clubs" role="img">Q♣</span><span class="mini-card academy-card" aria-label="8 of clubs" role="img">8♣</span><span class="mini-card academy-card red" aria-label="4 of diamonds" role="img">4♦</span><span class="mini-card academy-card" aria-label="ten of clubs" role="img">10♣</span><span class="mini-card academy-card" aria-label="2 of spades" role="img">2♠</span></div>
+            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="queen of clubs"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card academy-card" role="img" aria-label="8 of clubs"><span class="card-corner" aria-hidden="true"><span>8</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card red academy-card" role="img" aria-label="4 of diamonds"><span class="card-corner" aria-hidden="true"><span>4</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card academy-card" role="img" aria-label="ten of clubs"><span class="card-corner" aria-hidden="true"><span>10</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span><span class="playing-card academy-card" role="img" aria-label="2 of spades"><span class="card-corner" aria-hidden="true"><span>2</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span></div>
               <span data-empty-board hidden>No community cards showing</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Your cards · BB</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="queen of spades" role="img">Q♠</span><span class="mini-card academy-card red" aria-label="queen of diamonds" role="img">Q♦</span></div></div>
+              <div class="academy-seat"><strong>Your cards · BB</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="queen of spades"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="queen of diamonds"><span class="card-corner" aria-hidden="true"><span>Q</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
 
 
             </div>
           </div>
-          <figcaption class="academy-caption">Effective stack at the start: 100 BB · BB / BTN</figcaption>
+          <figcaption class="academy-caption">
+            Effective stack at the start: 100 BB · BB / BTN</figcaption>
         </figure><p>BB checks Q♠Q♦ on a river with three clubs. BTN bets 30 BB. Assume the betting range consists entirely of flushes for value and hands the set beats. Real ranges may be different, so this is a model to test.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Bluff : value</th><th scope="col">Equity</th><th scope="col">Call EV</th></tr></thead>
       <tbody><tr><th scope="row">2 : 8</th><td>20%</td><td>−6 BB</td></tr><tr><th scope="row">4 : 6</th><td>40%</td><td>+18 BB</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>With a 60 BB pot and a 30 BB bet, break-even equity is 30/120 = 25%. Two bluffs in ten equally weighted combinations give 20% equity and −6 BB for calling. Four bluffs give 40% and +18 BB. The switch comes from the change in range assumptions, with the same cards and price.</p></div>
+
+
+        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Bluff catcher</dt><dd>A hand that beats bluffs but loses to the assumed value bets.</dd></div><div><dt>Combination weight</dt><dd>The relative frequency of a hand and the action being analysed.</dd></div></dl></section>
         <section class="academy-section"><h2>Common mistakes</h2><ul><li>Assigning equal weights without saying so.</li><li>Presenting the price threshold as a solver result.</li></ul></section>
         <section class="academy-section"><h2>Takeaways</h2><p class="reference-note">Vary one assumption, recalculate and identify the boundary where the answer flips.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">

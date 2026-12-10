@@ -41,26 +41,32 @@
           <a href="#academy-quiz" data-resume-quiz hidden>Wróć do quizu</a></div>
       </header>
       <article class="academy-article">
-        <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Oddziel częstość zdarzenia od pojedynczego wyniku.</li><li>Rozpoznaj błąd oceniania decyzji dopiero po riverze.</li></ul></section>
-        <div class="academy-explanation"><p>Wariancja opisuje rozrzut możliwych wyników. Nawet przy dużej szansie wygranej możesz przegrać, bo pozostałe zdarzenia wciąż mają dodatnie prawdopodobieństwo. Dobra decyzja nie gwarantuje dobrego wyniku, a kilka kolejnych strat nie oznacza, że następna karta „musi” pomóc.</p>
-<p>Oceniaj decyzję przez informacje i założenia z chwili jej podjęcia. Zamiast „przegrałem, więc zrobiłem błąd”, zapisz cenę decyzji, model zakresu i możliwe wyniki. Dopiero potem sprawdź, czy model lub obliczenie wymaga poprawy.</p></div>
-        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Wariancja</dt><dd>Miara rozrzutu wyników wokół ich średniej.</dd></div><div><dt>Myślenie wynikiem</dt><dd>Ocenianie wcześniejszej decyzji wyłącznie na podstawie poznanego wyniku.</dd></div></dl></section>
+        <div class="academy-lesson-opening">
+          <div class="academy-explanation"><p>Wariancja opisuje rozrzut możliwych wyników. Nawet przy dużej szansie wygranej możesz przegrać, bo pozostałe zdarzenia wciąż mają dodatnie prawdopodobieństwo. Dobra decyzja nie gwarantuje dobrego wyniku, a kilka kolejnych strat nie oznacza, że następna karta „musi” pomóc.</p></div>
+          <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Oddziel częstość zdarzenia od pojedynczego wyniku.</li><li>Rozpoznaj błąd oceniania decyzji dopiero po riverze.</li></ul></section>
+        </div>
+
         <section class="academy-section"><h2>Przykładowe rozdanie</h2><figure class="academy-table">
           <div class="academy-street" aria-label="Etap rozdania" role="group" data-academy-controls hidden>
             <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
           </div>
           <div class="academy-felt">
-            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="2 pik" role="img">2♠</span><span class="mini-card academy-card" aria-label="4 pik" role="img">4♠</span><span class="mini-card academy-card red" aria-label="7 karo" role="img">7♦</span><span class="mini-card academy-card red" aria-label="walet kier" role="img">J♥</span><span class="mini-card academy-card" aria-label="król trefl" role="img">K♣</span></div>
+            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="playing-card academy-card" role="img" aria-label="2 pik"><span class="card-corner" aria-hidden="true"><span>2</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card academy-card" role="img" aria-label="4 pik"><span class="card-corner" aria-hidden="true"><span>4</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="7 karo"><span class="card-corner" aria-hidden="true"><span>7</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span><span class="playing-card red academy-card" role="img" aria-label="walet kier"><span class="card-corner" aria-hidden="true"><span>J</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card academy-card" role="img" aria-label="król trefl"><span class="card-corner" aria-hidden="true"><span>K</span><span>♣</span></span><span class="card-pip" aria-hidden="true">♣</span></span></div>
               <span data-empty-board hidden>Brak odkrytych kart wspólnych</span></div>
             <div class="academy-seats">
-              <div class="academy-seat"><strong>Twoje karty · CO</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="as pik" role="img">A♠</span><span class="mini-card academy-card red" aria-label="as karo" role="img">A♦</span></div></div>
-              <div class="academy-seat" data-academy-rival><strong>Rywal · BB</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="król kier" role="img">K♥</span><span class="mini-card academy-card red" aria-label="król karo" role="img">K♦</span></div></div>
+              <div class="academy-seat"><strong>Twoje karty · CO</strong><div class="academy-card-row"><span class="playing-card academy-card" role="img" aria-label="as pik"><span class="card-corner" aria-hidden="true"><span>A</span><span>♠</span></span><span class="card-pip" aria-hidden="true">♠</span></span><span class="playing-card red academy-card" role="img" aria-label="as karo"><span class="card-corner" aria-hidden="true"><span>A</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Rywal · BB</strong><div class="academy-card-row"><span class="playing-card red academy-card" role="img" aria-label="król kier"><span class="card-corner" aria-hidden="true"><span>K</span><span>♥</span></span><span class="card-pip" aria-hidden="true">♥</span></span><span class="playing-card red academy-card" role="img" aria-label="król karo"><span class="card-corner" aria-hidden="true"><span>K</span><span>♦</span></span><span class="card-pip" aria-hidden="true">♦</span></span></div></div>
 
             </div>
           </div>
-          <figcaption class="academy-caption">Efektywny stack na początku rozdania: 100 BB · CO / BB</figcaption>
+          <figcaption class="academy-caption">
+            Efektywny stack na początku rozdania: 100 BB · CO / BB</figcaption>
         </figure><p>Po turnie przy odkrytych kartach oba króle poprawiają rywala do trójki. Zostały 44 karty, więc ma 2/44 szans. K♣ na riverze realizuje mało prawdopodobną gałąź i wygrywa. Jedna taka karta nie zmienia rachunku z turna.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">River</th><th scope="col">Liczba kart</th><th scope="col">Zwycięzca</th></tr></thead>
       <tbody><tr><th scope="row">K♠ albo K♣</th><td>2</td><td>K♥K♦</td></tr><tr><th scope="row">Każda inna karta</th><td>42</td><td>A♠A♦</td></tr></tbody></table></div></section>
+        <div class="academy-explanation"><p>Oceniaj decyzję przez informacje i założenia z chwili jej podjęcia. Zamiast „przegrałem, więc zrobiłem błąd”, zapisz cenę decyzji, model zakresu i możliwe wyniki. Dopiero potem sprawdź, czy model lub obliczenie wymaga poprawy.</p></div>
+
+
+        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Wariancja</dt><dd>Miara rozrzutu wyników wokół ich średniej.</dd></div><div><dt>Myślenie wynikiem</dt><dd>Ocenianie wcześniejszej decyzji wyłącznie na podstawie poznanego wyniku.</dd></div></dl></section>
         <section class="academy-section"><h2>Typowe błędy</h2><ul><li>Zamiana „95,45%” na „pewne”.</li><li>Zwiększanie stawek z myślą o odrobieniu poprzedniej straty.</li></ul></section>
         <section class="academy-section"><h2>Do zapamiętania</h2><p class="reference-note">Porównuj decyzje przed poznaniem wyniku i akceptuj, że pojedyncza próba nie rozstrzyga o metodzie.</p></section>
         <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">
