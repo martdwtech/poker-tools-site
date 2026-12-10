@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Spočítat SPR a poznat navýšení za celý stack. Oddělit EV po zahození a po dorovnání.">
+  <title>FirstFlop | Efektivní stack a riziko navýšení | Poker Academy</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../academy.css">
+  <script defer src="../../academy-progress.js"></script>
+  <script defer src="../../academy.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Přeskočit na obsah</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="../../cs.html"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</a>
+      <nav class="language-nav" aria-label="Jazyk">
+        <a href="../en/effective-stack.html" hreflang="en" lang="en">English</a>
+        <a href="../pl/effective-stack.html" hreflang="pl" lang="pl">Polski</a>
+        <a href="../cs/effective-stack.html" hreflang="cs" lang="cs" aria-current="page">Čeština</a>
+      </nav>
+      <nav class="section-nav" aria-label="Hlavní navigace">
+        <a href="../../cs.html#hand-rankings">Pokerové kombinace</a>
+        <a href="../../cs.html#probability-calculator">Kalkulačka pravděpodobnosti</a>
+        <a href="../../cs.html#equity-calculator">Kalkulačka equity</a>
+        <a href="../../cs.html#learn">Výuka</a>
+        <a href="../../academy/cs/index.html" aria-current="page">Poker Academy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+<div class="page-section academy" data-lesson="effective-stack">
+      <header class="academy-hero academy-lesson-heading">
+        <p class="academy-path"><a href="index.html">Poker Academy</a> <span aria-hidden="true">/</span> <a href="index.html#module-position">Position &amp; Strategy</a></p>
+        <p class="eyebrow">Pokročilý</p>
+        <h1>Efektivní stack a riziko navýšení</h1>
+        <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-bookmark aria-pressed="false">Přidat do záložek</button>
+          <a href="#academy-quiz" data-resume-quiz hidden>Pokračovat v kvízu</a></div>
+      </header>
+      <article class="academy-article">
+        <section class="academy-section"><h2>Co se naučíte</h2><ul><li>Spočítat SPR a poznat navýšení za celý stack.</li><li>Oddělit EV po zahození a po dorovnání.</li></ul></section>
+        <div class="academy-explanation"><p>Efektivní stack dvou hráčů je menší zbývající stack. Jeho podíl vůči banku označujeme SPR. Když oba na flopu před sázkou mají 20 BB a bank je 20 BB, SPR je 1. Větší navýšení pak může znamenat all-in.</p>
+<p>V modelu porovnáme all-in raise a fold. BB vsadí 10 BB do banku 20 BB, BTN navýší na 20 BB. Po foldu vyhraje BTN 30 BB a po dorovnání se hraje o 60 BB. Předpokládaná equity 40 % dává v druhé větvi +4 BB. Jestliže BB zahodí v 50 %, EV vychází +17 BB. Model nevyčísluje EV samotného callu ani výstup ze solveru.</p></div>
+        <section class="academy-section"><h2>Pojmy</h2><dl class="guide-definitions deal-timeline"><div><dt>Efektivní stack</dt><dd>Počet zbývajících žetonů, které mohou oba hráči dorovnat.</dd></div><div><dt>SPR</dt><dd>Efektivní stack dělený bankem v určeném okamžiku.</dd></div></dl></section>
+        <section class="academy-section"><h2>Modelové rozdání</h2><figure class="academy-table">
+          <div class="academy-street" aria-label="Fáze rozdání" role="group" data-academy-controls hidden>
+            <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="true">Flop</button>
+          </div>
+          <div class="academy-felt">
+            <div class="academy-board"><strong>Společné karty</strong><div class="academy-card-row" data-board><span class="mini-card academy-card red" aria-label="7 – srdce" role="img">7♥</span><span class="mini-card academy-card red" aria-label="6 – káry" role="img">6♦</span><span class="mini-card academy-card red" aria-label="2 – srdce" role="img">2♥</span></div>
+              <span data-empty-board hidden>Zatím žádné odkryté společné karty</span></div>
+            <div class="academy-seats">
+              <div class="academy-seat"><strong>Vaše karty · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="9 – srdce" role="img">9♥</span><span class="mini-card academy-card red" aria-label="8 – srdce" role="img">8♥</span></div></div>
+
+
+            </div>
+          </div>
+          <figcaption class="academy-caption">Efektivní stack před sázkou: 20 BB · BTN / BB</figcaption>
+        </figure><p>BTN s 9♥8♥ na 7♥6♦2♥ může doplnit postupku i barvu. Některé karty patří do obou skupin. Výpočet pracuje se zadanou equity 40 % proti rozsahu dorovnání, nikoliv se samotným počtem outů.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Po navýšení na 20 BB</th><th scope="col">Předpoklad</th><th scope="col">EV větve</th></tr></thead>
+      <tbody><tr><th scope="row">BB zahodí</th><td>50 %</td><td>+30 BB</td></tr><tr><th scope="row">BB dorovná</th><td>50 %; equity 40 %</td><td>+4 BB</td></tr></tbody></table></div></section>
+        <section class="academy-section"><h2>Časté chyby</h2><ul><li>Dvojí započtení společných outů.</li><li>Použití 50 % foldů bez uvedení, že jde o předpoklad.</li></ul></section>
+        <section class="academy-section"><h2>Co si zapamatovat</h2><p class="reference-note">Určete stack a bank před rozhodnutím a počítejte každou reakci samostatně.</p></section>
+        <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">
+      <h2 id="academy-quiz-title" tabindex="-1">Ověřte si porozumění</h2>
+      <noscript><p>Lekci můžete číst. Pro kvízy a ukládání postupu zapněte JavaScript.</p></noscript>
+      <fieldset class="academy-question" data-question="0" data-correct="1" data-academy-controls hidden>
+          <legend>1. Jaké bylo SPR před sázkou BB?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">0,5</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">1</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">2</button>
+          <p data-verdict role="status"></p><p data-reason hidden>Zbývající stack i bank byly 20 BB.</p>
+        </fieldset><fieldset class="academy-question" data-question="1" data-correct="2" data-academy-controls hidden>
+          <legend>2. BB vsadí 10 BB. Jak se nazývá vložení celkem 20 BB, které jeho sázku zvýší?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">Check</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">Call</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">Raise</button>
+          <p data-verdict role="status"></p><p data-reason hidden>Call by doplatil jen 10 BB. Zvýšení na 20 BB je raise.</p>
+        </fieldset>
+      <p data-quiz-score aria-live="polite"></p>
+      <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-retry hidden>Zopakovat chybné odpovědi</button>
+        <button class="button button-secondary" type="button" data-restart hidden>Začít kvíz znovu</button></div>
+    </section>
+        <section class="academy-section"><h2>Zdroje</h2><ul class="academy-sources"><li><a href="https://github.com/drvinceknight/Nashpy/blob/main/docs/text-book/zero-sum-games.rst">Vincent Knight and contributors · Nashpy, Zero Sum Games</a></li><li><a href="https://github.com/uoftcprg/pokerkit/blob/main/docs/simulation.rst">University of Toronto CPRG · PokerKit, Simulation</a></li></ul></section>
+        <p class="academy-next"><a class="button button-primary" href="review.html">Další lekce → Jak zapsat a rozebrat rozdání</a></p>
+      </article>
+    </div>
+    <p class="academy-storage" data-storage-warning role="status" hidden>Prohlížeč zablokoval ukládání. Postup je dostupný do zavření stránky.</p>
+    <script type="application/json" id="academy-copy">{"description":"Kurz No-Limit Texas Hold’em s příklady, výpočty a kvízy. Všechna rozdání slouží pouze k výuce.","levels":{"beginner":"Začátečník","intermediate":"Středně pokročilý","advanced":"Pokročilý"},"intro":"Od pravidel po analýzu rozhodnutí. Učte se na modelových rozdáních a ověřte si své úvahy v kvízech.","ready":"Dostupné lekce","plan":"Plán kurzu","planned":"V plánu","published":"z dostupných lekcí dokončeno","continue":"Pokračovat v poslední lekci","bookmarks":"Záložky","empty":"Zatím žádné uložené lekce.","complete":"Dokončeno","addBookmark":"Přidat do záložek","removeBookmark":"Odebrat záložku","objectives":"Co se naučíte","terms":"Pojmy","example":"Modelové rozdání","board":"Společné karty","hero":"Vaše karty","rival":"Soupeř","third":"Druhý soupeř","startStack":"Efektivní stack na začátku rozdání","decisionStack":"Efektivní stack před sázkou","contributions":"Vklady hráčů v uvedeném pořadí","round":"Fáze rozdání","stages":["Preflop","Flop","Turn","River"],"hiddenCards":"Zatím žádné odkryté společné karty","mistakes":"Časté chyby","summary":"Co si zapamatovat","quiz":"Ověřte si porozumění","correct":"Správně.","wrong":"Tentokrát ne.","check":"Zkontrolovat","answer":"Vaše odpověď","quizResult":"Výsledek kvízu: {correct}/{total}","bestScore":"Nejlepší výsledek: {correct}/{total}","resumeQuiz":"Pokračovat v kvízu","retry":"Zopakovat chybné odpovědi","restart":"Začít kvíz znovu","noMistakes":"Všechny odpovědi jsou správné.","next":"Další lekce","sources":"Zdroje","noStorage":"Prohlížeč zablokoval ukládání. Postup je dostupný do zavření stránky.","noScript":"Lekci můžete číst. Pro kvízy a ukládání postupu zapněte JavaScript.","matrix":"Matice startovních kombinací","matrixDescription":"Páry jsou na úhlopříčce, karty stejné barvy (s) nad ní a různé barvy (o) pod ní. Vyberte kategorii.","matrixDetails":"{hand} • {count} z 1 326 kombinací před rozdáním karet.","matrixRanks":"Matice startovních kombinací: řádky a sloupce od esa po dvojku","matrixSelection":"Vyberte kategorii a zjistíte její počet kombinací. Po matici se můžete pohybovat šipkami.","table":"Stůl 6-max","first":"První rozhodnutí","positionHint":"Pořadí platí, pokud jsou všichni ve hře. Hráče, kteří karty zahodili, přeskočte.","phase":["Před flopem","Po flopu"],"positions":["UTG","HJ/MP","CO","BTN","SB","BB"],"numeric":{"outs":["Spočítejte outy na barvu","Kolik srdcí zbývá mezi neznámými kartami?","V balíčku je 13 srdcí. Čtyři vidíte a devět zbývá. Doplní barvu, která sama o sobě nezaručuje výhru."],"odds":["Najděte hranici pro dorovnání","Kolik procent equity potřebujete k dorovnání 20 BB, když před soupeřovou sázkou bylo v banku 40 BB? Zadejte jen číslo.","Po sázce a dorovnání je v banku 80 BB. Cena 20 BB dělená 80 BB dává 25 %."]}}</script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span class="wordmark"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</span>
+      <span>Výuková cvičení s modelovými rozdáními.</span>
+    </div>
+  </footer>
+</body>
+</html>

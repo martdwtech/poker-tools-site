@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Oblicz pulę główną i boczną z wpłat. Ustal, o którą pulę może grać każda ręka.">
+  <title>FirstFlop | All-in i pule boczne | Poker Academy</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../academy.css">
+  <script defer src="../../academy-progress.js"></script>
+  <script defer src="../../academy.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="../../index.html"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</a>
+      <nav class="language-nav" aria-label="Język">
+        <a href="../en/side-pots.html" hreflang="en" lang="en">English</a>
+        <a href="../pl/side-pots.html" hreflang="pl" lang="pl" aria-current="page">Polski</a>
+        <a href="../cs/side-pots.html" hreflang="cs" lang="cs">Čeština</a>
+      </nav>
+      <nav class="section-nav" aria-label="Nawigacja główna">
+        <a href="../../index.html">Start</a>
+        <a href="../../nauka.html">Nauka</a>
+        <a href="../../cwiczenia.html">Ćwiczenia</a>
+        <a href="../../pozycje.html">Pozycje</a>
+        <a href="../../kalkulatory.html">Kalkulatory</a>
+        <a href="../../academy/pl/index.html" aria-current="page">Poker Academy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+<div class="page-section academy" data-lesson="side-pots">
+      <header class="academy-hero academy-lesson-heading">
+        <p class="academy-path"><a href="index.html">Poker Academy</a> <span aria-hidden="true">/</span> <a href="index.html#module-fundamentals">Poker Fundamentals</a></p>
+        <p class="eyebrow">Zaawansowany</p>
+        <h1>All-in i pule boczne</h1>
+        <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-bookmark aria-pressed="false">Dodaj do zakładek</button>
+          <a href="#academy-quiz" data-resume-quiz hidden>Wróć do quizu</a></div>
+      </header>
+      <article class="academy-article">
+        <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Oblicz pulę główną i boczną z wpłat.</li><li>Ustal, o którą pulę może grać każda ręka.</li></ul></section>
+        <div class="academy-explanation"><p>Gracz, który włożył wszystkie żetony, pozostaje w rozdaniu do odkrycia kart. Nie może jednak wygrać żetonów przeciwników wpłaconych powyżej jego własnego wkładu. Podziel wpłaty na warstwy: pierwsza obejmuje tyle od każdego, ile wynosi najniższy pełny wkład, a kolejne obejmują nadwyżki graczy z większymi wkładami.</p>
+<p>Oddziel wpłaty od uprawnień. Żetony gracza, który spasował, pozostają w puli, ale jego ręka nie bierze udziału w rozstrzygnięciu. Niesprawdzony fragment zakładu wraca do obstawiającego. W prostym przykładzie poniżej wszyscy dotrwali do końca, a podane wpłaty obejmują wszystkie żetony w puli.</p></div>
+        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Pula główna</dt><dd>Pierwsza warstwa wpłat, zwykle dostępna dla najkrótszego aktywnego stacka.</dd></div><div><dt>Pula boczna</dt><dd>Nadwyżka wpłat, o którą grają tylko uprawnione ręce.</dd></div></dl></section>
+        <section class="academy-section"><h2>Przykładowe rozdanie</h2><figure class="academy-table">
+          <div class="academy-street" aria-label="Etap rozdania" role="group" data-academy-controls hidden>
+            <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
+          </div>
+          <div class="academy-felt">
+            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="as trefl" role="img">A♣</span><span class="mini-card academy-card" aria-label="król pik" role="img">K♠</span><span class="mini-card academy-card red" aria-label="2 kier" role="img">2♥</span><span class="mini-card academy-card red" aria-label="7 karo" role="img">7♦</span><span class="mini-card academy-card" aria-label="9 trefl" role="img">9♣</span></div>
+              <span data-empty-board hidden>Brak odkrytych kart wspólnych</span></div>
+            <div class="academy-seats">
+              <div class="academy-seat"><strong>Twoje karty · UTG</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="as pik" role="img">A♠</span><span class="mini-card academy-card red" aria-label="as karo" role="img">A♦</span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Rywal · CO</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="król kier" role="img">K♥</span><span class="mini-card academy-card red" aria-label="król karo" role="img">K♦</span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Drugi rywal · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="dama pik" role="img">Q♠</span><span class="mini-card academy-card red" aria-label="dama kier" role="img">Q♥</span></div></div>
+            </div>
+          </div>
+          <figcaption class="academy-caption">Wpłaty graczy po kolei: 20 / 60 / 60 BB · UTG / CO / BTN</figcaption>
+        </figure><p>UTG wpłacił 20 BB, a CO i BTN po 60 BB. Trójka asów UTG wygrywa pulę główną. O boczną grają CO i BTN, więc wygrywa ją CO z trójką króli.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Pula</th><th scope="col">Obliczenie</th><th scope="col">Zwycięzca</th></tr></thead>
+      <tbody><tr><th scope="row">Główna</th><td>3 × 20 = 60 BB</td><td>UTG</td></tr><tr><th scope="row">Boczna</th><td>2 × (60 − 20) = 80 BB</td><td>CO</td></tr></tbody></table></div></section>
+        <section class="academy-section"><h2>Typowe błędy</h2><ul><li>Przyznanie wszystkich 140 BB najlepszej ręce.</li><li>Wliczanie niesprawdzonej nadwyżki do wygranej.</li></ul></section>
+        <section class="academy-section"><h2>Do zapamiętania</h2><p class="reference-note">Oblicz każdą warstwę osobno i porównaj tylko ręce uprawnione do wygrania tej warstwy.</p></section>
+        <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">
+      <h2 id="academy-quiz-title" tabindex="-1">Sprawdź się</h2>
+      <noscript><p>Treść lekcji jest dostępna. Włącz JavaScript, aby zapisywać postęp i rozwiązywać quizy.</p></noscript>
+      <fieldset class="academy-question" data-question="0" data-correct="2" data-academy-controls hidden>
+          <legend>1. Ile trafia do puli bocznej?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">40 BB</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">60 BB</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">80 BB</button>
+          <p data-verdict role="status"></p><p data-reason hidden>CO i BTN włożyli po 40 BB ponad wkład UTG, razem 80 BB.</p>
+        </fieldset><fieldset class="academy-question" data-question="1" data-correct="1" data-academy-controls hidden>
+          <legend>2. Czy trójka asów UTG wygrywa pulę boczną?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">Tak</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">Nie</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">Tylko gdy BTN spasuje</button>
+          <p data-verdict role="status"></p><p data-reason hidden>UTG nie wniósł żetonów do tej warstwy, więc jego ręka nie ma do niej prawa.</p>
+        </fieldset>
+      <p data-quiz-score aria-live="polite"></p>
+      <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-retry hidden>Powtórz błędne odpowiedzi</button>
+        <button class="button button-secondary" type="button" data-restart hidden>Rozwiąż quiz od nowa</button></div>
+    </section>
+        <section class="academy-section"><h2>Źródła</h2><ul class="academy-sources"><li><a href="https://github.com/uoftcprg/pokerkit/blob/main/docs/simulation.rst">University of Toronto CPRG · PokerKit, Simulation</a></li><li><a href="https://github.com/uoftcprg/pokerkit/blob/main/pokerkit/state.py#L2847">University of Toronto CPRG · PokerKit, main and side-pot settlement</a></li></ul></section>
+        <p class="academy-next"><a class="button button-primary" href="outs.html">Następna lekcja → Outy i dobieranie bez zwracania</a></p>
+      </article>
+    </div>
+    <p class="academy-storage" data-storage-warning role="status" hidden>Przeglądarka zablokowała zapis. Postęp jest dostępny do zamknięcia tej strony.</p>
+    <script type="application/json" id="academy-copy">{"description":"Kurs Texas Hold’em No Limit z przykładami, obliczeniami i quizami. Wszystkie rozdania służą wyłącznie do nauki.","levels":{"beginner":"Początkujący","intermediate":"Średniozaawansowany","advanced":"Zaawansowany"},"intro":"Od zasad rozdania po analizę decyzji. Ucz się na wymyślonych rozdaniach i sprawdzaj swoje rozumowanie w quizach.","ready":"Lekcje dostępne","plan":"Plan kursu","planned":"W planie","published":"ukończonych z dostępnych","continue":"Wróć do ostatniej lekcji","bookmarks":"Zakładki","empty":"Brak zapisanych lekcji.","complete":"Ukończono","addBookmark":"Dodaj do zakładek","removeBookmark":"Usuń z zakładek","objectives":"Czego się nauczysz?","terms":"Pojęcia","example":"Przykładowe rozdanie","board":"Karty wspólne","hero":"Twoje karty","rival":"Rywal","third":"Drugi rywal","startStack":"Efektywny stack na początku rozdania","decisionStack":"Efektywny stack przed zakładem","contributions":"Wpłaty graczy po kolei","round":"Etap rozdania","stages":["Preflop","Flop","Turn","River"],"hiddenCards":"Brak odkrytych kart wspólnych","mistakes":"Typowe błędy","summary":"Do zapamiętania","quiz":"Sprawdź się","correct":"Dobra odpowiedź.","wrong":"Tym razem nie.","check":"Sprawdź","answer":"Twoja odpowiedź","quizResult":"Wynik quizu: {correct}/{total}","bestScore":"Najlepszy wynik: {correct}/{total}","resumeQuiz":"Wróć do quizu","retry":"Powtórz błędne odpowiedzi","restart":"Rozwiąż quiz od nowa","noMistakes":"Wszystkie odpowiedzi poprawne.","next":"Następna lekcja","sources":"Źródła","noStorage":"Przeglądarka zablokowała zapis. Postęp jest dostępny do zamknięcia tej strony.","noScript":"Treść lekcji jest dostępna. Włącz JavaScript, aby zapisywać postęp i rozwiązywać quizy.","matrix":"Macierz rąk startowych","matrixDescription":"Pary są na przekątnej. Nad nią są ręce w jednym kolorze (s), a pod nią ręce w różnych kolorach (o). Wybierz kategorię.","matrixDetails":"{hand} • {count} z 1326 kombinacji przed rozdaniem kart.","matrixRanks":"Siatka rąk startowych: wiersze i kolumny od asa do dwójki","matrixSelection":"Wybierz kategorię, aby sprawdzić liczbę kombinacji. Po siatce możesz poruszać się strzałkami.","table":"Stół 6-max","first":"Pierwsza decyzja","positionHint":"Kolejność zakłada, że wszystkie osoby nadal grają. Pomiń graczy, którzy spasowali.","phase":["Przed flopem","Po flopie"],"positions":["UTG","HJ/MP","CO","BTN","SB","BB"],"numeric":{"outs":["Policz outy do koloru","Ile kierów pozostało w nieznanej części talii?","W talii jest 13 kierów. Widzisz 4, więc pozostaje 9. To outy do koloru, nie gwarancja wygranej."],"odds":["Policz próg opłacalności","Jaki procent equity jest potrzebny, aby sprawdzić 20 BB przy puli 40 BB przed zakładem rywala? Wpisz samą liczbę.","Po zakładzie i sprawdzeniu pula wynosi 80 BB. Dzielisz koszt 20 BB przez 80 BB i otrzymujesz 25%."]}}</script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span class="wordmark"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</span>
+      <span>Ćwiczenia edukacyjne na przykładowych rozdaniach.</span>
+    </div>
+  </footer>
+</body>
+</html>

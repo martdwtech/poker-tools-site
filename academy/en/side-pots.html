@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Split contributions into tiers. Identify which hands qualify for each pot.">
+  <title>FirstFlop | All-ins and side pots | Poker Academy</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../academy.css">
+  <script defer src="../../academy-progress.js"></script>
+  <script defer src="../../academy.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="../../en.html"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</a>
+      <nav class="language-nav" aria-label="Language">
+        <a href="../en/side-pots.html" hreflang="en" lang="en" aria-current="page">English</a>
+        <a href="../pl/side-pots.html" hreflang="pl" lang="pl">Polski</a>
+        <a href="../cs/side-pots.html" hreflang="cs" lang="cs">Čeština</a>
+      </nav>
+      <nav class="section-nav" aria-label="Main navigation">
+        <a href="../../en.html#hand-rankings">Hand Rankings</a>
+        <a href="../../en.html#probability-calculator">Probability Calculator</a>
+        <a href="../../en.html#equity-calculator">Equity Calculator</a>
+        <a href="../../en.html#learn">Learn</a>
+        <a href="../../academy/en/index.html" aria-current="page">Poker Academy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+<div class="page-section academy" data-lesson="side-pots">
+      <header class="academy-hero academy-lesson-heading">
+        <p class="academy-path"><a href="index.html">Poker Academy</a> <span aria-hidden="true">/</span> <a href="index.html#module-fundamentals">Poker Fundamentals</a></p>
+        <p class="eyebrow">Advanced</p>
+        <h1>All-ins and side pots</h1>
+        <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-bookmark aria-pressed="false">Bookmark lesson</button>
+          <a href="#academy-quiz" data-resume-quiz hidden>Resume quiz</a></div>
+      </header>
+      <article class="academy-article">
+        <section class="academy-section"><h2>What you will learn</h2><ul><li>Split contributions into tiers.</li><li>Identify which hands qualify for each pot.</li></ul></section>
+        <div class="academy-explanation"><p>An all-in player can reach showdown without making further decisions. The player can win matched contributions up to their own contribution. Think in tiers: the smallest contribution caps the first tier, and larger stacks can contest the tiers above it.</p>
+<p>A folded player leaves their contributed chips behind and is ineligible to win any pot. An unmatched excess bet is returned before settlement. Here all three players reach showdown and the listed contributions account for everything in the pot.</p></div>
+        <section class="academy-section"><h2>Key terms</h2><dl class="guide-definitions deal-timeline"><div><dt>Main pot</dt><dd>The first tier of matched contributions.</dd></div><div><dt>Side pot</dt><dd>A higher contribution tier contested only by eligible players.</dd></div></dl></section>
+        <section class="academy-section"><h2>Worked hand</h2><figure class="academy-table">
+          <div class="academy-street" aria-label="Street" role="group" data-academy-controls hidden>
+            <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
+          </div>
+          <div class="academy-felt">
+            <div class="academy-board"><strong>Community cards</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="ace of clubs" role="img">A♣</span><span class="mini-card academy-card" aria-label="king of spades" role="img">K♠</span><span class="mini-card academy-card red" aria-label="2 of hearts" role="img">2♥</span><span class="mini-card academy-card red" aria-label="7 of diamonds" role="img">7♦</span><span class="mini-card academy-card" aria-label="9 of clubs" role="img">9♣</span></div>
+              <span data-empty-board hidden>No community cards showing</span></div>
+            <div class="academy-seats">
+              <div class="academy-seat"><strong>Your cards · UTG</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="ace of spades" role="img">A♠</span><span class="mini-card academy-card red" aria-label="ace of diamonds" role="img">A♦</span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Opponent · CO</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="king of hearts" role="img">K♥</span><span class="mini-card academy-card red" aria-label="king of diamonds" role="img">K♦</span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Second opponent · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="queen of spades" role="img">Q♠</span><span class="mini-card academy-card red" aria-label="queen of hearts" role="img">Q♥</span></div></div>
+            </div>
+          </div>
+          <figcaption class="academy-caption">Player contributions in order: 20 / 60 / 60 BB · UTG / CO / BTN</figcaption>
+        </figure><p>UTG adds 20 BB, and CO and BTN add 60 BB each. UTG makes three aces and wins the main pot. Only CO and BTN contest the side pot, which goes to CO with three kings.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Pot</th><th scope="col">Calculation</th><th scope="col">Winner</th></tr></thead>
+      <tbody><tr><th scope="row">Main</th><td>3 × 20 = 60 BB</td><td>UTG</td></tr><tr><th scope="row">Side</th><td>2 × (60 − 20) = 80 BB</td><td>CO</td></tr></tbody></table></div></section>
+        <section class="academy-section"><h2>Common mistakes</h2><ul><li>Awarding all 140 BB to the best hand.</li><li>Awarding an unmatched excess bet.</li></ul></section>
+        <section class="academy-section"><h2>Takeaways</h2><p class="reference-note">Create contribution tiers first and compare only the eligible hands in each tier.</p></section>
+        <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">
+      <h2 id="academy-quiz-title" tabindex="-1">Check your understanding</h2>
+      <noscript><p>You can read the lesson. Enable JavaScript for quizzes and progress tracking.</p></noscript>
+      <fieldset class="academy-question" data-question="0" data-correct="2" data-academy-controls hidden>
+          <legend>1. How large is the side pot?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">40 BB</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">60 BB</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">80 BB</button>
+          <p data-verdict role="status"></p><p data-reason hidden>Each of the two larger stacks contributed 40 BB above the first tier.</p>
+        </fieldset><fieldset class="academy-question" data-question="1" data-correct="1" data-academy-controls hidden>
+          <legend>2. Can UTG win the side pot with three aces?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">Yes</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">No</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">Only if BTN folds</button>
+          <p data-verdict role="status"></p><p data-reason hidden>UTG did not contribute to this tier and is ineligible.</p>
+        </fieldset>
+      <p data-quiz-score aria-live="polite"></p>
+      <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-retry hidden>Retry missed questions</button>
+        <button class="button button-secondary" type="button" data-restart hidden>Restart quiz</button></div>
+    </section>
+        <section class="academy-section"><h2>Sources</h2><ul class="academy-sources"><li><a href="https://github.com/uoftcprg/pokerkit/blob/main/docs/simulation.rst">University of Toronto CPRG · PokerKit, Simulation</a></li><li><a href="https://github.com/uoftcprg/pokerkit/blob/main/pokerkit/state.py#L2847">University of Toronto CPRG · PokerKit, main and side-pot settlement</a></li></ul></section>
+        <p class="academy-next"><a class="button button-primary" href="outs.html">Next lesson → Outs and draws without replacement</a></p>
+      </article>
+    </div>
+    <p class="academy-storage" data-storage-warning role="status" hidden>Your browser blocked saving. Progress is available until you close this page.</p>
+    <script type="application/json" id="academy-copy">{"description":"A No-Limit Texas Hold’em course with worked hands, calculations, and quizzes. Every deal is a teaching example.","levels":{"beginner":"Beginner","intermediate":"Intermediate","advanced":"Advanced"},"intro":"Learn the rules, then work through poker decisions. Use hypothetical hands to practise explaining your reasoning.","ready":"Available lessons","plan":"Course plan","planned":"Planned","published":"of available lessons complete","continue":"Continue your last lesson","bookmarks":"Bookmarks","empty":"No bookmarked lessons yet.","complete":"Completed","addBookmark":"Bookmark lesson","removeBookmark":"Remove bookmark","objectives":"What you will learn","terms":"Key terms","example":"Worked hand","board":"Community cards","hero":"Your cards","rival":"Opponent","third":"Second opponent","startStack":"Effective stack at the start","decisionStack":"Effective stack before the bet","contributions":"Player contributions in order","round":"Street","stages":["Preflop","Flop","Turn","River"],"hiddenCards":"No community cards showing","mistakes":"Common mistakes","summary":"Takeaways","quiz":"Check your understanding","correct":"Correct.","wrong":"Not quite.","check":"Check","answer":"Your answer","quizResult":"Quiz score: {correct}/{total}","bestScore":"Best score: {correct}/{total}","resumeQuiz":"Resume quiz","retry":"Retry missed questions","restart":"Restart quiz","noMistakes":"All answers correct.","next":"Next lesson","sources":"Sources","noStorage":"Your browser blocked saving. Progress is available until you close this page.","noScript":"You can read the lesson. Enable JavaScript for quizzes and progress tracking.","matrix":"Starting-hand matrix","matrixDescription":"Pairs are on the diagonal. Suited hands (s) are above it and offsuit hands (o) below it. Pick a category.","matrixDetails":"{hand} • {count} of 1,326 combinations before cards are dealt.","matrixRanks":"Starting-hand grid: rows and columns run from ace to two","matrixSelection":"Select a category to see its number of combinations. Use the arrow keys to move around the grid.","table":"6-max table","first":"First decision","positionHint":"This order assumes everyone is still in the hand. Skip any player who folded.","phase":["Preflop","Postflop"],"positions":["UTG","HJ/MP","CO","BTN","SB","BB"],"numeric":{"outs":["Count flush outs","How many hearts remain in the unseen deck?","The deck has 13 hearts. You see four, so nine remain. They complete your flush without guaranteeing a win."],"odds":["Find the break-even equity","What equity percentage do you need to call 20 BB when the pot was 40 BB before the opponent bet? Enter a number only.","The pot after the bet and call is 80 BB. Divide the 20 BB call by 80 BB to get 25%."]}}</script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span class="wordmark"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</span>
+      <span>Educational practice with hypothetical hands.</span>
+    </div>
+  </footer>
+</body>
+</html>

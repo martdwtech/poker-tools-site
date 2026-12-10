@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Oddziel częstość zdarzenia od pojedynczego wyniku. Rozpoznaj błąd oceniania decyzji dopiero po riverze.">
+  <title>FirstFlop | Wariancja i myślenie wynikiem | Poker Academy</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../academy.css">
+  <script defer src="../../academy-progress.js"></script>
+  <script defer src="../../academy.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="../../index.html"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</a>
+      <nav class="language-nav" aria-label="Język">
+        <a href="../en/variance.html" hreflang="en" lang="en">English</a>
+        <a href="../pl/variance.html" hreflang="pl" lang="pl" aria-current="page">Polski</a>
+        <a href="../cs/variance.html" hreflang="cs" lang="cs">Čeština</a>
+      </nav>
+      <nav class="section-nav" aria-label="Nawigacja główna">
+        <a href="../../index.html">Start</a>
+        <a href="../../nauka.html">Nauka</a>
+        <a href="../../cwiczenia.html">Ćwiczenia</a>
+        <a href="../../pozycje.html">Pozycje</a>
+        <a href="../../kalkulatory.html">Kalkulatory</a>
+        <a href="../../academy/pl/index.html" aria-current="page">Poker Academy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+<div class="page-section academy" data-lesson="variance">
+      <header class="academy-hero academy-lesson-heading">
+        <p class="academy-path"><a href="index.html">Poker Academy</a> <span aria-hidden="true">/</span> <a href="index.html#module-psychology">Poker Psychology</a></p>
+        <p class="eyebrow">Początkujący</p>
+        <h1>Wariancja i myślenie wynikiem</h1>
+        <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-bookmark aria-pressed="false">Dodaj do zakładek</button>
+          <a href="#academy-quiz" data-resume-quiz hidden>Wróć do quizu</a></div>
+      </header>
+      <article class="academy-article">
+        <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Oddziel częstość zdarzenia od pojedynczego wyniku.</li><li>Rozpoznaj błąd oceniania decyzji dopiero po riverze.</li></ul></section>
+        <div class="academy-explanation"><p>Wariancja opisuje rozrzut możliwych wyników. Nawet przy dużej szansie wygranej możesz przegrać, bo pozostałe zdarzenia wciąż mają dodatnie prawdopodobieństwo. Dobra decyzja nie gwarantuje dobrego wyniku, a kilka kolejnych strat nie oznacza, że następna karta „musi” pomóc.</p>
+<p>Oceniaj decyzję przez informacje i założenia z chwili jej podjęcia. Zamiast „przegrałem, więc zrobiłem błąd”, zapisz cenę decyzji, model zakresu i możliwe wyniki. Dopiero potem sprawdź, czy model lub obliczenie wymaga poprawy.</p></div>
+        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Wariancja</dt><dd>Miara rozrzutu wyników wokół ich średniej.</dd></div><div><dt>Myślenie wynikiem</dt><dd>Ocenianie wcześniejszej decyzji wyłącznie na podstawie poznanego wyniku.</dd></div></dl></section>
+        <section class="academy-section"><h2>Przykładowe rozdanie</h2><figure class="academy-table">
+          <div class="academy-street" aria-label="Etap rozdania" role="group" data-academy-controls hidden>
+            <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
+          </div>
+          <div class="academy-felt">
+            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="2 pik" role="img">2♠</span><span class="mini-card academy-card" aria-label="4 pik" role="img">4♠</span><span class="mini-card academy-card red" aria-label="7 karo" role="img">7♦</span><span class="mini-card academy-card red" aria-label="walet kier" role="img">J♥</span><span class="mini-card academy-card" aria-label="król trefl" role="img">K♣</span></div>
+              <span data-empty-board hidden>Brak odkrytych kart wspólnych</span></div>
+            <div class="academy-seats">
+              <div class="academy-seat"><strong>Twoje karty · CO</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="as pik" role="img">A♠</span><span class="mini-card academy-card red" aria-label="as karo" role="img">A♦</span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Rywal · BB</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="król kier" role="img">K♥</span><span class="mini-card academy-card red" aria-label="król karo" role="img">K♦</span></div></div>
+
+            </div>
+          </div>
+          <figcaption class="academy-caption">Efektywny stack na początku rozdania: 100 BB · CO / BB</figcaption>
+        </figure><p>Po turnie przy odkrytych kartach oba króle poprawiają rywala do trójki. Zostały 44 karty, więc ma 2/44 szans. K♣ na riverze realizuje mało prawdopodobną gałąź i wygrywa. Jedna taka karta nie zmienia rachunku z turna.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">River</th><th scope="col">Liczba kart</th><th scope="col">Zwycięzca</th></tr></thead>
+      <tbody><tr><th scope="row">K♠ albo K♣</th><td>2</td><td>K♥K♦</td></tr><tr><th scope="row">Każda inna karta</th><td>42</td><td>A♠A♦</td></tr></tbody></table></div></section>
+        <section class="academy-section"><h2>Typowe błędy</h2><ul><li>Zamiana „95,45%” na „pewne”.</li><li>Zwiększanie stawek z myślą o odrobieniu poprzedniej straty.</li></ul></section>
+        <section class="academy-section"><h2>Do zapamiętania</h2><p class="reference-note">Porównuj decyzje przed poznaniem wyniku i akceptuj, że pojedyncza próba nie rozstrzyga o metodzie.</p></section>
+        <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">
+      <h2 id="academy-quiz-title" tabindex="-1">Sprawdź się</h2>
+      <noscript><p>Treść lekcji jest dostępna. Włącz JavaScript, aby zapisywać postęp i rozwiązywać quizy.</p></noscript>
+      <fieldset class="academy-question" data-question="0" data-correct="1" data-academy-controls hidden>
+          <legend>1. Ile z 44 kart na riverze wygrywa dla króli?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">1</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">2</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">4</button>
+          <p data-verdict role="status"></p><p data-reason hidden>Dwa króle są w ręce rywala, w talii zostały dwa.</p>
+        </fieldset><fieldset class="academy-question" data-question="1" data-correct="1" data-academy-controls hidden>
+          <legend>2. Czy przegrana asów dowodzi błędu decyzji na turnie?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">Tak</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">Nie</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">Tylko gdy przegrana zdarzyła się po raz drugi</button>
+          <p data-verdict role="status"></p><p data-reason hidden>Pojedynczy wynik nie rozstrzyga o jakości wcześniejszej decyzji.</p>
+        </fieldset>
+      <p data-quiz-score aria-live="polite"></p>
+      <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-retry hidden>Powtórz błędne odpowiedzi</button>
+        <button class="button button-secondary" type="button" data-restart hidden>Rozwiąż quiz od nowa</button></div>
+    </section>
+        <section class="academy-section"><h2>Źródła</h2><ul class="academy-sources"><li><a href="https://github.com/scipy/scipy/blob/v1.15.0/scipy/stats/_discrete_distns.py#L581-L608">SciPy 1.15 · Hypergeometric distribution, formula and example</a></li><li><a href="https://github.com/openstax/osbooks-psychology/blob/main/modules/m82207/index.cnxml">OpenStax · Psychology 2e, Problem Solving</a></li></ul></section>
+        <p class="academy-next"><a class="button button-primary" href="tilt.html">Następna lekcja → Tilt i przerwanie automatycznej reakcji</a></p>
+      </article>
+    </div>
+    <p class="academy-storage" data-storage-warning role="status" hidden>Przeglądarka zablokowała zapis. Postęp jest dostępny do zamknięcia tej strony.</p>
+    <script type="application/json" id="academy-copy">{"description":"Kurs Texas Hold’em No Limit z przykładami, obliczeniami i quizami. Wszystkie rozdania służą wyłącznie do nauki.","levels":{"beginner":"Początkujący","intermediate":"Średniozaawansowany","advanced":"Zaawansowany"},"intro":"Od zasad rozdania po analizę decyzji. Ucz się na wymyślonych rozdaniach i sprawdzaj swoje rozumowanie w quizach.","ready":"Lekcje dostępne","plan":"Plan kursu","planned":"W planie","published":"ukończonych z dostępnych","continue":"Wróć do ostatniej lekcji","bookmarks":"Zakładki","empty":"Brak zapisanych lekcji.","complete":"Ukończono","addBookmark":"Dodaj do zakładek","removeBookmark":"Usuń z zakładek","objectives":"Czego się nauczysz?","terms":"Pojęcia","example":"Przykładowe rozdanie","board":"Karty wspólne","hero":"Twoje karty","rival":"Rywal","third":"Drugi rywal","startStack":"Efektywny stack na początku rozdania","decisionStack":"Efektywny stack przed zakładem","contributions":"Wpłaty graczy po kolei","round":"Etap rozdania","stages":["Preflop","Flop","Turn","River"],"hiddenCards":"Brak odkrytych kart wspólnych","mistakes":"Typowe błędy","summary":"Do zapamiętania","quiz":"Sprawdź się","correct":"Dobra odpowiedź.","wrong":"Tym razem nie.","check":"Sprawdź","answer":"Twoja odpowiedź","quizResult":"Wynik quizu: {correct}/{total}","bestScore":"Najlepszy wynik: {correct}/{total}","resumeQuiz":"Wróć do quizu","retry":"Powtórz błędne odpowiedzi","restart":"Rozwiąż quiz od nowa","noMistakes":"Wszystkie odpowiedzi poprawne.","next":"Następna lekcja","sources":"Źródła","noStorage":"Przeglądarka zablokowała zapis. Postęp jest dostępny do zamknięcia tej strony.","noScript":"Treść lekcji jest dostępna. Włącz JavaScript, aby zapisywać postęp i rozwiązywać quizy.","matrix":"Macierz rąk startowych","matrixDescription":"Pary są na przekątnej. Nad nią są ręce w jednym kolorze (s), a pod nią ręce w różnych kolorach (o). Wybierz kategorię.","matrixDetails":"{hand} • {count} z 1326 kombinacji przed rozdaniem kart.","matrixRanks":"Siatka rąk startowych: wiersze i kolumny od asa do dwójki","matrixSelection":"Wybierz kategorię, aby sprawdzić liczbę kombinacji. Po siatce możesz poruszać się strzałkami.","table":"Stół 6-max","first":"Pierwsza decyzja","positionHint":"Kolejność zakłada, że wszystkie osoby nadal grają. Pomiń graczy, którzy spasowali.","phase":["Przed flopem","Po flopie"],"positions":["UTG","HJ/MP","CO","BTN","SB","BB"],"numeric":{"outs":["Policz outy do koloru","Ile kierów pozostało w nieznanej części talii?","W talii jest 13 kierów. Widzisz 4, więc pozostaje 9. To outy do koloru, nie gwarancja wygranej."],"odds":["Policz próg opłacalności","Jaki procent equity jest potrzebny, aby sprawdzić 20 BB przy puli 40 BB przed zakładem rywala? Wpisz samą liczbę.","Po zakładzie i sprawdzeniu pula wynosi 80 BB. Dzielisz koszt 20 BB przez 80 BB i otrzymujesz 25%."]}}</script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span class="wordmark"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</span>
+      <span>Ćwiczenia edukacyjne na przykładowych rozdaniach.</span>
+    </div>
+  </footer>
+</body>
+</html>

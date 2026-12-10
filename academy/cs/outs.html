@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Spočítat karty dokončující danou kombinaci. Použít doplněk pro dva tahy.">
+  <title>FirstFlop | Outy a dobírání bez vracení | Poker Academy</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../academy.css">
+  <script defer src="../../academy-progress.js"></script>
+  <script defer src="../../academy.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Přeskočit na obsah</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="../../cs.html"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</a>
+      <nav class="language-nav" aria-label="Jazyk">
+        <a href="../en/outs.html" hreflang="en" lang="en">English</a>
+        <a href="../pl/outs.html" hreflang="pl" lang="pl">Polski</a>
+        <a href="../cs/outs.html" hreflang="cs" lang="cs" aria-current="page">Čeština</a>
+      </nav>
+      <nav class="section-nav" aria-label="Hlavní navigace">
+        <a href="../../cs.html#hand-rankings">Pokerové kombinace</a>
+        <a href="../../cs.html#probability-calculator">Kalkulačka pravděpodobnosti</a>
+        <a href="../../cs.html#equity-calculator">Kalkulačka equity</a>
+        <a href="../../cs.html#learn">Výuka</a>
+        <a href="../../academy/cs/index.html" aria-current="page">Poker Academy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+<div class="page-section academy" data-lesson="outs">
+      <header class="academy-hero academy-lesson-heading">
+        <p class="academy-path"><a href="index.html">Poker Academy</a> <span aria-hidden="true">/</span> <a href="index.html#module-mathematics">Poker Mathematics</a></p>
+        <p class="eyebrow">Začátečník</p>
+        <h1>Outy a dobírání bez vracení</h1>
+        <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-bookmark aria-pressed="false">Přidat do záložek</button>
+          <a href="#academy-quiz" data-resume-quiz hidden>Pokračovat v kvízu</a></div>
+      </header>
+      <article class="academy-article">
+        <section class="academy-section"><h2>Co se naučíte</h2><ul><li>Spočítat karty dokončující danou kombinaci.</li><li>Použít doplněk pro dva tahy.</li></ul></section>
+        <div class="academy-explanation"><p>Out je dosud neznámá karta, která zlepší vaši ruku určeným způsobem. Jestliže vidíte čtyři srdce, dalších devět doplní barvu. Dokončení kombinace a výhra jsou dvě různé události. Například na spárovaném stole může soupeř už držet full house.</p>
+<p>Na flopu znáte dvě vlastní a tři společné karty, tedy zbývá 47 neznámých. Devět pevných outů dává šanci 9/47 na další kartě. Šanci alespoň jednoho zásahu do riveru vypočtete jako 1 − (38/47 × 37/46), přibližně 34,97 %. Po prvním neúspěchu zbývá o jednu neznámou kartu méně.</p></div>
+        <section class="academy-section"><h2>Pojmy</h2><dl class="guide-definitions deal-timeline"><div><dt>Out</dt><dd>Neznámá karta splňující zadanou podmínku zlepšení.</dd></div><div><dt>Doplněk jevu</dt><dd>Opačný jev. Zde netrefení outu ani v jednom ze dvou tahů.</dd></div></dl></section>
+        <section class="academy-section"><h2>Modelové rozdání</h2><figure class="academy-table">
+          <div class="academy-street" aria-label="Fáze rozdání" role="group" data-academy-controls hidden>
+            <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="true">Flop</button>
+          </div>
+          <div class="academy-felt">
+            <div class="academy-board"><strong>Společné karty</strong><div class="academy-card-row" data-board><span class="mini-card academy-card red" aria-label="král – srdce" role="img">K♥</span><span class="mini-card academy-card red" aria-label="2 – srdce" role="img">2♥</span><span class="mini-card academy-card" aria-label="9 – kříže" role="img">9♣</span></div>
+              <span data-empty-board hidden>Zatím žádné odkryté společné karty</span></div>
+            <div class="academy-seats">
+              <div class="academy-seat"><strong>Vaše karty · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="eso – srdce" role="img">A♥</span><span class="mini-card academy-card red" aria-label="7 – srdce" role="img">7♥</span></div></div>
+
+
+            </div>
+          </div>
+          <figcaption class="academy-caption">Efektivní stack na začátku rozdání: 100 BB · BTN / BB</figcaption>
+        </figure><p>S A♥7♥ na flopu K♥2♥9♣ počítáte jen dobrání alespoň jednoho srdce. Karty soupeře zůstávají neznámé.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Zbývající karty k dobrání</th><th scope="col">Výpočet</th><th scope="col">Šance</th></tr></thead>
+      <tbody><tr><th scope="row">Jedna</th><td>9/47</td><td>19,15 %</td></tr><tr><th scope="row">Dvě</th><td>1 − (38/47 × 37/46)</td><td>34,97 %</td></tr></tbody></table></div><form class="academy-widget academy-drill" data-drill data-expected="9" data-academy-controls hidden><h3>Spočítejte outy na barvu</h3>
+      <p>Kolik srdcí zbývá mezi neznámými kartami?</p><div class="academy-numeric"><label>Vaše odpověď <input type="text" inputmode="decimal" required></label>
+      <button class="button button-primary" type="submit">Zkontrolovat</button></div>
+      <p data-drill-result role="status"></p><p data-explanation hidden>V balíčku je 13 srdcí. Čtyři vidíte a devět zbývá. Doplní barvu, která sama o sobě nezaručuje výhru.</p></form></section>
+        <section class="academy-section"><h2>Časté chyby</h2><ul><li>Prosté sečtení šancí obou karet.</li><li>Dvojí započítání jedné karty, která pomáhá dvěma způsoby.</li></ul></section>
+        <section class="academy-section"><h2>Co si zapamatovat</h2><p class="reference-note">Počítejte jedinečné outy a přesně řekněte, co považujete za zásah.</p></section>
+        <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">
+      <h2 id="academy-quiz-title" tabindex="-1">Ověřte si porozumění</h2>
+      <noscript><p>Lekci můžete číst. Pro kvízy a ukládání postupu zapněte JavaScript.</p></noscript>
+      <fieldset class="academy-question" data-question="0" data-correct="1" data-academy-controls hidden>
+          <legend>1. Kolik karet je z vašeho pohledu neznámých na flopu?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">46</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">47</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">49</button>
+          <p data-verdict role="status"></p><p data-reason hidden>Vidíte dvě vlastní karty a tři karty flopu.</p>
+        </fieldset><fieldset class="academy-question" data-question="1" data-correct="1" data-academy-controls hidden>
+          <legend>2. Který vzorec vyjadřuje zásah alespoň jednoho z devíti pevných outů do riveru?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">2 × 9/47</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">1 − (38/47 × 37/46)</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">9/47 × 8/46</button>
+          <p data-verdict role="status"></p><p data-reason hidden>Od jedné odečtete dvě minutí. Poslední možnost naopak znamená dva zásahy.</p>
+        </fieldset>
+      <p data-quiz-score aria-live="polite"></p>
+      <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-retry hidden>Zopakovat chybné odpovědi</button>
+        <button class="button button-secondary" type="button" data-restart hidden>Začít kvíz znovu</button></div>
+    </section>
+        <section class="academy-section"><h2>Zdroje</h2><ul class="academy-sources"><li><a href="https://github.com/scipy/scipy/blob/v1.15.0/scipy/stats/_discrete_distns.py#L581-L608">SciPy 1.15 · Hypergeometric distribution, formula and example</a></li></ul></section>
+        <p class="academy-next"><a class="button button-primary" href="pot-odds.html">Další lekce → Pot odds a hranice pro dorovnání</a></p>
+      </article>
+    </div>
+    <p class="academy-storage" data-storage-warning role="status" hidden>Prohlížeč zablokoval ukládání. Postup je dostupný do zavření stránky.</p>
+    <script type="application/json" id="academy-copy">{"description":"Kurz No-Limit Texas Hold’em s příklady, výpočty a kvízy. Všechna rozdání slouží pouze k výuce.","levels":{"beginner":"Začátečník","intermediate":"Středně pokročilý","advanced":"Pokročilý"},"intro":"Od pravidel po analýzu rozhodnutí. Učte se na modelových rozdáních a ověřte si své úvahy v kvízech.","ready":"Dostupné lekce","plan":"Plán kurzu","planned":"V plánu","published":"z dostupných lekcí dokončeno","continue":"Pokračovat v poslední lekci","bookmarks":"Záložky","empty":"Zatím žádné uložené lekce.","complete":"Dokončeno","addBookmark":"Přidat do záložek","removeBookmark":"Odebrat záložku","objectives":"Co se naučíte","terms":"Pojmy","example":"Modelové rozdání","board":"Společné karty","hero":"Vaše karty","rival":"Soupeř","third":"Druhý soupeř","startStack":"Efektivní stack na začátku rozdání","decisionStack":"Efektivní stack před sázkou","contributions":"Vklady hráčů v uvedeném pořadí","round":"Fáze rozdání","stages":["Preflop","Flop","Turn","River"],"hiddenCards":"Zatím žádné odkryté společné karty","mistakes":"Časté chyby","summary":"Co si zapamatovat","quiz":"Ověřte si porozumění","correct":"Správně.","wrong":"Tentokrát ne.","check":"Zkontrolovat","answer":"Vaše odpověď","quizResult":"Výsledek kvízu: {correct}/{total}","bestScore":"Nejlepší výsledek: {correct}/{total}","resumeQuiz":"Pokračovat v kvízu","retry":"Zopakovat chybné odpovědi","restart":"Začít kvíz znovu","noMistakes":"Všechny odpovědi jsou správné.","next":"Další lekce","sources":"Zdroje","noStorage":"Prohlížeč zablokoval ukládání. Postup je dostupný do zavření stránky.","noScript":"Lekci můžete číst. Pro kvízy a ukládání postupu zapněte JavaScript.","matrix":"Matice startovních kombinací","matrixDescription":"Páry jsou na úhlopříčce, karty stejné barvy (s) nad ní a různé barvy (o) pod ní. Vyberte kategorii.","matrixDetails":"{hand} • {count} z 1 326 kombinací před rozdáním karet.","matrixRanks":"Matice startovních kombinací: řádky a sloupce od esa po dvojku","matrixSelection":"Vyberte kategorii a zjistíte její počet kombinací. Po matici se můžete pohybovat šipkami.","table":"Stůl 6-max","first":"První rozhodnutí","positionHint":"Pořadí platí, pokud jsou všichni ve hře. Hráče, kteří karty zahodili, přeskočte.","phase":["Před flopem","Po flopu"],"positions":["UTG","HJ/MP","CO","BTN","SB","BB"],"numeric":{"outs":["Spočítejte outy na barvu","Kolik srdcí zbývá mezi neznámými kartami?","V balíčku je 13 srdcí. Čtyři vidíte a devět zbývá. Doplní barvu, která sama o sobě nezaručuje výhru."],"odds":["Najděte hranici pro dorovnání","Kolik procent equity potřebujete k dorovnání 20 BB, když před soupeřovou sázkou bylo v banku 40 BB? Zadejte jen číslo.","Po sázce a dorovnání je v banku 80 BB. Cena 20 BB dělená 80 BB dává 25 %."]}}</script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span class="wordmark"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</span>
+      <span>Výuková cvičení s modelovými rozdáními.</span>
+    </div>
+  </footer>
+</body>
+</html>

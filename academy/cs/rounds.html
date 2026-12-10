@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rozpoznat čtyři fáze rozdání. Odlišit check a bet od callu a raisu.">
+  <title>FirstFlop | Kola sázek a povolené akce | Poker Academy</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../academy.css">
+  <script defer src="../../academy-progress.js"></script>
+  <script defer src="../../academy.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Přeskočit na obsah</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="../../cs.html"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</a>
+      <nav class="language-nav" aria-label="Jazyk">
+        <a href="../en/rounds.html" hreflang="en" lang="en">English</a>
+        <a href="../pl/rounds.html" hreflang="pl" lang="pl">Polski</a>
+        <a href="../cs/rounds.html" hreflang="cs" lang="cs" aria-current="page">Čeština</a>
+      </nav>
+      <nav class="section-nav" aria-label="Hlavní navigace">
+        <a href="../../cs.html#hand-rankings">Pokerové kombinace</a>
+        <a href="../../cs.html#probability-calculator">Kalkulačka pravděpodobnosti</a>
+        <a href="../../cs.html#equity-calculator">Kalkulačka equity</a>
+        <a href="../../cs.html#learn">Výuka</a>
+        <a href="../../academy/cs/index.html" aria-current="page">Poker Academy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+<div class="page-section academy" data-lesson="rounds">
+      <header class="academy-hero academy-lesson-heading">
+        <p class="academy-path"><a href="index.html">Poker Academy</a> <span aria-hidden="true">/</span> <a href="index.html#module-fundamentals">Poker Fundamentals</a></p>
+        <p class="eyebrow">Začátečník</p>
+        <h1>Kola sázek a povolené akce</h1>
+        <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-bookmark aria-pressed="false">Přidat do záložek</button>
+          <a href="#academy-quiz" data-resume-quiz hidden>Pokračovat v kvízu</a></div>
+      </header>
+      <article class="academy-article">
+        <section class="academy-section"><h2>Co se naučíte</h2><ul><li>Rozpoznat čtyři fáze rozdání.</li><li>Odlišit check a bet od callu a raisu.</li></ul></section>
+        <div class="academy-explanation"><p>V No-Limit Texas Hold’emu dostane každý dvě vlastní karty. Povinné sázky zvané blindy založí bank ještě před prvními společnými kartami. Na flopu se odkryjí tři karty, na turnu čtvrtá a na riveru pátá. V každé fázi probíhá sázení. Pokud všichni kromě jednoho zahodí karty, poslední hráč vyhrává bez odkrytí.</p>
+<p>Nejdřív si ujasněte, zda musíte dorovnat sázku. Pokud ne, můžete počkat (check) nebo vsadit (bet), máte-li žetony. Proti sázce můžete zahodit karty (fold), dorovnat (call) nebo podle pravidel navýšit (raise). No Limit dovoluje vsadit až celý stack, přesto platí pravidla pro minimální navýšení.</p></div>
+        <section class="academy-section"><h2>Pojmy</h2><dl class="guide-definitions deal-timeline"><div><dt>Fáze rozdání</dt><dd>Část rozdání s vlastním kolem sázek.</dd></div><div><dt>Showdown</dt><dd>Odkrytí a porovnání kombinací hráčů, kteří zůstali ve hře.</dd></div></dl></section>
+        <section class="academy-section"><h2>Modelové rozdání</h2><figure class="academy-table">
+          <div class="academy-street" aria-label="Fáze rozdání" role="group" data-academy-controls hidden>
+            <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="true">Flop</button>
+          </div>
+          <div class="academy-felt">
+            <div class="academy-board"><strong>Společné karty</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="3 – kříže" role="img">3♣</span><span class="mini-card academy-card" aria-label="8 – piky" role="img">8♠</span><span class="mini-card academy-card red" aria-label="2 – srdce" role="img">2♥</span></div>
+              <span data-empty-board hidden>Zatím žádné odkryté společné karty</span></div>
+            <div class="academy-seats">
+              <div class="academy-seat"><strong>Vaše karty · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card" aria-label="eso – piky" role="img">A♠</span><span class="mini-card academy-card" aria-label="9 – piky" role="img">9♠</span></div></div>
+              <div class="academy-seat" data-academy-rival><strong>Soupeř · BB</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="dáma – srdce" role="img">Q♥</span><span class="mini-card academy-card red" aria-label="kluk – káry" role="img">J♦</span></div></div>
+
+            </div>
+          </div>
+          <figcaption class="academy-caption">Efektivní stack na začátku rozdání: 100 BB · BTN / BB</figcaption>
+        </figure><p>Velký blind na flopu čeká. Teď můžete také počkat nebo vsadit. Po sázce 4 BB může soupeř zahodit, dorovnat 4 BB nebo navýšit. Samotné A♠9♠ neurčuje nejvýhodnější postup.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Situace</th><th scope="col">Bez zvýšení sázky</th><th scope="col">Zvýšení sázky</th></tr></thead>
+      <tbody><tr><th scope="row">Není co dorovnat</th><td>Check</td><td>Bet</td></tr><tr><th scope="row">Soupeř vsadil 4 BB</th><td>Call nebo fold</td><td>Raise</td></tr></tbody></table></div></section>
+        <section class="academy-section"><h2>Časté chyby</h2><ul><li>Check proti sázce, kterou jste ještě nedorovnali.</li><li>Záměna navýšení na 4 BB a navýšení o 4 BB.</li></ul></section>
+        <section class="academy-section"><h2>Co si zapamatovat</h2><p class="reference-note">Nejdříve určete cenu pokračování a legální akce. Pak porovnejte jejich důvody.</p></section>
+        <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">
+      <h2 id="academy-quiz-title" tabindex="-1">Ověřte si porozumění</h2>
+      <noscript><p>Lekci můžete číst. Pro kvízy a ukládání postupu zapněte JavaScript.</p></noscript>
+      <fieldset class="academy-question" data-question="0" data-correct="0" data-academy-controls hidden>
+          <legend>1. BB čeká. Jak předáte akci bez vložení žetonů?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">Check</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">Call</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">Raise</button>
+          <p data-verdict role="status"></p><p data-reason hidden>Bez sázky k dorovnání předá check akci bez placení.</p>
+        </fieldset><fieldset class="academy-question" data-question="1" data-correct="2" data-academy-controls hidden>
+          <legend>2. Soupeř vsadil 4 BB. Chcete zaplatit právě tuto částku. Co zvolíte?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">Bet</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">Fold</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">Call</button>
+          <p data-verdict role="status"></p><p data-reason hidden>Call vyrovná soupeřovu sázku. Bet by sázení naopak zahájil.</p>
+        </fieldset>
+      <p data-quiz-score aria-live="polite"></p>
+      <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-retry hidden>Zopakovat chybné odpovědi</button>
+        <button class="button button-secondary" type="button" data-restart hidden>Začít kvíz znovu</button></div>
+    </section>
+        <section class="academy-section"><h2>Zdroje</h2><ul class="academy-sources"><li><a href="https://github.com/uoftcprg/pokerkit/blob/main/docs/simulation.rst">University of Toronto CPRG · PokerKit, Simulation</a></li></ul></section>
+        <p class="academy-next"><a class="button button-primary" href="best-five.html">Další lekce → Pět nejlepších karet</a></p>
+      </article>
+    </div>
+    <p class="academy-storage" data-storage-warning role="status" hidden>Prohlížeč zablokoval ukládání. Postup je dostupný do zavření stránky.</p>
+    <script type="application/json" id="academy-copy">{"description":"Kurz No-Limit Texas Hold’em s příklady, výpočty a kvízy. Všechna rozdání slouží pouze k výuce.","levels":{"beginner":"Začátečník","intermediate":"Středně pokročilý","advanced":"Pokročilý"},"intro":"Od pravidel po analýzu rozhodnutí. Učte se na modelových rozdáních a ověřte si své úvahy v kvízech.","ready":"Dostupné lekce","plan":"Plán kurzu","planned":"V plánu","published":"z dostupných lekcí dokončeno","continue":"Pokračovat v poslední lekci","bookmarks":"Záložky","empty":"Zatím žádné uložené lekce.","complete":"Dokončeno","addBookmark":"Přidat do záložek","removeBookmark":"Odebrat záložku","objectives":"Co se naučíte","terms":"Pojmy","example":"Modelové rozdání","board":"Společné karty","hero":"Vaše karty","rival":"Soupeř","third":"Druhý soupeř","startStack":"Efektivní stack na začátku rozdání","decisionStack":"Efektivní stack před sázkou","contributions":"Vklady hráčů v uvedeném pořadí","round":"Fáze rozdání","stages":["Preflop","Flop","Turn","River"],"hiddenCards":"Zatím žádné odkryté společné karty","mistakes":"Časté chyby","summary":"Co si zapamatovat","quiz":"Ověřte si porozumění","correct":"Správně.","wrong":"Tentokrát ne.","check":"Zkontrolovat","answer":"Vaše odpověď","quizResult":"Výsledek kvízu: {correct}/{total}","bestScore":"Nejlepší výsledek: {correct}/{total}","resumeQuiz":"Pokračovat v kvízu","retry":"Zopakovat chybné odpovědi","restart":"Začít kvíz znovu","noMistakes":"Všechny odpovědi jsou správné.","next":"Další lekce","sources":"Zdroje","noStorage":"Prohlížeč zablokoval ukládání. Postup je dostupný do zavření stránky.","noScript":"Lekci můžete číst. Pro kvízy a ukládání postupu zapněte JavaScript.","matrix":"Matice startovních kombinací","matrixDescription":"Páry jsou na úhlopříčce, karty stejné barvy (s) nad ní a různé barvy (o) pod ní. Vyberte kategorii.","matrixDetails":"{hand} • {count} z 1 326 kombinací před rozdáním karet.","matrixRanks":"Matice startovních kombinací: řádky a sloupce od esa po dvojku","matrixSelection":"Vyberte kategorii a zjistíte její počet kombinací. Po matici se můžete pohybovat šipkami.","table":"Stůl 6-max","first":"První rozhodnutí","positionHint":"Pořadí platí, pokud jsou všichni ve hře. Hráče, kteří karty zahodili, přeskočte.","phase":["Před flopem","Po flopu"],"positions":["UTG","HJ/MP","CO","BTN","SB","BB"],"numeric":{"outs":["Spočítejte outy na barvu","Kolik srdcí zbývá mezi neznámými kartami?","V balíčku je 13 srdcí. Čtyři vidíte a devět zbývá. Doplní barvu, která sama o sobě nezaručuje výhru."],"odds":["Najděte hranici pro dorovnání","Kolik procent equity potřebujete k dorovnání 20 BB, když před soupeřovou sázkou bylo v banku 40 BB? Zadejte jen číslo.","Po sázce a dorovnání je v banku 80 BB. Cena 20 BB dělená 80 BB dává 25 %."]}}</script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span class="wordmark"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</span>
+      <span>Výuková cvičení s modelovými rozdáními.</span>
+    </div>
+  </footer>
+</body>
+</html>

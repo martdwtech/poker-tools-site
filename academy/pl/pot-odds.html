@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zidentyfikuj koszt sprawdzenia i pełną pulę po wpłacie. Porównaj próg z oszacowaną equity.">
+  <title>FirstFlop | Pot odds i próg sprawdzenia | Poker Academy</title>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../academy.css">
+  <script defer src="../../academy-progress.js"></script>
+  <script defer src="../../academy.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="../../index.html"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</a>
+      <nav class="language-nav" aria-label="Język">
+        <a href="../en/pot-odds.html" hreflang="en" lang="en">English</a>
+        <a href="../pl/pot-odds.html" hreflang="pl" lang="pl" aria-current="page">Polski</a>
+        <a href="../cs/pot-odds.html" hreflang="cs" lang="cs">Čeština</a>
+      </nav>
+      <nav class="section-nav" aria-label="Nawigacja główna">
+        <a href="../../index.html">Start</a>
+        <a href="../../nauka.html">Nauka</a>
+        <a href="../../cwiczenia.html">Ćwiczenia</a>
+        <a href="../../pozycje.html">Pozycje</a>
+        <a href="../../kalkulatory.html">Kalkulatory</a>
+        <a href="../../academy/pl/index.html" aria-current="page">Poker Academy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+<div class="page-section academy" data-lesson="pot-odds">
+      <header class="academy-hero academy-lesson-heading">
+        <p class="academy-path"><a href="index.html">Poker Academy</a> <span aria-hidden="true">/</span> <a href="index.html#module-mathematics">Poker Mathematics</a></p>
+        <p class="eyebrow">Średniozaawansowany</p>
+        <h1>Pot odds i próg sprawdzenia</h1>
+        <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-bookmark aria-pressed="false">Dodaj do zakładek</button>
+          <a href="#academy-quiz" data-resume-quiz hidden>Wróć do quizu</a></div>
+      </header>
+      <article class="academy-article">
+        <section class="academy-section"><h2>Czego się nauczysz?</h2><ul><li>Zidentyfikuj koszt sprawdzenia i pełną pulę po wpłacie.</li><li>Porównaj próg z oszacowaną equity.</li></ul></section>
+        <div class="academy-explanation"><p>Pot odds porównują koszt dopłaty z pulą, o którą grasz. Jeśli przed ruchem rywala było P, rywal dołożył B, a Ty musisz dołożyć C, próg equity to C/(P+B+C). Kwot wpłaconych wcześniej nie odzyskasz przez pas, dlatego porównanie zaczynasz w bieżącym momencie.</p>
+<p>Na riverze w modelu heads-up bez rake’u, podbić i dalszych decyzji sprawdzenie opłaca się względem pasa, jeśli Twoja equity jest wyższa od progu. Equity to udział w puli, więc remis u dwóch graczy wnosi połowę, a nie całe zwycięstwo. Wcześniejsze rundy wymagają uwzględnienia przyszłych zakładów.</p></div>
+        <section class="academy-section"><h2>Pojęcia</h2><dl class="guide-definitions deal-timeline"><div><dt>Koszt sprawdzenia</dt><dd>Żetony potrzebne teraz do wyrównania zakładu.</dd></div><div><dt>Próg opłacalności</dt><dd>Equity, przy której średni zysk ze sprawdzenia względem pasa wynosi zero.</dd></div></dl></section>
+        <section class="academy-section"><h2>Przykładowe rozdanie</h2><figure class="academy-table">
+          <div class="academy-street" aria-label="Etap rozdania" role="group" data-academy-controls hidden>
+            <button type="button" class="button button-secondary" data-street="0" aria-pressed="false">Preflop</button><button type="button" class="button button-secondary" data-street="3" aria-pressed="false">Flop</button><button type="button" class="button button-secondary" data-street="4" aria-pressed="false">Turn</button><button type="button" class="button button-secondary" data-street="5" aria-pressed="true">River</button>
+          </div>
+          <div class="academy-felt">
+            <div class="academy-board"><strong>Karty wspólne</strong><div class="academy-card-row" data-board><span class="mini-card academy-card" aria-label="król pik" role="img">K♠</span><span class="mini-card academy-card" aria-label="8 trefl" role="img">8♣</span><span class="mini-card academy-card red" aria-label="4 karo" role="img">4♦</span><span class="mini-card academy-card" aria-label="2 pik" role="img">2♠</span><span class="mini-card academy-card red" aria-label="9 kier" role="img">9♥</span></div>
+              <span data-empty-board hidden>Brak odkrytych kart wspólnych</span></div>
+            <div class="academy-seats">
+              <div class="academy-seat"><strong>Twoje karty · BTN</strong><div class="academy-card-row"><span class="mini-card academy-card red" aria-label="król kier" role="img">K♥</span><span class="mini-card academy-card red" aria-label="dama kier" role="img">Q♥</span></div></div>
+
+
+            </div>
+          </div>
+          <figcaption class="academy-caption">Efektywny stack na początku rozdania: 100 BB · BTN / BB</figcaption>
+        </figure><p>Na riverze BB stawia 20 BB do 40 BB. Przy założonej equity 30% i bez opłat EV sprawdzenia wynosi 0,30 × 80 − 20 = +4 BB. Przy equity 20% wynosi −4 BB.</p><div class="table-panel academy-data"><table><thead><tr><th scope="col">Pula przed zakładem</th><th scope="col">Zakład rywala</th><th scope="col">Pula po callu</th><th scope="col">Próg</th></tr></thead>
+      <tbody><tr><th scope="row">40 BB</th><td>20 BB</td><td>80 BB</td><td>25%</td></tr><tr><th scope="row">40 BB</th><td>40 BB</td><td>120 BB</td><td>33,33%</td></tr></tbody></table></div><form class="academy-widget academy-drill" data-drill data-expected="25" data-academy-controls hidden><h3>Policz próg opłacalności</h3>
+      <p>Jaki procent equity jest potrzebny, aby sprawdzić 20 BB przy puli 40 BB przed zakładem rywala? Wpisz samą liczbę.</p><div class="academy-numeric"><label>Twoja odpowiedź <input type="text" inputmode="decimal" required></label>
+      <button class="button button-primary" type="submit">Sprawdź</button></div>
+      <p data-drill-result role="status"></p><p data-explanation hidden>Po zakładzie i sprawdzeniu pula wynosi 80 BB. Dzielisz koszt 20 BB przez 80 BB i otrzymujesz 25%.</p></form></section>
+        <section class="academy-section"><h2>Typowe błędy</h2><ul><li>Liczenie 20/60 zamiast 20/80.</li><li>Uznanie, że pot odds mówią, jak często rywal blefuje.</li></ul></section>
+        <section class="academy-section"><h2>Do zapamiętania</h2><p class="reference-note">Próg to cena w stosunku do pełnej puli po dopłacie. Oszacowanie equity wymaga osobnego uzasadnienia.</p></section>
+        <section class="academy-section academy-quiz" id="academy-quiz" aria-labelledby="academy-quiz-title">
+      <h2 id="academy-quiz-title" tabindex="-1">Sprawdź się</h2>
+      <noscript><p>Treść lekcji jest dostępna. Włącz JavaScript, aby zapisywać postęp i rozwiązywać quizy.</p></noscript>
+      <fieldset class="academy-question" data-question="0" data-correct="1" data-academy-controls hidden>
+          <legend>1. Jaki próg daje zakład 20 BB do puli 40 BB?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">20%</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">25%</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">33,33%</button>
+          <p data-verdict role="status"></p><p data-reason hidden>Płacisz 20 BB, by rozstrzygnąć pulę 40 + 20 + 20 = 80 BB.</p>
+        </fieldset><fieldset class="academy-question" data-question="1" data-correct="2" data-academy-controls hidden>
+          <legend>2. Masz szacowane 20% equity przy progu 25%. Co jest lepsze w podanym modelu bez możliwości podbicia?</legend>
+          <button type="button" class="academy-option" data-answer="0" aria-pressed="false">Call</button><button type="button" class="academy-option" data-answer="1" aria-pressed="false">Check</button><button type="button" class="academy-option" data-answer="2" aria-pressed="false">Fold</button>
+          <p data-verdict role="status"></p><p data-reason hidden>Sprawdzenie ma EV −4 BB względem pasa. Czekanie nie jest legalne po zakładzie.</p>
+        </fieldset>
+      <p data-quiz-score aria-live="polite"></p>
+      <div class="academy-actions" data-academy-controls hidden><button class="button button-secondary" type="button" data-retry hidden>Powtórz błędne odpowiedzi</button>
+        <button class="button button-secondary" type="button" data-restart hidden>Rozwiąż quiz od nowa</button></div>
+    </section>
+        <section class="academy-section"><h2>Źródła</h2><ul class="academy-sources"><li><a href="https://github.com/scipy/scipy/blob/v1.15.0/scipy/stats/_discrete_distns.py#L581-L608">SciPy 1.15 · Hypergeometric distribution, formula and example</a></li><li><a href="https://github.com/openstax/osbooks-introductory-statistics-bundle/blob/main/modules/m46959/index.cnxml">OpenStax · Introductory Statistics 2e, Mean or Expected Value and Standard Deviation</a></li></ul></section>
+        <p class="academy-next"><a class="button button-primary" href="combinations.html">Następna lekcja → Kombinacje, macierz 169 i blokery</a></p>
+      </article>
+    </div>
+    <p class="academy-storage" data-storage-warning role="status" hidden>Przeglądarka zablokowała zapis. Postęp jest dostępny do zamknięcia tej strony.</p>
+    <script type="application/json" id="academy-copy">{"description":"Kurs Texas Hold’em No Limit z przykładami, obliczeniami i quizami. Wszystkie rozdania służą wyłącznie do nauki.","levels":{"beginner":"Początkujący","intermediate":"Średniozaawansowany","advanced":"Zaawansowany"},"intro":"Od zasad rozdania po analizę decyzji. Ucz się na wymyślonych rozdaniach i sprawdzaj swoje rozumowanie w quizach.","ready":"Lekcje dostępne","plan":"Plan kursu","planned":"W planie","published":"ukończonych z dostępnych","continue":"Wróć do ostatniej lekcji","bookmarks":"Zakładki","empty":"Brak zapisanych lekcji.","complete":"Ukończono","addBookmark":"Dodaj do zakładek","removeBookmark":"Usuń z zakładek","objectives":"Czego się nauczysz?","terms":"Pojęcia","example":"Przykładowe rozdanie","board":"Karty wspólne","hero":"Twoje karty","rival":"Rywal","third":"Drugi rywal","startStack":"Efektywny stack na początku rozdania","decisionStack":"Efektywny stack przed zakładem","contributions":"Wpłaty graczy po kolei","round":"Etap rozdania","stages":["Preflop","Flop","Turn","River"],"hiddenCards":"Brak odkrytych kart wspólnych","mistakes":"Typowe błędy","summary":"Do zapamiętania","quiz":"Sprawdź się","correct":"Dobra odpowiedź.","wrong":"Tym razem nie.","check":"Sprawdź","answer":"Twoja odpowiedź","quizResult":"Wynik quizu: {correct}/{total}","bestScore":"Najlepszy wynik: {correct}/{total}","resumeQuiz":"Wróć do quizu","retry":"Powtórz błędne odpowiedzi","restart":"Rozwiąż quiz od nowa","noMistakes":"Wszystkie odpowiedzi poprawne.","next":"Następna lekcja","sources":"Źródła","noStorage":"Przeglądarka zablokowała zapis. Postęp jest dostępny do zamknięcia tej strony.","noScript":"Treść lekcji jest dostępna. Włącz JavaScript, aby zapisywać postęp i rozwiązywać quizy.","matrix":"Macierz rąk startowych","matrixDescription":"Pary są na przekątnej. Nad nią są ręce w jednym kolorze (s), a pod nią ręce w różnych kolorach (o). Wybierz kategorię.","matrixDetails":"{hand} • {count} z 1326 kombinacji przed rozdaniem kart.","matrixRanks":"Siatka rąk startowych: wiersze i kolumny od asa do dwójki","matrixSelection":"Wybierz kategorię, aby sprawdzić liczbę kombinacji. Po siatce możesz poruszać się strzałkami.","table":"Stół 6-max","first":"Pierwsza decyzja","positionHint":"Kolejność zakłada, że wszystkie osoby nadal grają. Pomiń graczy, którzy spasowali.","phase":["Przed flopem","Po flopie"],"positions":["UTG","HJ/MP","CO","BTN","SB","BB"],"numeric":{"outs":["Policz outy do koloru","Ile kierów pozostało w nieznanej części talii?","W talii jest 13 kierów. Widzisz 4, więc pozostaje 9. To outy do koloru, nie gwarancja wygranej."],"odds":["Policz próg opłacalności","Jaki procent equity jest potrzebny, aby sprawdzić 20 BB przy puli 40 BB przed zakładem rywala? Wpisz samą liczbę.","Po zakładzie i sprawdzeniu pula wynosi 80 BB. Dzielisz koszt 20 BB przez 80 BB i otrzymujesz 25%."]}}</script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span class="wordmark"><span class="brand-mark" aria-hidden="true">♠</span> FirstFlop</span>
+      <span>Ćwiczenia edukacyjne na przykładowych rozdaniach.</span>
+    </div>
+  </footer>
+</body>
+</html>
